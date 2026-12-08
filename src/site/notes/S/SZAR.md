@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/SZAR/","title":"SZAR","tags":["Englishtexttranslated","containscallouts"],"created":"2026-03-12T21:18","updated":"2026-11-07T00:43"}
+{"dg-publish":true,"permalink":"/S/SZAR/","title":"SZAR","tags":["Englishtexttranslated","containscallouts"],"created":"2026-03-12T21:18","updated":"2026-12-08T23:41"}
 ---
 
 
@@ -78,9 +78,13 @@ Az angol nyelvben [[C/Crap\|crap]], míg a görög-latin nyelvek húst jelentő 
 
 H. W. Bailey khotáni szaka szótárában `kharai-` = szar.  
 
-| Lemma                          | Szótári bejegyzés                                               |
-| ------------------------------ | --------------------------------------------------------------- |
-| khotáni szaka `kharai-` = szar | ![SZAR_image20260312204749502.jpeg\|fix_dark fix_light\|500](/img/user/S/assets/SZAR_image20260312204749502.jpeg) |
+| Lemma                         | Szótári bejegyzés                                               |
+| ----------------------------- | --------------------------------------------------------------- |
+| khotáni szaka `kharai` = szar | ![SZAR_image20260312204749502.jpeg\|fix_dark fix_light\|500](/img/user/S/assets/SZAR_image20260312204749502.jpeg) |
+
+### Arab nyelv
+
+Az [ezen Wiktionary](https://en.wiktionary.org/wiki/%D8%AE%D8%B1%D8%A7%D8%A1) helyen taglalt arab `خِرَاء` (`ḵirāʔ`) = szar szó szóváza ismét megfelel k-előtétesen.  
 
 ## Sárember – Szarember
 
