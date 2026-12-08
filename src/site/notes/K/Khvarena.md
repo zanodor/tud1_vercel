@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Khvarena/","title":"Khvarena","created":"2023-10-26T05:30","updated":"2026-11-15T11:10"}
+{"dg-publish":true,"permalink":"/K/Khvarena/","title":"Khvarena","tags":["containscallouts"],"created":"2023-10-26T05:30","updated":"2026-12-08T23:42"}
 ---
 
 
