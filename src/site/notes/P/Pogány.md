@@ -1,11 +1,15 @@
 ---
-{"dg-publish":true,"permalink":"/P/Pogány/","title":"Pogány","tags":["Englishtexttranslated","containstransclusions"],"created":"2025-03-12T22:36","updated":"2026-09-28T01:35"}
+{"dg-publish":true,"permalink":"/P/Pogány/","title":"Pogány","tags":["Englishtexttranslated","containstransclusions"],"created":"2025-03-12T22:36","updated":"2026-12-08T23:40"}
 ---
 
 
 # Pogány
 
 A mai nézet szerint a pogány annyi, mint hitetlen vagy nem-keresztény (és ezért hitetlen). A hit ügyeit kezébe vevő katolikus egyház szempontjából nézve nem találjuk az igazságot.  
+
+A hivatalos szóeredeztetés "csábító": a kiinduló a latin `paganus` („falusi, vidéki, nem katona”) átvétele (szláv közvetítéssel), mondván, hogy mivel a kereszténység először a városokban terjedt el, a vidéki (_pagus_-beli) lakosság maradt meg legtovább a régi hitén – innen kapta a szó a „nem keresztény” jelentést.  
+
+A szó mellett persze magával a fogalommal ill. a kereszténység eredetével is meg kell ismerkedni.  
 
 #### John G. Jackson Christianity before Christ...
 
@@ -15,16 +19,19 @@ A mai nézet szerint a pogány annyi, mint hitetlen vagy nem-keresztény (és ez
 > Sok keresztény elítéli a pogányságot, mint hamis vallást. Ha ez igaz, akkor a kereszténység is hamis, mert pogány eredetű, és ha az egyik nem igaz, akkor a másik sem.  
 
 Az alábbiakban arról lesz szó, hogy a pogány kereszténység a népi, alulról szerveződő kereszténység (mire a politikai [[J/Judeo-kereszténység\|judeo-kereszténység]] ráült). Erről [[M/Magyar népművészet\|magyar népművészet]] címnél, külön alcímnél is volt szó.  
-Egy fontos tétel, melyet Pap Gábor tisztáz (és [[P/Págony\|págony]] név alapján ugyanerre a következtetésre jutottunk), hogy az egyháztörténeti és más lexikonok adata szerint a pogány, azaz a latin `paganus` annyit tesz, mint nem zsidóból lett keresztény. Azaz **eredeti szkíta keresztény**[^1]. Forrást lásd [itt](https://youtu.be/zs5G9SWNrzk) 10:55-nél.  
+Egy nyilván vitatott tétel, melyet Pap Gábor tisztáz ([[P/Págony\|págony]] név alapján ugyanerre a következtetésre jutottunk), hogy az egyháztörténeti és más lexikonok adata szerint\[?\] a pogány, azaz a latin `paganus` annyit tesz, mint nem zsidóból lett keresztény. Azaz **eredeti szkíta keresztény**[^1].  
+> [!Forrás] Forrás &nbsp;
+> [Ne Legyen Áldozat 2017.03.30 - Szemléletváltás - Szent István Király 1. rész - Pap Gábor](https://youtu.be/zs5G9SWNrzk&t=655s).
+
 Kimutatjuk, hogy **a pogány értelme megegyezni látszik a szkíta = nyilazó értelmével**, de nem a Sagittarius-Nyilasra vonatkozna, hanem a Nap Orionban lévő állására.  
 
-Egy [másik](https://youtu.be/LO1eLMWQauI) videójában 21:45-nél a pogány = keresztény megfeleltetés után felhozza a thaiföldi **Pagan** templomváros nevét is.  
-
-Az [alábbi](https://en.m.wikipedia.org/wiki/Pagan_Kingdom) oldalon egy Pagan (Bagan) nevű királyságról is szó van. Nos, a Bag-An is ugyanaz, ami alant is előjön Péterfai Jánostól: Nap az Égben. Tulajdonképpen ez az elnevezés mutat rá, hogy a pogány olyanféle szakrális név, mint a [[B/Buda\|Buda]].  
+Egy [másik](https://youtu.be/LO1eLMWQauI&t=1305s) videójában 21:45-nél a pogány = keresztény megfeleltetés után felhozza a thaiföldi **Pagan** templomváros nevét is.  
+> [!lasdmeg] &nbsp;
+> [Wiktionary](https://en.m.wikipedia.org/wiki/Pagan_Kingdom) oldalán lehet még infót gyűjteni a Pagan (Bagan) nevű királyságról. Nos, a Bag-An is ugyanaz, ami alant is előjön Péterfai Jánostól: Nap az Égben. Tulajdonképpen ez az elnevezés mutat rá, hogy a pogány olyanféle szakrális név, mint a [[B/Buda\|Buda]].
 
 Még az is lehetséges, hogy a pagan/pogány a [[P/Pán\|Pán]] istennév széthúzása lenne?  
 
-Az imént említett videóban 23:00-nál Pap Gábor tévútra megy, amikor nem a paganust, hanem a lejjebb Sergei Tokarev által és Borbola János A nádverők és utódaik című az Ősi Gyökér 2007/2-3. sz. megjelent cikkében is taglalt `pagus` (= falu; vidék; idegen föld, külföld) szót akarja inkább elemezni, ugyanis ez utólag alkotott szónak látszik a latinban. Amit arról mond, hogy a `paganus` egyértelműen a `pagus` bővítménye lenne, nos, ez a becsapás része. Mert logikusnak is hangzik, másrészt a nyelvészeknek hinni kell (tán jobban mint istenben).  
+Az imént említett [videóban](https://youtu.be/LO1eLMWQauI&t=1380s) 23:00-nál Pap Gábor tévútra megy, amikor nem a `paganus`-t, hanem a lejjebb Sergei Tokarev által és Borbola János A nádverők és utódaik című az Ősi Gyökér 2007/2-3. sz. megjelent cikkében is taglalt `pagus` (= falu; vidék; idegen föld, külföld) szót akarja inkább elemezni, ugyanis ez utólag alkotott szónak látszik a latinban. Amit arról mond, hogy a `paganus` egyértelműen a `pagus` bővítménye lenne, nos, ez a becsapás része. Mert logikusnak is hangzik, másrészt a nyelvészeknek hinni kell (tán jobban mint istenben).  
 
 Pap Gábor hátránya, hogy nem ismeri az etimonokat és nem jött rá, hogy a latin `pagus` = falu utóbb képzett, mint a `paganus` melléknév(nek hitt szó), mely eredetileg főnév volt! (A megrövidült formájukkal kiindulónak tűnő – nyelvészek által kiindulónak is vett – igék is sok-sok esetben utólag képzettek.)  
 
