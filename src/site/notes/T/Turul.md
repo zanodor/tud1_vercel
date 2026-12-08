@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Turul/","title":"Turul","tags":["containstransclusions","Englishtexttranslated","containscallouts"],"created":"2024-12-18T11:38","updated":"2026-11-21T01:14"}
+{"dg-publish":true,"permalink":"/T/Turul/","title":"Turul","tags":["containstransclusions","Englishtexttranslated","containscallouts"],"created":"2024-12-18T11:38","updated":"2026-12-08T23:39"}
 ---
 
 
@@ -392,7 +392,7 @@ Már a (kutyaként értelmezett) [[S/Sothis\|Sothis]]-Szíriusz és a Szűz egym
 Ahogy másutt is kifejtettem, Carl Jung tudománya illetve annak megjelenésének kényszere is csak ebben a korban, a [[H/Halak korszak\|Halak korszak]]ban ([[K/Kali Yuga\|Kali yuga]]) jelenhetett meg. Ebben a korszakban, amikor a lélektelenség és a sátáni gondolkodás a meghatározó. Ebben a korban van igazán jelentősége annak, miképp alakult a természetesen butulás mellett egy rendszerszerű butítási folyamat, melyben a Jung által is vizsgált [[S/Sötét oldal\|sötét oldal]] áll nyerésre, és melyben meghasonlott, skizofrénikus, spirituálisan zombi jellegű emberek élnek és a rendszert (öntudatlanul is) kiszolgálva (a sátánt szolgálva) hoznak a fejünk felett élet- és emberiségellenes döntéseket. A zsidó-római oszd meg és uralkodj elv tehát nem az ő találmányuk, hanem egy természetesen – isteni-ösztöni elv/terv alapján – kialakult, az élet létrejöttéhez és a halálához vezető út műviesítése. Ahogy az élet sejtek osztódásával létrejön, úgy szaporodik a vírus illetve a rákos ([[C/Cancer\|Cancer]] – rák betegség értelme nem véletlen) sejtek is. Jelenleg a Földanya testén úgy növekszik a rákos daganat, ahogy a mi testünkben (és ahogy az országunk testéből a parazita/rák szívja ki az életerőt: ha magyarság elpusztul, a Föld is vele pusztul).  
 Vegyük észre, hogy ez a fajta halál => élet, azaz [[O/Öl\|öl]]ni/[[H/HAL\|hal]]ni kell az új élet létrejöttéhez, mindenhol érvényes. A Nagy Évben a Halak korszakban meg kell halnunk, hogy újraszülessünk. A Kis Évben a Nyilasban meg kell haljon a Nap, hogy a Bakban feltámadjon/újraszülessen. A magyar nyelv sajátja is, hogy az [[O/Öl\|öl]] egyben nemzés értelmű is (melyből lesz a szül, a "másik" Nyilasban/a Nyílásban).  
 
-Még a nemez- és lótakarós témára visszatérve. Ugyan a [[S/Szakrális kettős királyság, kettős fejedelemség\|kettős fejedelemség]] témáját is körüljáró ...
+Még a nemez- és lótakarós témára visszatérve. Ugyan a [[S/Szakrális kettős királyság, kettős fejedelemség\|kettős fejedelemség]] témáját is körüljáró...
 
 #### Pintye Mihály Hová temették Árpád vezért...
 
