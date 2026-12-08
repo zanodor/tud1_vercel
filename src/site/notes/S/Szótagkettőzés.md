@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szótagkettőzés/","title":"Szótagkettőzés","tags":["Englishtexttranslated","containscallouts"],"created":"2023-10-29T05:21","updated":"2026-11-21T01:11"}
+{"dg-publish":true,"permalink":"/S/Szótagkettőzés/","title":"Szótagkettőzés","tags":["Englishtexttranslated","containscallouts"],"created":"2023-10-29T05:21","updated":"2026-12-08T23:42"}
 ---
 
 
@@ -53,7 +53,7 @@ Lásd még témát említve [[M/Más#Más és több\|más és több]] cím/alcí
 
 ## A gyerekbeszéd Isten nyelvének beszéde
 
-[Ezen](https://www.reddit.com/r/etymology/comments/1hjy6kd/how_did_%E3%83%90%E3%83%90%E3%82%A2_bab%C4%81_came_to_be/) Reddit helyen is taglalják a témát. Egész jó összefoglalót adtak a használt nevekből: `papa`, `baba`, `vava`[^3], `mama`, `tata`, `dada`, `nana`.  
+[Ezen](https://www.reddit.com/r/etymology/comments/1hjy6kd/how_did_%E3%83%90%E3%83%90%E3%82%A2_bab%C4%81_came_to_be/) Reddit helyen is taglalják a témát. Egész jó összefoglalót adtak a használt nevekből: `papa`, `baba`, `vava`[^3], `mama`, `tata`, `dada`, `nana` (nálunk: `nyanya`).  
 
 > [!_for_blockid] &nbsp;
 > - [Nana](https://en.wiktionary.org/wiki/nana) gyermeknyelvi összefüggéséről szó eset [[N/Néni\|néni]] címnél.
