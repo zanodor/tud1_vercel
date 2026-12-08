@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Hun-magyar rokonság avagy azonosság/","title":"Hun-magyar rokonság avagy azonosság","tags":["containscallouts"],"created":"2024-03-01T21:37","updated":"2026-04-24T09:37"}
+{"dg-publish":true,"permalink":"/H/Hun-magyar rokonság avagy azonosság/","title":"Hun-magyar rokonság avagy azonosság","tags":["containscallouts"],"created":"2024-03-01T21:37","updated":"2026-12-08T23:41"}
 ---
 
 
@@ -13,7 +13,7 @@ A [[F/Finnugor nyelvelmélet\|finnugor nyelvelmélet]]/[[F/Finnugor rokonság\|f
 
 Alapvetően a probléma az, hogy a nemzeti oldalon gondolkodók is a napvallások idejének késői szakaszában és az intézményes vallások (ránk vonatkozóan: kereszténység) idejében működő és vizsgálható, mondhatjuk: patriarchális népek folyományaként értelmezik a magyart, holott a magyar a régebbi, sokkal inkább matriarchátusra, azon belül is csillagvallás idejére teendő minőség.  
 
-#### [[C/Carlile Aylmer Macartney\|Carlile Aylmer Macartney]] Pascua Romanurum...
+#### Carlile Aylmer Macartney Pascua Romanurum...
 
 ...című, a Századok 1940. január-márciusi kiadványban helyet kapó írásában a hun-magyar rokonságot bizonyító iratok hiányáról vagy azok meglétéről esik szó. Például amikor Widukindot (Rerum Gestarum Saxonicarum) említi, azt írja róla, hogy amaz azonosítja a magyarokat a hunokkal. A továbbiakban továbbra is kétkedve tekint az alábbi azonosításokra is:  
 > Az Annales Fuldenses következetesen azonosítják a magyarokat az avarokkal, Einhardt az avarokat a húnokkal, Konstantinos Porphyrogenetos a délszlávokról szóló fejezeteiben az avarokat a szlávokkal, majd meg Attila népével; Viterbói Gottfried nagyműveltségű polihisztor létére a hunokat az avarokkal, sőt – akárcsak a gótokat – a longobardokkal is összetéveszti.  
