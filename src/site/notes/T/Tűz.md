@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tűz/","title":"Tűz","tags":["containscallouts","Englishtexttranslated"],"created":"2024-12-18T11:46","updated":"2026-11-23T15:10"}
+{"dg-publish":true,"permalink":"/T/Tűz/","title":"Tűz","tags":["containscallouts","Englishtexttranslated"],"created":"2024-12-18T11:46","updated":"2026-12-08T23:40"}
 ---
 
 
@@ -329,7 +329,7 @@ A szanszkrit `tákṣan`-t elnézve nehéz eldönteni, hogy takács nevünk őse
 #### Tegez
 
 <!--section: 21.1-->
-Az viszont – [[T/TOK\|tok]] szavunk megléte alapján – kétséges, hogy [[T/Tegez\|tegez]] szavunk is ilyen módon jött volna létre...  
+Az viszont – [[T/TOK\|tok]] szavunk megléte alapján – kétséges, hogy `tegez` szavunk is ilyen módon jött volna létre...  
 
 <!--section: 22-->
 ## Tűz jelentésű idegen szavak
