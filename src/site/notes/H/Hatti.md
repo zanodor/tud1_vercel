@@ -1,11 +1,12 @@
 ---
-{"dg-publish":true,"permalink":"/H/Hatti/","title":"Hatti","created":"2024-10-23T19:36","updated":"2024-10-23T19:36"}
+{"dg-publish":true,"permalink":"/H/Hatti/","title":"Hatti","created":"2024-10-23T19:36","updated":"2026-12-08T23:44"}
 ---
 
 
 # Hatti
 
-Lásd [[H/Hettita\|hettita]] és [[K/Keta\|keta]]. [[H/HAT\|HAT]] cím alján is szerepeltek Péterfai Jánostól való adatok.  
+Lásd hattikról [[H/Hettita\|hettita]] és [[K/Keta\|keta]].  
+[[H/HAT\|Hat]] cím alján is szerepeltek Péterfai Jánostól való adatok.  
 
 #### Götz László Keleten kél a Nap...
 
