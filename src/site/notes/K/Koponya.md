@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Koponya/","title":"Koponya","created":"2023-11-05T03:00","updated":"2026-11-21T01:10"}
+{"dg-publish":true,"permalink":"/K/Koponya/","title":"Koponya","created":"2023-11-05T03:00","updated":"2026-12-08T23:42"}
 ---
 
 
