@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/N/Népetimológia/","title":"Népetimológia","tags":["containscallouts","containstransclusions"],"created":"2025-07-16T14:23","updated":"2026-08-04T23:03"}
+{"dg-publish":true,"permalink":"/N/Népetimológia/","title":"Népetimológia","tags":["containscallouts","containstransclusions"],"created":"2025-07-16T14:23","updated":"2026-12-08T23:41"}
 ---
 
 
@@ -60,7 +60,9 @@ Ezért sem lehet a hazug [[N/Németh Gyula\|Németh Gyula]] által török `kür
 Minden megoldás ideiglenes (és tulajdonképpen fals), amíg a megfelelő szakrális háttérre fény nem derül. Ha a magyar is csak igével képes dolgozni, az azt jelenti, hogy nem oldotta meg a feladatot.  
 Amiről fentebb szó volt, ezt szokták népetimológiának nevezni. Az körülbelül olyan, mintha azt mondanánk (hogy a népneveknél maradjunk), hogy az [[O/Oláh\|oláh]] annyit tesz, hogy ólakban laktak, vagy hasonló. Ellenben az oláh név v/b-előhangosan és vélhetően p-előhangos palóc eredetű név, akár Volos-kapcsolattal.   
 
-Schmidt Irén Nimród ősapánkról című Ősi Gyökér 2004/4. sz. megjelent cikkéből való az alábbi, ismert népetimológiai értelmezés:  
+#### Schmidt Irén Nimród ősapánkról...  
+
+...című Ősi Gyökér 2004/4. sz. megjelent cikkéből való az alábbi ismert népetimológiai értelmezés:  
 > Igen érdekes, szinte megdöbbentő az a Nagyvárad környéki néphagyomány, ami úgy gondolja, hogy Nimród jelentése "Nemrótt", azaz e mondakörnek csak a nép ajkán megőrzött szóbeliségben van helye. Ez a tény azon túl, hogy utal a magyarok ősi írásbeliségére, biztosítja az igazán fontosnak tartott dolgok "rejtőzködő" megtartását a nép emlékezetében.  
 
 [[N/Nyelvészet mint tudomány\|Nyelvészet mint tudomány]] címnél is szerepelt:  
@@ -82,7 +84,7 @@ Ezzel kapcsolódunk a [[J/Judeo-kereszténység\|judeo-kereszténység]] címné
 
 ## Népetimológia – későbbi szóval eredetit magyarázni
 
-Ahogy [[L/Lilith\|Lilith]] címnél is említettem, azzal, hogy a judeai démonológiában is ismert Lîlît – ki "Gonosz Szellem"-ként, a kabbalisztikus tanokban pedig a démonok anyjaként aposztrofálódott –, nevét a héber népetimológia* a lêyl (éj(szaka)), illetve a leylôt (éj(szaka) transl. szerencsétlenség) szavakkal hozta kapcsolatba, azzal azt árulták el, hogy az eredetit kívánták az új fogalommal magyarázni.  
+Ahogy [[L/Lilith\|Lilith]] címnél is említettem, azzal, hogy a judeai démonológiában is ismert Lîlît – ki "Gonosz Szellem"-ként, a kabbalisztikus tanokban pedig a démonok anyjaként aposztrofálódott –, nevét a héber népetimológia* a `lêyl` (éj(szaka)), illetve a `leylôt` (éj(szaka) transl. szerencsétlenség) szavakkal hozta kapcsolatba, azzal azt árulták el, hogy az eredetit kívánták az új fogalommal magyarázni.  
 Alant lesz szó arról, hogy az új értelmek asszociációs úton illetve konfláció révén jönnek létre, majd lejjebb arról is, hogy ez nem egyszerű népi tévesztés, hanem papi okoskodás eredménye.  
 
 ## Népetimológiának gondolják, de nem az – konfláció
@@ -99,7 +101,9 @@ Az ilyenfajta megfordított logika tömegével fordul elő, főleg a [[L/Latin n
 
 ## Népetimológia vagy papi tudálékoskodás, szándékos ferdítés?
 
-Bárczy Zoltán Töprengések a hazáról II. című az Ősi Gyökér 2008/3-4. sz. megjelent cikkében [[A/Anonymus\|Anonymus]] és hitsorsosai ténykedése kapcsán maga is megjegyzi:  
+#### Bárczy Zoltán Töprengések a hazáról II....  
+
+...című az Ősi Gyökér 2008/3-4. sz. megjelent cikkében [[A/Anonymus\|Anonymus]] és hitsorsosai ténykedése kapcsán maga is megjegyzi:  
 > Feltűnő, hogy amikor Atillát és népét a germán irodalom dicsőnek, hősnek hirdeti, a latin keresztény irodalom minden esetben rablónak és bandavezérnek tünteti fel. A magyarok Jáfettől való származtatása a XI-XIII. századi sekélyes ismeretű és ízléstelenül bibliázó és nyelvészeti ismeretek hiányában **etimologizáló barátok szokása volt. Anonymus Gesta Hungaroruma sem egyéb mint a tudálékoskodó nyugati krónikás barátok értéktelen ismételgetése**.  
 - Bárczy Anonymus-ellenes kijelentéseinek tompítására szolgáló véleményem másutt kifejeztem; itt csak arra akartam rámutatni, hogy valóban megmutatkozik egy dilettáns szint, ami még olyan feltételezésekben is látható volt, hogy a héber minden nyelv anyja lett volna, stb.
 
