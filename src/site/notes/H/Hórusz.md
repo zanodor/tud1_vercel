@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Hórusz/","title":"Hórusz","tags":["Englishtexttranslated"],"created":"2025-09-28T17:57","updated":"2026-05-21T05:03"}
+{"dg-publish":true,"permalink":"/H/Hórusz/","title":"Hórusz","tags":["Englishtexttranslated"],"created":"2025-09-28T17:57","updated":"2026-12-08T23:41"}
 ---
 
 
@@ -110,4 +110,4 @@ Hórusz szemét a mai ezoterikus körök a [[T/Tobozmirigy\|tobozmiriggy]]el has
 ## Lábjegyzetek
 
 [^1]: Lábjegyzet:  
-Magyar Adorján itt ugye arra a [[M/Magyar két-, három- és négy hangból álló istenségnevek\|magyar két-, három- és négy hangból álló istenségnevek]] címnél taglalt elméletére utal, hogy a főisten neve egymássalhangzós, a Napistené már kétmássalhangós.  
+Magyar Adorján itt ugye arra a [[M/Magyar két-, három- és négy hangból álló istenségnevek\|magyar két-, három- és négy hangból álló istenségnevek]] címnél taglalt elméletére utal, hogy a főisten neve egymássalhangzós, a Napistené már kétmássalhangzós.  
