@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Athéné/","title":"Athéné","tags":["containstransclusions"],"created":"2023-10-13T01:08","updated":"2026-10-28T23:48"}
+{"dg-publish":true,"permalink":"/A/Athéné/","title":"Athéné","tags":["containstransclusions"],"created":"2023-10-13T01:08","updated":"2026-12-08T23:45"}
 ---
 
 
