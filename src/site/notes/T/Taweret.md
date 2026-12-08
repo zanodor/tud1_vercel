@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Taweret/","title":"Taweret","tags":["Englishtexttranslated"],"created":"2026-08-20T17:34","updated":"2026-09-28T01:32"}
+{"dg-publish":true,"permalink":"/T/Taweret/","title":"Taweret","tags":["Englishtexttranslated","containscallouts"],"created":"2026-08-20T17:34","updated":"2026-12-08T23:42"}
 ---
 
 
