@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Színkódok/","title":"Színkódok","tags":["Englishtexttranslated","containstransclusions"],"created":"2026-02-24T16:37","updated":"2026-08-20T17:36"}
+{"dg-publish":true,"permalink":"/S/Színkódok/","title":"Színkódok","tags":["Englishtexttranslated","containstransclusions"],"created":"2026-02-24T16:37","updated":"2026-12-08T23:44"}
 ---
 
 
