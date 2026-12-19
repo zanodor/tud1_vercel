@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tükörképes világkép/","title":"Tükörképes világkép","tags":["containscallouts"],"created":"2026-04-01T14:14","updated":"2026-06-13T23:23"}
+{"dg-publish":true,"permalink":"/T/Tükörképes világkép/","title":"Tükörképes világkép","tags":["containscallouts"],"created":"2026-04-01T14:14","updated":"2026-12-20T00:28"}
 ---
 
 
