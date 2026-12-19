@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Maga/","title":"Maga","created":"2026-03-10T00:20","updated":"2026-03-12T21:20"}
+{"dg-publish":true,"permalink":"/M/Maga/","title":"Maga","created":"2026-03-10T00:20","updated":"2026-12-20T00:57"}
 ---
 
 
