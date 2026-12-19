@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kutya elődje/","title":"Kutya elődje","tags":["Englishtexttranslated"],"created":"2023-11-05T03:05","updated":"2026-11-15T11:09"}
+{"dg-publish":true,"permalink":"/K/Kutya elődje/","title":"Kutya elődje","tags":["Englishtexttranslated"],"created":"2023-11-05T03:05","updated":"2026-12-20T00:33"}
 ---
 
 
