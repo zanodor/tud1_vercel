@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Apocatastasis/","title":"Apocatastasis","tags":["Englishtexttranslated"],"created":"2025-03-13T03:13","updated":"2026-06-13T23:22"}
+{"dg-publish":true,"permalink":"/A/Apocatastasis/","title":"Apocatastasis","tags":["Englishtexttranslated"],"created":"2025-03-13T03:13","updated":"2026-12-20T00:11"}
 ---
 
 
