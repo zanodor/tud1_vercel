@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Blakumen/","title":"Blakumen","tags":["Englishtexttranslated"],"created":"2024-04-21T12:19","updated":"2026-06-05T20:54"}
+{"dg-publish":true,"permalink":"/B/Blakumen/","title":"Blakumen","tags":["Englishtexttranslated"],"created":"2024-04-21T12:19","updated":"2026-12-20T00:54"}
 ---
 
 
