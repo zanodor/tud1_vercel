@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Héber/","title":"Héber","tags":["Englishtexttranslated","containscallouts"],"created":"2023-10-14T04:41","updated":"2026-12-08T23:40"}
+{"dg-publish":true,"permalink":"/H/Héber/","title":"Héber","tags":["Englishtexttranslated","containscallouts"],"created":"2023-10-14T04:41","updated":"2026-12-19T23:55"}
 ---
 
 
