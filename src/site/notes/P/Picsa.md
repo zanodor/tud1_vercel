@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/P/Picsa/","title":"Picsa","tags":["Englishtexttranslated"],"created":"2026-03-04T00:34","updated":"2026-04-13T23:22"}
+{"dg-publish":true,"permalink":"/P/Picsa/","title":"Picsa","tags":["Englishtexttranslated"],"created":"2026-03-04T00:34","updated":"2026-12-20T00:43"}
 ---
 
 
