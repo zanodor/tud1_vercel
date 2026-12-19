@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/N/Nephthys/","title":"Nephthys","tags":["Englishtexttranslated"],"created":"2023-10-25T02:58","updated":"2026-04-03T04:51"}
+{"dg-publish":true,"permalink":"/N/Nephthys/","title":"Nephthys","tags":["Englishtexttranslated"],"created":"2023-10-25T02:58","updated":"2026-12-20T00:17"}
 ---
 
 
