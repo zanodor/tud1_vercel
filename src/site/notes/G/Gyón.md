@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/Gyón/","title":"Gyón","created":"2026-04-15T16:12","updated":"2026-04-24T09:41"}
+{"dg-publish":true,"permalink":"/G/Gyón/","title":"Gyón","created":"2026-04-15T16:12","updated":"2026-12-20T00:55"}
 ---
 
 
