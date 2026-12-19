@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Avalon/","title":"Avalon","tags":["Englishtexttranslated","containscallouts"],"created":"2024-12-18T11:18","updated":"2026-12-08T23:42"}
+{"dg-publish":true,"permalink":"/A/Avalon/","title":"Avalon","tags":["Englishtexttranslated","containscallouts"],"created":"2024-12-18T11:18","updated":"2026-12-20T00:35"}
 ---
 
 
