@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Királylista/","title":"Királylista","tags":["Englishtexttranslated"],"created":"2023-11-12T04:45","updated":"2026-05-21T05:01"}
+{"dg-publish":true,"permalink":"/K/Királylista/","title":"Királylista","tags":["Englishtexttranslated"],"created":"2023-11-12T04:45","updated":"2026-12-20T00:12"}
 ---
 
 
