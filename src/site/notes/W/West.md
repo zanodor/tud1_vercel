@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/W/West/","title":"West","tags":["Englishtexttranslated"],"created":"2026-04-03T16:16","updated":"2026-04-05T02:43"}
+{"dg-publish":true,"permalink":"/W/West/","title":"West","tags":["Englishtexttranslated"],"created":"2026-04-03T16:16","updated":"2026-12-20T00:28"}
 ---
 
 
