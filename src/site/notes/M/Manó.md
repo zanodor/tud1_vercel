@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Manó/","title":"Manó","created":"2024-11-23T05:21","updated":"2026-05-21T05:06"}
+{"dg-publish":true,"permalink":"/M/Manó/","title":"Manó","created":"2024-11-23T05:21","updated":"2026-12-20T00:37"}
 ---
 
 
