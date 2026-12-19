@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/GAL/","title":"GAL","created":"2023-11-12T04:04","updated":"2026-11-21T01:13"}
+{"dg-publish":true,"permalink":"/G/GAL/","title":"GAL","created":"2023-11-12T04:04","updated":"2026-12-20T00:58"}
 ---
 
 
