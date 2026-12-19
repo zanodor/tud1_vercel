@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kunmes/","title":"Kunmes","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-11-04T10:42","updated":"2026-08-09T17:59"}
+{"dg-publish":true,"permalink":"/K/Kunmes/","title":"Kunmes","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-11-04T10:42","updated":"2026-12-20T00:25"}
 ---
 
 
