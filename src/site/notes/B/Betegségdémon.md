@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Betegségdémon/","title":"Betegségdémon","created":"2024-04-20T15:37","updated":"2026-11-21T01:13"}
+{"dg-publish":true,"permalink":"/B/Betegségdémon/","title":"Betegségdémon","created":"2024-04-20T15:37","updated":"2026-12-20T00:59"}
 ---
 
 
