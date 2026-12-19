@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/HUM/","title":"HUM","tags":["titleandheadingonedontmatch","multipleentries","stitched","Englishtexttranslated"],"created":"2023-11-09T03:46","updated":"2026-04-03T20:17"}
+{"dg-publish":true,"permalink":"/H/HUM/","title":"HUM","tags":["titleandheadingonedontmatch","multipleentries","stitched","Englishtexttranslated"],"created":"2023-11-09T03:46","updated":"2026-12-20T00:45"}
 ---
 
 
