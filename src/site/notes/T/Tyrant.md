@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tyrant/","title":"Tyrant","created":"2024-12-18T11:43","updated":"2026-07-18T22:52"}
+{"dg-publish":true,"permalink":"/T/Tyrant/","title":"Tyrant","created":"2024-12-18T11:43","updated":"2026-12-20T00:30"}
 ---
 
 
