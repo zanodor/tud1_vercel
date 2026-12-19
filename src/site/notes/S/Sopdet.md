@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Sopdet/","title":"Sopdet","tags":["Englishtexttranslated"],"created":"2025-06-04T21:11","updated":"2026-08-09T18:03"}
+{"dg-publish":true,"permalink":"/S/Sopdet/","title":"Sopdet","tags":["Englishtexttranslated"],"created":"2025-06-04T21:11","updated":"2026-12-20T00:42"}
 ---
 
 
