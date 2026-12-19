@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Földevők/","title":"Földevők","created":"2023-10-21T04:05","updated":"2026-03-13T17:43"}
+{"dg-publish":true,"permalink":"/F/Földevők/","title":"Földevők","created":"2023-10-21T04:05","updated":"2026-12-20T00:56"}
 ---
 
 
