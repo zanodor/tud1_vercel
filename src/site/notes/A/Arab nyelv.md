@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Arab nyelv/","title":"Arab nyelv","tags":["containscallouts"],"created":"2023-11-18T09:37","updated":"2026-12-08T23:42"}
+{"dg-publish":true,"permalink":"/A/Arab nyelv/","title":"Arab nyelv","tags":["containscallouts"],"created":"2023-11-18T09:37","updated":"2026-12-20T00:27"}
 ---
 
 
