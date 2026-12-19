@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/L/László András/","title":"László András","created":"2024-05-08T03:09","updated":"2026-10-28T23:49"}
+{"dg-publish":true,"permalink":"/L/László András/","title":"László András","created":"2024-05-08T03:09","updated":"2026-12-20T00:51"}
 ---
 
 
