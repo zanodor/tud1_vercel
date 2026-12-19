@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/P/Prométheusz/","title":"Prométheusz","tags":["containstransclusions","Englishtexttranslated"],"created":"2025-04-28T14:02","updated":"2026-09-28T01:38"}
+{"dg-publish":true,"permalink":"/P/Prométheusz/","title":"Prométheusz","tags":["containstransclusions","Englishtexttranslated"],"created":"2025-04-28T14:02","updated":"2026-12-19T23:55"}
 ---
 
 
