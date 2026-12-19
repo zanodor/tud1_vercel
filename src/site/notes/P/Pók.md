@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/P/Pók/","title":"Pók","tags":["Englishtexttranslated"],"created":"2025-04-15T14:47","updated":"2026-06-13T23:23"}
+{"dg-publish":true,"permalink":"/P/Pók/","title":"Pók","tags":["Englishtexttranslated"],"created":"2025-04-15T14:47","updated":"2026-12-20T00:33"}
 ---
 
 
