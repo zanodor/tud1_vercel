@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/I/Ízisz/","title":"Ízisz","tags":["Englishtexttranslated","containstransclusions","containscallouts"],"created":"2023-11-15T04:40","updated":"2026-11-23T15:12"}
+{"dg-publish":true,"permalink":"/I/Ízisz/","title":"Ízisz","tags":["Englishtexttranslated","containstransclusions","containscallouts"],"created":"2023-11-15T04:40","updated":"2026-12-19T23:57"}
 ---
 
 
