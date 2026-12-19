@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kámán/","title":"Kámán","created":"2024-05-14T01:35","updated":"2026-05-21T05:05"}
+{"dg-publish":true,"permalink":"/K/Kámán/","title":"Kámán","created":"2024-05-14T01:35","updated":"2026-12-20T00:31"}
 ---
 
 
