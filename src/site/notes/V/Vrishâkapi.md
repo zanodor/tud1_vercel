@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/V/Vrishâkapi/","title":"Vrishâkapi","created":"2023-11-07T10:11","updated":"2026-03-23T23:32"}
+{"dg-publish":true,"permalink":"/V/Vrishâkapi/","title":"Vrishâkapi","created":"2023-11-07T10:11","updated":"2026-12-20T00:48"}
 ---
 
 
