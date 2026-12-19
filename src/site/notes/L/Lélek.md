@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/L/Lélek/","title":"Lélek","tags":["Englishtexttranslated","containscallouts"],"created":"2023-10-15T09:46","updated":"2026-12-08T23:39"}
+{"dg-publish":true,"permalink":"/L/Lélek/","title":"Lélek","tags":["Englishtexttranslated","containscallouts"],"created":"2023-10-15T09:46","updated":"2026-12-19T23:47"}
 ---
 
 
