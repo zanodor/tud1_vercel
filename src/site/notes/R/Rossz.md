@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/R/Rossz/","title":"Rossz","tags":["Englishtexttranslated"],"created":"2024-10-26T21:25","updated":"2026-06-20T21:27"}
+{"dg-publish":true,"permalink":"/R/Rossz/"}
 ---
 
 
