@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Halom/","title":"Halom","created":"2023-12-08T09:21","updated":"2026-05-21T05:07"}
+{"dg-publish":true,"permalink":"/H/Halom/","title":"Halom","created":"2023-12-08T09:21","updated":"2026-12-20T00:50"}
 ---
 
 
