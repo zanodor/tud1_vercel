@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Miscoatl/","title":"Miscoatl","tags":["Englishtexttranslated"],"created":"2023-10-21T02:18","updated":"2026-08-09T17:57"}
+{"dg-publish":true,"permalink":"/M/Miscoatl/","title":"Miscoatl","tags":["Englishtexttranslated"],"created":"2023-10-21T02:18","updated":"2026-12-20T00:20"}
 ---
 
 
