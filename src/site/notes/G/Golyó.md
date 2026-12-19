@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/Golyó/","title":"Golyó","created":"2025-05-24T19:04","updated":"2026-11-21T01:12"}
+{"dg-publish":true,"permalink":"/G/Golyó/","title":"Golyó","created":"2025-05-24T19:04","updated":"2026-12-20T00:47"}
 ---
 
 
