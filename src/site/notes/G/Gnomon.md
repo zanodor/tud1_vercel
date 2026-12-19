@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/Gnomon/","title":"Gnomon","tags":["Englishtexttranslated"],"created":"2025-05-01T10:29","updated":"2026-09-28T01:35"}
+{"dg-publish":true,"permalink":"/G/Gnomon/","title":"Gnomon","tags":["Englishtexttranslated"],"created":"2025-05-01T10:29","updated":"2026-12-20T00:09"}
 ---
 
 
