@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szíriusz mozgása/","title":"Szíriusz mozgása","tags":["Englishtexttranslated","containstransclusions","containscallouts"],"created":"2023-10-30T07:03","updated":"2026-12-08T23:40"}
+{"dg-publish":true,"permalink":"/S/Szíriusz mozgása/","title":"Szíriusz mozgása","tags":["Englishtexttranslated","containstransclusions","containscallouts"],"created":"2023-10-30T07:03","updated":"2026-12-19T17:25"}
 ---
 
 
@@ -239,7 +239,7 @@ Leellenőriztem John M. Jenkins adatát az előbbi képen csatolt infora nézve.
 
 ## Szíriusz ketyegő, oszcilláló mozgása
 
-[[K/Kovács és a kutya\|Kovács és a kutya]] címnél tettük fel legutóbb a kérdést, hogy jó lenne tudni, Szíriusz miképpen lép ki az [[O/Orion övcsillagai\|Orion övcsillagai]] által összekötött és abból tovább húzott egyeneshez mérten (ha egyáltalán, hiszen úgy mondják, a [[P/Precesszió\|precesszió]] nem hat a Szíriuszra). Mert hát a mítosz csillagászati, csak érteni kell. A [[D/Dzsed\|dzsed]] címnél is említett, [alábbi](https://youtu.be/6FUOz2WibiM) Szent Koronáról szóló, Németh Gergely féle ÁKA előadásban 18:27-nél esik szó arról, hogy a Szíriusz a [[P/Precesszió\|precesszió]] függvényében (ezek szerint nem oldalirányú, hanem) oszcillálló, "ketyegő" mozgást végez (már ha ez az igazságot takarja); másutt pedig arról, hogy a precesszió mellett a Föld folyamatos tengelyferdülését is számításba kell venni.  
+[[K/Kovács és a kutya\|Kovács és a kutya]] címnél tettük fel legutóbb a kérdést, hogy jó lenne tudni, Szíriusz miképpen lép ki az [[O/Orion övcsillagai\|Orion övcsillagai]] által összekötött és abból tovább húzott egyeneshez mérten (ha egyáltalán, hiszen úgy mondják, a [[P/Precesszió\|precesszió]] nem hat a Szíriuszra). Mert hát a mítosz csillagászati, csak érteni kell. A [[D/Dzsed\|dzsed]] címnél is említett, [alábbi](https://www.youtube.com/watch?v=3t4XaAoLcoc) Szent Koronáról szóló, Németh Gergely féle ÁKA előadásban 18:27-nél esik szó arról, hogy a Szíriusz a [[P/Precesszió\|precesszió]] függvényében (ezek szerint nem oldalirányú, hanem) oszcillálló, "ketyegő" mozgást végez (már ha ez az igazságot takarja); másutt pedig arról, hogy a precesszió mellett a Föld folyamatos tengelyferdülését is számításba kell venni.  
 [[T/Tengely\|Tengely]] címnél tettem arról említést, hogy ez a jelenség kifejeződhet a magyar és magyar-utód nyelvekben.  
 ![assets/Sziriuszmozgasa_image14.jpeg|invert_light](/img/user/S/assets/Sziriuszmozgasa_image14.jpeg)  
 ![assets/Sziriuszmozgasa_image15.png|fix_dark fix_light](/img/user/S/assets/Sziriuszmozgasa_image15.png)  
