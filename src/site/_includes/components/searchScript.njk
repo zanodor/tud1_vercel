@@ -393,12 +393,21 @@
 
     // ===== Initialization =====
 
+    async function loadSearchDocs() {
+        // Fetch the chunked search index listed in the manifest (browser caches based on query param)
+        const version = '{{meta.buildDate|isoDate}}';
+        const manifest = await fetch(`/search/manifest.json?v=${version}`).then(r => r.json());
+        const parts = await Promise.all(
+            manifest.chunks.map(url => fetch(`${url}?v=${version}`).then(r => r.json()))
+        );
+        return parts.flat();
+    }
+
     async function init() {
         // Handle jump-to-result highlighting
         handleSearchHighlight();
 
-        // Fetch search index (browser caches based on query param)
-        const docs = await fetch('/searchIndex.json?v={{meta.buildDate|isoDate}}').then(r => r.json());
+        const docs = await loadSearchDocs();
         const index = createIndex(docs);
         window.docs = docs;
         window.index = index;

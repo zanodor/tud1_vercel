@@ -1,0 +1,9 @@
+---
+permalink: /search/manifest.json
+eleventyExcludeFromCollections: true
+---
+{%- set chunkCount = ((collections.note | length) / 350) | round(0, 'ceil') | int -%}
+{
+  "version": "{{ meta.buildDate | isoDate }}",
+  "chunks": [{% for i in range(0, chunkCount) %}"/search/index-{{ i }}.json"{% if not loop.last %},{% endif %}{% endfor %}]
+}
