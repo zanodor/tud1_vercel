@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/E/Év/","title":"Év","tags":["Englishtexttranslated"],"created":"2025-10-09T18:17","updated":"2026-05-21T05:07"}
+{"dg-publish":true,"permalink":"/E/Év/","title":"Év","tags":["Englishtexttranslated"],"created":"2025-10-09T18:17","updated":"2026-12-20T00:45"}
 ---
 
 
