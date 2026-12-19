@@ -1,11 +1,11 @@
 ---
-{"dg-publish":true,"permalink":"/K/Khoraszán/","title":"Khoraszán","tags":["titleandheadingonedontmatch"],"created":"2024-01-12T06:00","updated":"2026-05-04T18:07"}
+{"dg-publish":true,"permalink":"/K/Khoraszán/","title":"Khoraszán","tags":["titleandheadingonedontmatch"],"created":"2024-01-12T06:00","updated":"2026-12-19T17:26"}
 ---
 
 
 # Khoraszán, Khorezm
 
-A két név hasonló és a terület is. Lentebb kitérünk az azonosságra/különbségre; lényegében Khoraszántól északra lett volna a későbbi Khorezm.  
+A két név hasonló és a terület is. Lentebb kitérünk az azonosságra/különbségre; lényegében Khoraszántól északra lett volna a későbbi Khorezm/Horezm.  
 
 A Fáy Elek A magyarok őshona című könyvének 186. oldalán említett közel-keleti Korasszán/Khoraszán (melyet biz. Ritter a Nap székhelye értelemmel ad meg) neve [[K/Karácsony\|Karácsony]] címnél már előjött. Vagy a Tejút Körasszony nevével vagy [[K/Kurszán\|Kurszán]] nevével lehet azonosítani.  
 
