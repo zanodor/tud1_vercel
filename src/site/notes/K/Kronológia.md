@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kronológia/","title":"Kronológia","tags":["Englishtexttranslated"],"created":"2025-09-28T20:20","updated":"2026-03-10T16:25"}
+{"dg-publish":true,"permalink":"/K/Kronológia/","title":"Kronológia","tags":["Englishtexttranslated"],"created":"2025-09-28T20:20","updated":"2026-12-20T00:12"}
 ---
 
 
@@ -38,7 +38,7 @@ Kesler az egyik sarokpontnak (mások adatai alapján) ezt az időt tartja, valam
 > Mindhárom Fomenko által felfedezett kronológiai eltolódás nem asztrológiai, ami megerősíti A.B. Verevkin következtetését arról, hogy az "asztrológiai" eltolódásoknak nincs valódi prototípusa. A (330)-360 évnyi eltolódás a "katasztrófa előtti technogenezis" valós folytatását tükrözi: a "900"-"1260" közötti éveket. Az 1000-(1050) évnyi eltolódás egy "chiliasztikus" \[ezer évre vonatkozó\] koncepció szüleménye, amelyet végül a "15." században fogadtak el (az "1439-es Unió").  
 > Az 1750-1800 éves eltolódás a chiliasztikus eltolódás és a Zhabinskiy-féle "szinuszgörbe" (a "Scaliger-Petavius" skála) alapvető emelkedő félperiódusának összege.  
 
-Zhabinskiy adatát lásd [[I/Írásbeliség\|írásbeliség]]. Itt az oroszokról annyit el kell mondani, hogy nem veszik figyelembe a magyar krónikákat, magyar őstörténelmet és Tóth Gyula adatait.  
+Zhabinskiy adatát lásd [[I/Írástudás és írástörténet#^ufj944\|írástudás és írástörténet]]. Itt az oroszokról annyit el kell mondani, hogy nem veszik figyelembe a magyar krónikákat, magyar őstörténelmet és Tóth Gyula adatait.  
 
 Az i betűt maga is említi:  
 > And the letter "i," which stands before the subsequent figures with the designation of the year fully could designate from the beginning the abbreviation from "initio" (that is, start), later it is an abbreviation for Jesus, and from the "16th" century – simply "1," that is, the chiliastic "thousand years."  
