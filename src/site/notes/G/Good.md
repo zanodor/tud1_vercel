@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/Good/","title":"Good","tags":["Englishtexttranslated","containscallouts"],"created":"2026-03-23T23:27","updated":"2026-07-23T11:44"}
+{"dg-publish":true,"permalink":"/G/Good/","title":"Good","tags":["Englishtexttranslated","containscallouts"],"created":"2026-03-23T23:27","updated":"2026-12-20T00:09"}
 ---
 
 
