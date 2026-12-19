@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Sidereal/","title":"Sidereal","created":"2025-04-27T10:20","updated":"2026-08-09T18:02"}
+{"dg-publish":true,"permalink":"/S/Sidereal/","title":"Sidereal","created":"2025-04-27T10:20","updated":"2026-12-20T00:39"}
 ---
 
 
