@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/D/Dél Keresztje/","title":"Dél Keresztje","created":"2024-02-13T20:57","updated":"2026-06-13T23:24"}
+{"dg-publish":true,"permalink":"/D/Dél Keresztje/","title":"Dél Keresztje","created":"2024-02-13T20:57","updated":"2026-12-20T00:49"}
 ---
 
 
