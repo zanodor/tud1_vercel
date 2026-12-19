@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/C/Cover/","title":"Cover","tags":["Englishtexttranslated"],"created":"2023-11-05T02:53","updated":"2026-04-24T09:40"}
+{"dg-publish":true,"permalink":"/C/Cover/","title":"Cover","tags":["Englishtexttranslated"],"created":"2023-11-05T02:53","updated":"2026-12-20T00:46"}
 ---
 
 
