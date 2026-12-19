@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Folyó/","title":"Folyó","tags":["Englishtexttranslated","titleandheadingonedontmatch"],"created":"2024-05-09T01:21","updated":"2026-11-21T01:08"}
+{"dg-publish":true,"permalink":"/F/Folyó/","title":"Folyó","tags":["Englishtexttranslated","titleandheadingonedontmatch"],"created":"2024-05-09T01:21","updated":"2026-12-20T00:10"}
 ---
 
 
