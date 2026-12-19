@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Bárca/","title":"Bárca","tags":["containstransclusions"],"created":"2023-12-27T06:21","updated":"2026-09-28T01:40"}
+{"dg-publish":true,"permalink":"/B/Bárca/","title":"Bárca","tags":["containstransclusions"],"created":"2023-12-27T06:21","updated":"2026-12-20T00:57"}
 ---
 
 
