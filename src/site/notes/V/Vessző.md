@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/V/Vessző/","title":"Vessző","created":"2026-04-15T01:11","updated":"2026-06-13T23:58"}
+{"dg-publish":true,"permalink":"/V/Vessző/","title":"Vessző","created":"2026-04-15T01:11","updated":"2026-12-20T00:51"}
 ---
 
 
