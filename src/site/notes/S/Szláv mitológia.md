@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szláv mitológia/","title":"Szláv mitológia","tags":["Englishtexttranslated"],"created":"2025-09-28T20:49","updated":"2026-08-03T20:44"}
+{"dg-publish":true,"permalink":"/S/Szláv mitológia/","title":"Szláv mitológia","tags":["Englishtexttranslated"],"created":"2025-09-28T20:49","updated":"2026-12-20T00:23"}
 ---
 
 
