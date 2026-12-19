@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/V/Väinämöinen/","title":"Väinämöinen","created":"2023-10-15T02:43","updated":"2026-11-21T01:11"}
+{"dg-publish":true,"permalink":"/V/Väinämöinen/","title":"Väinämöinen","created":"2023-10-15T02:43","updated":"2026-12-20T00:35"}
 ---
 
 
