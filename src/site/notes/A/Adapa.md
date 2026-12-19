@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Adapa/","title":"Adapa","created":"2023-10-22T02:38","updated":"2026-05-04T18:07"}
+{"dg-publish":true,"permalink":"/A/Adapa/","title":"Adapa","created":"2023-10-22T02:38","updated":"2026-12-20T00:22"}
 ---
 
 
