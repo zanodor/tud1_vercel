@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/P/Paszuly/","title":"Paszuly","tags":["containstransclusions"],"created":"2025-09-29T18:45","updated":"2026-09-28T01:40"}
+{"dg-publish":true,"permalink":"/P/Paszuly/","title":"Paszuly","tags":["containstransclusions"],"created":"2025-09-29T18:45","updated":"2026-12-20T00:59"}
 ---
 
 
