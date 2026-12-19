@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Mania/","title":"Mania","tags":["Englishtexttranslated"],"created":"2023-10-20T07:07","updated":"2026-05-18T23:56"}
+{"dg-publish":true,"permalink":"/M/Mania/","title":"Mania","tags":["Englishtexttranslated"],"created":"2023-10-20T07:07","updated":"2026-12-20T00:52"}
 ---
 
 
