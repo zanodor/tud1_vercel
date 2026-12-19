@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/Gyakorítás/","title":"Gyakorítás","tags":["nyelvészet","Götz","containstransclusions"],"created":"2023-10-05T02:55","updated":"2026-08-09T18:03"}
+{"dg-publish":true,"permalink":"/G/Gyakorítás/","title":"Gyakorítás","tags":["nyelvészet","Götz","containstransclusions"],"created":"2023-10-05T02:55","updated":"2026-12-20T00:48"}
 ---
 
 
