@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/E/Egylényegűség/","title":"Egylényegűség","tags":["containscallouts"],"created":"2024-11-08T00:24","updated":"2026-05-04T18:08"}
+{"dg-publish":true,"permalink":"/E/Egylényegűség/","title":"Egylényegűség","tags":["containscallouts"],"created":"2024-11-08T00:24","updated":"2026-12-20T00:38"}
 ---
 
 
