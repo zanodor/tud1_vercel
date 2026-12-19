@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szent Márton/","title":"Szent Márton","tags":["containscallouts"],"created":"2025-11-16T00:03","updated":"2026-11-15T11:09"}
+{"dg-publish":true,"permalink":"/S/Szent Márton/","title":"Szent Márton","tags":["containscallouts"],"created":"2025-11-16T00:03","updated":"2026-12-20T00:17"}
 ---
 
 
