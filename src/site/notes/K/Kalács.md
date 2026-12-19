@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kalács/","title":"Kalács","tags":["Englishtexttranslated"],"created":"2024-12-18T07:36","updated":"2026-05-21T04:58"}
+{"dg-publish":true,"permalink":"/K/Kalács/","title":"Kalács","tags":["Englishtexttranslated"],"created":"2024-12-18T07:36","updated":"2026-12-19T17:25"}
 ---
 
 
@@ -71,13 +71,17 @@ Szeptember 23. Őszi napéjegyenlőség.
 Kimondja, hogy a keresztező pont az év eleje és közepe. (Kisgyermekkori emlékei közé tartozik, hogy édesapja és Beély Sándor mérnök ugyancsak véghezvittek egy kísérletet: fehér termésköveket raktak le, s a Nap éves útját követve január 1. és július 1. egymásra esett. [[C/Csiga#^gscxfn\|Csiga]] címnél egy másik szerző leírja bővebben.)  
 ![assets/Kalács_image2.png|fix_dark fix_light|840](/img/user/K/assets/Kal%C3%A1cs_image2.png)  
 Azt pedig tudjuk, [[H/Half\|half]], [[F/Félév\|félév]] és [[K/Káin és Ábel\|Káin és Ábel]] címnél írottak alapján is, hogy a Szíriusszal/Kutyával kezdték az évet, és hogy Szíriusz kezdi és felezi az évet. Ilyenképpen a dolog stimmel.  
-Dr. Gyárfás Ágnes A képjelekről – Tenger – Szabir ország című könyvében is írja:  
-> A XX. században Dél-Amerikában Ross professzor, hazánkban Beély Sándor mérnök megtérképezte a Nap útját. Egy éven át figyelték a Nap éves útját és annak napi elmozdulását póznák árnyéka segítségével, a földön kijelölve. A végtelen nyolcas (lemniszkáta) formájára emlékeztető fekvő nyolcas rajzolódott ki a földön. A Nap a fekvő nyolcas mindkét hurkában spirál (csira vonalat) formált. A nyári csira vonal tömörebb, sűrűbb volt, a téli lazább nagyobb körökkel.  
-- Fontos észrevenni a spirálokban az ellentétes forgásirányt is, ahogyan a Johan Oldenkamp ábráiban is ezt látjuk.
 
-[[O/Obeliszk\|Obeliszk]] címnél is szerepelt a Nap éves útjának követése kapcsán kísérlet.  
+#### Gyárfás Ágnes A képjelekről – Tenger – Szabir ország...  
 
-Az Ősi Gyökér 2012/2-4. sz. megjelent A Szent Korona és a lemniszkáta című cikkében Végh Tibor a Szent Korona tervezésében is láttatja a fenti összefüggéseket.  
+...című könyvében is írja:  
+> A XX. században Dél-Amerikában Ross professzor, hazánkban Beély Sándor mérnök megtérképezte a Nap útját. Egy éven át figyelték a Nap éves útját és annak napi elmozdulását póznák árnyéka segítségével, a földön kijelölve. A végtelen nyolcas ([[L/Lemniszkáta\|lemniszkáta]]) formájára emlékeztető fekvő nyolcas rajzolódott ki a földön. A Nap a fekvő nyolcas mindkét hurkában spirál (csira vonalat) formált. A nyári csira vonal tömörebb, sűrűbb volt, a téli lazább nagyobb körökkel.  
+
+Fontos észrevenni a spirálokban az ellentétes forgásirányt is, ahogyan a Johan Oldenkamp ábráiban is ezt látjuk.
+- [[C/Csigavonal\|Csigavonal]] címnél egy másik kutató is szól ugyanerről a témáról.
+- [[O/Obeliszk\|Obeliszk]] címnél is szerepelt a Nap éves útjának követése kapcsán kísérlet.  
+
+Végh Tibor A Szent Korona és a lemniszkáta című, az Ősi Gyökér 2012/2-4. sz. megjelent cikkében a Szent Korona tervezésében is láttatja a fenti összefüggéseket.  
 
 [[A/Az aranyhajú királyfik mese\|Az aranyhajú királyfik mese]] Gyárfás Ágnes féle elemzésében Szíriusz égi magatartását elemezve írja, hogy:  
 > Fél évig láthatatlan \[ez így nem igaz, mert kb. 2-3 hónapig nem látjuk\], de január 1-én teljes fénnyel ragyog és uralkodik a csillagok felett. Aztán július 1-én reggel együtt kel fel a nappal a horizont legalsó rétegében. Ettől kezdve emelkedik újra felfelé, hogy január 1-én az égbolt tetejére érjen és újra találkozzék férjével, Orionnal.  
