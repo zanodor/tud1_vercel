@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Ashmog/","title":"Ashmog","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-10-23T02:53","updated":"2026-08-09T18:03"}
+{"dg-publish":true,"permalink":"/A/Ashmog/","title":"Ashmog","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-10-23T02:53","updated":"2026-12-20T00:46"}
 ---
 
 
