@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tale/","title":"Tale","created":"2023-10-25T05:22","updated":"2026-06-20T19:45"}
+{"dg-publish":true,"permalink":"/T/Tale/","title":"Tale","created":"2023-10-25T05:22","updated":"2026-12-20T00:59"}
 ---
 
 
