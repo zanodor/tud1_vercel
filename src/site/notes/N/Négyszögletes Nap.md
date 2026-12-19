@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/N/Négyszögletes Nap/","title":"Négyszögletes Nap","created":"2025-06-09T15:19","updated":"2026-06-13T23:23"}
+{"dg-publish":true,"permalink":"/N/Négyszögletes Nap/","title":"Négyszögletes Nap","created":"2025-06-09T15:19","updated":"2026-12-20T00:34"}
 ---
 
 
