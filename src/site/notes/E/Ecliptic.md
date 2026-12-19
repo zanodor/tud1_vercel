@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/E/Ecliptic/","title":"Ecliptic","tags":["Englishtexttranslated","containscallouts"],"created":"2023-11-17T06:56","updated":"2026-12-19T17:26"}
+{"dg-publish":true,"permalink":"/E/Ecliptic/","title":"Ecliptic","tags":["Englishtexttranslated","containscallouts"],"created":"2023-11-17T06:56","updated":"2026-12-20T00:10"}
 ---
 
 
