@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/I/Iszlám teremtéstörténet/","title":"Iszlám teremtéstörténet","created":"2024-05-03T12:13","updated":"2026-04-24T09:39"}
+{"dg-publish":true,"permalink":"/I/Iszlám teremtéstörténet/","title":"Iszlám teremtéstörténet","created":"2024-05-03T12:13","updated":"2026-12-20T00:35"}
 ---
 
 
