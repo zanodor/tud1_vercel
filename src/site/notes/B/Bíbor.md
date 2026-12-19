@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Bíbor/","title":"Bíbor","tags":["Englishtexttranslated","containstransclusions"],"created":"2024-04-20T13:39","updated":"2026-05-04T17:10"}
+{"dg-publish":true,"permalink":"/B/Bíbor/","title":"Bíbor","tags":["Englishtexttranslated","containstransclusions"],"created":"2024-04-20T13:39","updated":"2026-12-20T00:40"}
 ---
 
 
