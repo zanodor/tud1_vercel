@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Arimaszpa/","title":"Arimaszpa","tags":["Englishtexttranslated","containstransclusions"],"created":"2023-10-20T06:59","updated":"2026-09-28T01:40"}
+{"dg-publish":true,"permalink":"/A/Arimaszpa/","title":"Arimaszpa","tags":["Englishtexttranslated","containstransclusions"],"created":"2023-10-20T06:59","updated":"2026-12-19T17:26"}
 ---
 
 
@@ -30,7 +30,7 @@ Somos Zsuzsanna Párizsi múzeumokban című az Ősi Gyökér 2010/4. sz. megjel
 
 #### Götz László Keleten kél a Nap...
 
-...című könyvében német kutatók értelmezéseit mutatja be és hasonlóan látják (de persze Götz-nek nem tetszik; lásd teljes passzust [[S/Szkíta nyelv\|szkíta nyelv]]):  
+...című könyvében német kutatók értelmezéseit mutatja be és hasonlóan látják (de persze Götznek nem tetszik; lásd teljes passzust [[S/Szkíta nyelv\|szkíta nyelv]]):  
 > Herodotos szerint az "arimasp" népnév szkíta nyelven "egyszemű"-t jelent, mert a szkítáknál `arima` = "egy" és `szpu` = "szem".  
 > ...  
 > Az indogermán szemléletű történelemkutatás így okoskodott: mivel az arímaszpok lótartó nomádok voltak (Aristeas hőskölteménye, az "Arimaspeia" szerint), nevük a zend és az óperzsa nyelv alapján vagy "airyama-açp" = "engedelmes lovú", vagy "airima-açp" = "a sivatag lovainak birtokosa."  
