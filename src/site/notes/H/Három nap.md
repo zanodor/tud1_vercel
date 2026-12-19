@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Három nap/","title":"Három nap","tags":["Englishtexttranslated"],"created":"2024-12-18T07:41","updated":"2026-06-13T23:21"}
+{"dg-publish":true,"permalink":"/H/Három nap/","title":"Három nap","tags":["Englishtexttranslated"],"created":"2024-12-18T07:41","updated":"2026-12-20T00:08"}
 ---
 
 
