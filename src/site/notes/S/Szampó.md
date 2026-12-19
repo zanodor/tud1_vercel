@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szampó/","title":"Szampó","created":"2023-10-10T03:42","updated":"2026-11-21T01:13"}
+{"dg-publish":true,"permalink":"/S/Szampó/","title":"Szampó","created":"2023-10-10T03:42","updated":"2026-12-20T00:55"}
 ---
 
 
