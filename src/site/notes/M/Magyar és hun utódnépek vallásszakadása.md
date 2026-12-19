@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Magyar és hun utódnépek vallásszakadása/","title":"Magyar és hun utódnépek vallásszakadása","tags":["Englishtexttranslated"],"created":"2025-09-29T02:09","updated":"2026-05-04T18:06"}
+{"dg-publish":true,"permalink":"/M/Magyar és hun utódnépek vallásszakadása/","title":"Magyar és hun utódnépek vallásszakadása","tags":["Englishtexttranslated"],"created":"2025-09-29T02:09","updated":"2026-12-20T00:01"}
 ---
 
 
