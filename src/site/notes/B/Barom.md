@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Barom/","title":"Barom","created":"2023-11-09T08:31","updated":"2026-07-23T11:45"}
+{"dg-publish":true,"permalink":"/B/Barom/","title":"Barom","created":"2023-11-09T08:31","updated":"2026-12-20T00:52"}
 ---
 
 
