@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/V/Vezér/","title":"Vezér","tags":["Englishtexttranslated"],"created":"2023-10-20T01:40","updated":"2026-06-05T20:53"}
+{"dg-publish":true,"permalink":"/V/Vezér/","title":"Vezér","tags":["Englishtexttranslated"],"created":"2023-10-20T01:40","updated":"2026-12-20T00:34"}
 ---
 
 
