@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Sikér/","title":"Sikér","created":"2024-04-22T12:26","updated":"2026-07-30T02:40"}
+{"dg-publish":true,"permalink":"/S/Sikér/","title":"Sikér","created":"2024-04-22T12:26","updated":"2026-12-20T00:53"}
 ---
 
 
