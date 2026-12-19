@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/L/Lasso/","title":"Lasso","tags":["Englishtexttranslated"],"created":"2023-10-15T09:24","updated":"2026-04-03T04:52"}
+{"dg-publish":true,"permalink":"/L/Lasso/","title":"Lasso","tags":["Englishtexttranslated"],"created":"2023-10-15T09:24","updated":"2026-12-20T00:55"}
 ---
 
 
