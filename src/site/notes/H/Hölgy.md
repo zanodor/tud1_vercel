@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Hölgy/","title":"Hölgy","created":"2024-01-14T12:05","updated":"2026-11-21T01:12"}
+{"dg-publish":true,"permalink":"/H/Hölgy/","title":"Hölgy","created":"2024-01-14T12:05","updated":"2026-12-20T00:44"}
 ---
 
 
