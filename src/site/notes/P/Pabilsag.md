@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/P/Pabilsag/","title":"Pabilsag","tags":["Englishtexttranslated","kutya"],"created":"2026-07-06T00:44","updated":"2026-07-06T00:45"}
+{"dg-publish":true,"permalink":"/P/Pabilsag/","title":"Pabilsag","tags":["Englishtexttranslated","kutya"],"created":"2026-07-06T00:44","updated":"2026-12-19T23:59"}
 ---
 
 
