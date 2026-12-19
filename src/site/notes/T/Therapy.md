@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Therapy/","title":"Therapy","tags":["Englishtexttranslated","kutya"],"created":"2023-10-27T10:21","updated":"2026-11-21T01:07"}
+{"dg-publish":true,"permalink":"/T/Therapy/","title":"Therapy","tags":["Englishtexttranslated","kutya"],"created":"2023-10-27T10:21","updated":"2026-12-20T00:02"}
 ---
 
 
