@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Finn nyelv/","title":"Finn nyelv","tags":["containscallouts"],"created":"2024-04-28T20:48","updated":"2026-04-10T23:10"}
+{"dg-publish":true,"permalink":"/F/Finn nyelv/","title":"Finn nyelv","tags":["containscallouts"],"created":"2024-04-28T20:48","updated":"2026-12-20T00:39"}
 ---
 
 
