@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tejút a zodiákusban/","title":"Tejút a zodiákusban","tags":["Englishtexttranslated","containstransclusions"],"created":"2023-10-30T04:26","updated":"2026-05-21T05:00"}
+{"dg-publish":true,"permalink":"/T/Tejút a zodiákusban/","title":"Tejút a zodiákusban","tags":["Englishtexttranslated","containstransclusions"],"created":"2023-10-30T04:26","updated":"2026-12-20T00:06"}
 ---
 
 
