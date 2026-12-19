@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/P/Prajapati/","title":"Prajapati","tags":["Englishtexttranslated"],"created":"2024-10-23T20:04","updated":"2026-05-29T22:42"}
+{"dg-publish":true,"permalink":"/P/Prajapati/","title":"Prajapati","tags":["Englishtexttranslated"],"created":"2024-10-23T20:04","updated":"2026-12-19T17:25"}
 ---
 
 
@@ -22,7 +22,7 @@ A pontos eredetét a mítosznak feledvén a hinduk olyannyira nem voltak tisztá
 - Inkább a zavart jellemzi, de indo-európainak meg kell tudni magyarázni mindent. Azaz "magyarázni" sosem tudja: anglicizálni, szemitizálni, stb. tudja. Lásd még a csatolt képet arról, mennyire nem tudja senki hová elhelyezni eredetét, jelentőségét.  
 ![assets/Prajapati_image2.png|fix_dark fix_light|840](/img/user/P/assets/Prajapati_image2.png)  
 
-Ami tehát a név etimológiáját illeti, Prajapati előtagja Praja = teremtmények (gyakorlatilag a sarj szavunk b-előhangos változata lehet \*barj = barom; lásd még [[T/Teremtő és teremtett\|Teremtő és teremtett]]), utótagja Pati = úr, de tulajdonképpen a latin `pater` gyökével való egyeztethető és úgy tűnik, inkább becézett alak, mintsem Pat-I alakban bontandó. Pátyolgatónak is lehet venni. Lásd még erről [[P/Pater\|pater]], [[P/Patriot\|patriot]], [[B/Betyár\|betyár]] szavakat.  
+Ami tehát a név etimológiáját illeti, Prajapati előtagja Praja = teremtmények (gyakorlatilag a `sarj` szavunknak megfelelő b-előhangos változat lehet, úgy mint kb. \*barj = barom; lásd még [[T/Teremtő és teremtett\|Teremtő és teremtett]]), utótagja Pati = úr, de tulajdonképpen a latin `pater` gyökével való egyeztethető és úgy tűnik, inkább becézett alak, mintsem Pat-I alakban bontandó. Pátyolgatónak is lehet venni. Lásd még erről [[P/Pater\|pater]], [[P/Patriot\|patriot]], [[B/Betyár\|betyár]] szavakat.  
 
 Ugyanakkor alant előjövő Mrajapati forma alapján lehet a [[M/Mriga\|mriga]] eredetben gondolkodni; annál is inkább, mert a történet szerint is szarvas-apa, és akkor ezt neve is tökéletesen tükrözné.  
 
@@ -39,8 +39,8 @@ Ami azért érdekes, mert Ozirisz-Vezér-Kilenc-Vadász-Kaszás-Orion is a holta
 
 ## Csillagisme
 
-Az indiai mitológiában [[O/Orion\|Orion]] neve PrádzsaPáti, "Az égi óriás", aki szerelmével üldözi saját lányát, [[R/Rohini\|Rohini]]t, a Bika [[A/Aldebaran\|Aldebaran]]ját, de Rudra-Szíriusz, a "Bosszúálló" nyilával megöli[^2]. A **testébe fúródó nyíl az Orion-öv**.  
-Bal Gangadhar Tilak Orion or the Antiquity of the Vedas c. könyvében foglaltak szerint Prajapati nem más, mint [[M/Mrigashira\|Mrigashira]], kinek őzfejébe (ezt is jelentené a név, magyarul Jankovics Marcellnél is "Szarvasfő") fúródik ez a nyíl. Lásd képen is ábrázolva ott.  
+Az indiai mitológiában [[O/Orion\|Orion]] neve Prádzsapáti, "Az égi óriás", aki szerelmével üldözi saját lányát, [[R/Rohini\|Rohini]]t, a Bika [[A/Aldebaran\|Aldebaran]]ját, de Rudra-Szíriusz, a "Bosszúálló" nyilával megöli[^2]. A **testébe fúródó nyíl az Orion-öv**.  
+Bal Gangadhar Tilak Orion or the Antiquity of the Vedas c. könyvében foglaltak szerint Prajapati nem más, mint [[M/Mrigashira\|Mrigashira]], kinek őzfejébe (ezt is jelentené a név, magyarul; Jankovics Marcellnél is "Szarvasfő") fúródik ez a nyíl. Lásd képen is ábrázolva ott.  
 
 #### Jankovics Marcell A fa mitológiája...
 
@@ -54,7 +54,9 @@ Bal Gangadhar Tilak Orion or the Antiquity of the Vedas c. könyvében foglaltak
 
 Igen ám, de a Fiastyúk a hindu mitológiában [[K/Krittika\|Krittika]]. Maradjunk annál, hogy Rohini az Aldebaran.  
 
-Joseph Fontenrose Orionjában is meséli a történéseket, de nem *Prajapati és Rohini*, hanem *Prajapati és Ushas* cím alatt. [[U/Ushas\|Ushas]], ugyan hajnal jelentéssel adták meg, nem lehet más, mint [[O/Őz\|őz]] vagy [[U/Üsző\|üsző]] szavunk, csak ennek jelentését elfeldték.  
+#### Joseph Fontenrose Orion The Myth of the Hunter and the Huntress...  
+
+...című könyvében is meséli a történéseket, de nem *Prajapati és Rohini*, hanem *Prajapati és Ushas* cím alatt. [[U/Ushas\|Ushas]], ugyan hajnal jelentéssel adták meg nem lehet más mint [[O/Őz\|őz]] vagy [[U/Üsző\|üsző]] szavunk, csak ennek jelentését elfeldték.  
 > Prajapati as the deer occupies approximately the position of Orion. Rudra is identified with Canis as a bowman shooting at the deer. Prajapati pursues Rohini (Taurus), identified with his daughter (she includes the Pleiades, whom Orion pursues). So the Indian hunter has the place of the Greek dog; the animal attacked has the place of the hunter; and the woman pursued takes the place of the animal attacked. Or we may say that Orion as hunter and pursuer has been divided.  
 > —  
 > Pradzsapati, mint a szarvas, körülbelül az Orion pozícióját foglalja el. Rudrát a Canisszal azonosítják, mint a szarvasra lövő íjászt. Pradzsapati üldözi Rohinit (Bika), akit a lányával azonosítanak (ő tartalmazza a Plejádokat, akiket Orion üldöz). Tehát az indiai vadász a görög kutya helyét foglalja el; a megtámadott állat a vadász helyét foglalja el; és az üldözött nő a megtámadott állat helyét foglalja el. Vagy azt is mondhatjuk, hogy az Orion mint vadász és üldöző kettévált.  
@@ -80,7 +82,11 @@ Az Feuerstein, Kak és Frawley szerzőhármas Prajapatit furcsamód azzal az [[A
 >
 > Ennek az ősi mítosznak a különböző változataiból egyértelműen kiderül, hogy Pradzsapati valamilyen módon közreműködött a gyilkosságban, sőt, egyes beszámolók szerint **öngyilkosságot** követett el. A védikusok és hindu utódaik számára ő testesítette meg az önfeláldozás eszményét. Korán tehát Pradzsapati egyszerre képviselte az évet (a folyamatos változás szimbóluma) és az áldozati oltárt.  
 
-Ugyanezen önfeláldozással kapcsolatosan jön elő David Kinsley Hindu Goddesses című könyvében:  
+Ugyanezen önfeláldozással kapcsolatosan jön elő...
+
+#### David Kinsley Hindu Goddesses...  
+
+...című könyvében:  
 > Prajapati, the central deity in the Brahmanas, is described as initiating creation by impregnating himself by comingling his mind and his speech.  
 > An underlying implication of perceiving the earth as a great and powerful goddess is that the world as a whole, the cosmos itself, is to be understood as a great, living being, a cosmic organism. This idea is expressed in the central creation myth of the Brahmanas, which feature the deity Prajapati. The world was created, according to this scenario, when Prajapati undertook great austerities and subsequently released his immense stored-up energy. This great vigor became the underlying substance of the world, pervading it with life and energy. The aim of Vedic sacrificial ritual in the context of this myth is to reconstitute, replenish, rebuild, or reinvigorate Prajapati by gathering his dispersed energy. By gathering, nurturing, and feeding [[A/Agni\|Agni]] (who is identified with Prajapati's released power), the participants in these rites understand that they are renewing Prajapati. Vedic rituals therefore become part of an ongoing cycle in which Prajapati creatively releases his ascetic power into the world and is then continually renourished in the sacrificial cult.  
 > —  
@@ -116,7 +122,7 @@ A védikus [[R/Rudra\|Rudra]] mitológiája vad és szörnyű természetéről �
 Joseph Fontenrose Orionjának 240. oldala tetején is van erről szó, de nagyon nem lényeges.  
 
 [^4]: Lábjegyzet:  
-Mármint eltérést mutatnak a görög mondák szerepeihez képest; Joseph Fontenrose Orionjában másról sincs szó, csak vadászokról, vadásznőkről.  
+Mármint eltérést mutatnak a görög mondák szerepeihez képest; Joseph Fontenrose Orion, The Myth of the Hunter and the Huntress c. könyvében másról sincs szó, csak vadászokról, vadásznőkről.  
 
 [^5]: Lábjegyzet:  
 Jankovics Marcell is írt arról (igaz, nála 11 napok jönnek elő, és valóban 365-354=11), hogy a fölös beiktatott napok voltak sok helyen az ünnep napjai.  
