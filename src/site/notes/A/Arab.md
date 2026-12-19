@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Arab/","title":"Arab","tags":["containstransclusions"],"created":"2024-04-20T11:12","updated":"2026-08-09T18:00"}
+{"dg-publish":true,"permalink":"/A/Arab/","title":"Arab","tags":["containstransclusions"],"created":"2024-04-20T11:12","updated":"2026-12-20T00:32"}
 ---
 
 
