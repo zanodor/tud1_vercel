@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Antropomorfizálási kényszer/","title":"Antropomorfizálási kényszer","tags":["titleandheadingonedontmatch","Englishtexttranslated"],"created":"2024-04-20T10:48","updated":"2026-05-21T04:53"}
+{"dg-publish":true,"permalink":"/A/Antropomorfizálási kényszer/","title":"Antropomorfizálási kényszer","tags":["titleandheadingonedontmatch","Englishtexttranslated"],"created":"2024-04-20T10:48","updated":"2026-12-20T00:14"}
 ---
 
 
