@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/D/Deer/","title":"Deer","tags":["containstransclusions","Englishtexttranslated"],"created":"2025-05-29T16:55","updated":"2026-11-21T01:08"}
+{"dg-publish":true,"permalink":"/D/Deer/","title":"Deer","tags":["containstransclusions","Englishtexttranslated"],"created":"2025-05-29T16:55","updated":"2026-12-19T17:25"}
 ---
 
 
@@ -49,7 +49,7 @@ Az internetről letöltésre elérhető The Origin of the Legend of the Stag cí
 Amiről eleddig nem volt szó, az a görög-latin `tárandosz`-`tarandus`[^6] = rénszarvas szó, mely előtagja szintén T-R vázú. Beekes görög etimológia szótárában túl sokat nem mond róla. Tár-An-Ta mondjuk lehetne az Égi Csillag(ösvényének) Tája értelmű, de lehet Ta-Rán-D \[Tu-Rán-D?\] formában is értelmezni, hisz nemcsak a [[R/RÉN\|Rén]] jelenti az eget. Hasonló de hangátvetett szó előjött [[R/Ruta\|ruta]] címnél: egyes ([[B/Bedrich Hrozný\|Hrozny, Bedrich]][^7] cseh tudós féle) nézetek szerint [[A/Artemisz\|Artemisz]] hettita/hatti (szintén szkíta) párja/előképe (egy teoretikus) \*Rutamis lenne. A Hrozny-féle anatóliai \*runta, \*runda = szarvas szót nem találni.  
 Ha nem lenne ennyire egyértelmű ezek után, hogy a [[T/Tree\|tree]] jelentése valójában világfa és hogy a két szó (váza, hangértéke és logikai jelentése) azonos, akkor felhozható még a kecsua és aymara `taruca`, `taruka` = szarvas, melyek előrésze szintén T-R vázú. Az -uka lehet kicsinyítő, de nem elképzelhetetlen, sőt, szinte biztos, hogy [[T/Tarka\|tarka]][^8] szavunkról van szó. A tarka viszont maga a csillagos égre vonatkozó szó is, és így a kecsua szó éppen a [[C/Csudaszarvas\|Csudaszarvas]]ra (mely több mindent jelképezhet) látszik utalni.  
 Könnyen lehet, hogy ezek a szavak a [[T/Tarka\|tarka]] előrészéből indulnak ki és nem a (sárkány > dragon fejlődési vonalat követve, [[S/Szarvas\|szarvas]] szavunk előrészéből kiindulva) szar > dar változást kell itt keresni.  
-Máskülönben a Péterfai János által említett [[T/Tiri\|tiri]]-tarka, vagy egyszerűen [[T/TÉR\|TÉR]] (űr) szavunk jelölhető itt meg.  
+Máskülönben a Péterfai János által említett tiri-tarka, vagy egyszerűen [[T/TÉR\|TÉR]] (űr) szavunk jelölhető itt meg.  
 
 [[T/Tree\|Tree]] címnél legutóbb arról volt még szó, hogy az alább szereplő életkör-diagram alapján (plusz a korszakváltozásokra és az azzal kapcsolatos félelemre utaló T-R/D-R vázú szavak mellett) a Tejútfa forgása a fák egyes típusaival is kifejezhető úgy, ahogy a Robert Graves és Jankovics Marcell féle adatokból kiderült (lásd a témáról [[O/Ogham\|Ogham]], amely ugye fa-naptár).
 
