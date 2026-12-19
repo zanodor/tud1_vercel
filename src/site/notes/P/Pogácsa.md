@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/P/Pogácsa/","title":"Pogácsa","created":"2025-03-08T20:43","updated":"2026-08-10T12:20"}
+{"dg-publish":true,"permalink":"/P/Pogácsa/","title":"Pogácsa","created":"2025-03-08T20:43","updated":"2026-12-20T01:00"}
 ---
 
 
