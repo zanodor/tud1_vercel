@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Sző/","title":"Sző","tags":["titleandheadingonedontmatch"],"created":"2026-02-04T17:40","updated":"2026-03-23T23:32"}
+{"dg-publish":true,"permalink":"/S/Sző/","title":"Sző","tags":["titleandheadingonedontmatch"],"created":"2026-02-04T17:40","updated":"2026-12-20T00:26"}
 ---
 
 
