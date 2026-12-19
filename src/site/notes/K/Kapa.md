@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kapa/","title":"Kapa","created":"2025-07-07T16:38","updated":"2026-04-24T09:40"}
+{"dg-publish":true,"permalink":"/K/Kapa/","title":"Kapa","created":"2025-07-07T16:38","updated":"2026-12-20T00:41"}
 ---
 
 
