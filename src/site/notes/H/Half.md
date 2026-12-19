@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Half/","title":"Half","tags":["Englishtexttranslated"],"created":"2025-04-09T15:37","updated":"2026-07-03T23:14"}
+{"dg-publish":true,"permalink":"/H/Half/","title":"Half","tags":["Englishtexttranslated"],"created":"2025-04-09T15:37","updated":"2026-12-20T00:32"}
 ---
 
 
