@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/N/Nebula/","title":"Nebula","tags":["Englishtexttranslated"],"created":"2024-10-24T16:06","updated":"2026-05-21T05:04"}
+{"dg-publish":true,"permalink":"/N/Nebula/","title":"Nebula","tags":["Englishtexttranslated"],"created":"2024-10-24T16:06","updated":"2026-12-20T00:28"}
 ---
 
 
