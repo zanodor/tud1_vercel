@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Feleség/","title":"Feleség","tags":["Englishtexttranslated","containscallouts"],"created":"2026-02-09T16:16","updated":"2026-05-21T05:03"}
+{"dg-publish":true,"permalink":"/F/Feleség/","title":"Feleség","tags":["Englishtexttranslated","containscallouts"],"created":"2026-02-09T16:16","updated":"2026-12-20T00:17"}
 ---
 
 
@@ -20,7 +20,7 @@ Másutt:
 > A magyar feleség képzet ősi (fél) sajátossága is tiltakozik ilyen feltételezés ellen. Ugyanakkor természetes a közösség férfi-irányítású szervezettsége támadásban és védelemben; ezzel szemben a családi, vagy a szertartások vezetésében a női oldal részvétele hangsúlyozott, ami ismert a magyar nagycsalád és Nagyasszony rendszerben szinte egészen a II. világháborúig. Közvetlen emlékei más kultúrákból is ismertek. Mindez azt bizonyítja, hogy a magyar hagyományos élet vitelében élt és máig nem szűnt meg a kettéosztott **félig: szeretetre (női szerepkör), félig: küzdelemre (férfi szerepkör) rendelt emberi szerepkör egységtudata**.  
 
 [[M/Magyar istencsalád\|Magyar istencsalád]] címnél is szó volt ezen fogalmakról:  
-Ahogy [[H/Hierogamy\|hierogamy]] és [[G/Gemini\|Gemini]] címnél is írtuk, a magyar istencsalád hím és női tagjai itt, ezen a téridőbeli pontos tartják szent nászukat (ahol a [[K/Kutyanemzés\|kutyanemzés]] is található). Mondhatnánk azt is, hogy a [[J/Jin és jang\|jin-jang]] ábra rögzített állapotában a közben [[K/Konty\|konty]] címnél is említett találkozás (nász) középen van. Ott azon címnél is szerepelt:  
+Ahogy [[H/Hierogamy\|hierogamy]] és [[GEMINI\|Gemini]] címnél is írtuk, a magyar istencsalád hím és női tagjai itt, ezen a téridőbeli pontos tartják szent nászukat (ahol a [[K/Kutyanemzés\|kutyanemzés]] is található). Mondhatnánk azt is, hogy a [[J/Jin és jang\|jin-jang]] ábra rögzített állapotában a közben [[K/Konty\|konty]] címnél is említett találkozás (nász) középen van. Ott azon címnél is szerepelt:  
 A régi kínai felfogás ![assets/Feleség_image1.png|right|100](/img/user/F/assets/Feles%C3%A9g_image1.png)  szerint a világmindenség két fő princípiuma a jin és a jang, a negatív vagy női, és a pozitív vagy férfi. Ennek a kettőnek a küzdelme, illetve olykor egymásba való átcsapása hoz létre minden mozgást (mely már az [[E/Eros\|Eros]] címnél írottakat idézi, de [[K/Kinetic\|kinetic]] címnél írottakat is lásd mozgásról).  
 Ez a küzdelem nem más, mint az, amit a [[S/Szíriusz\|Szíriusz]]hoz kapcsolt háború- és szerelem-istennő szerepkörökben is látunk: a küzdelem a szerelmi és háborús csatározásra értendő.  
 
