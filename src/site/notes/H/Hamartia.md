@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Hamartia/","title":"Hamartia","tags":["containscallouts","Englishtexttranslated"],"created":"2025-11-06T19:08","updated":"2026-05-29T22:42"}
+{"dg-publish":true,"permalink":"/H/Hamartia/","title":"Hamartia","tags":["containscallouts","Englishtexttranslated"],"created":"2025-11-06T19:08","updated":"2026-12-20T00:03"}
 ---
 
 
