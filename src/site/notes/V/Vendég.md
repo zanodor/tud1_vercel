@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/V/Vendég/","title":"Vendég","created":"2023-11-09T11:55","updated":"2026-05-29T22:44"}
+{"dg-publish":true,"permalink":"/V/Vendég/","title":"Vendég","created":"2023-11-09T11:55","updated":"2026-12-20T00:30"}
 ---
 
 
@@ -16,14 +16,14 @@ A kínai `bīn` = vendég. Mint a `vendég` szavunk előrésze: [[F/Fény\|fény
   
 
 Meglepő módon [[V/Venue\|venue]] címnél még az is elhangzik Jankovicstól, hogy vendég szavunk ősmagyar eredetű is lehet. Ha Jankovics Marcell tudná, milyen szép és tökéletesen a szóban forgó téma címéhez illő a jelentése...  
-Lásd még a [[H/Hostile\|hostile]] címnél írottakat. Lásd még idegen, jövevény és vándor témában [[H/Hágár\|Hágár]], [[P/Peregrine\|peregrine]], [[F/Foreign\|foreign]] és [[M/Migrate\|migrate]].  
+Lásd még a [[H/Hostile\|hostile]] címnél írottakat. Lásd még idegen, jövevény és vándor témában [[H/Hágár\|Hágár]], [[P/Peregrine\|peregrine]], [[F/Foreign\|foreign]] és [[M/Migrate\|migrate]].
 
 <!--section: 3-->
 ## Alternatív levezetése
 
 <!--section: 3.1-->
 Már [[L/Light\|light]] címnél két tucat példával bizonyítottuk, hogy ha adott A és B adat (szóalak), nem kell rögtön összekötni őket, hanem az alapszavak ismeretében közös eredetüket kell megpróbálni feltárni.  
-Az alábbiakban a vendég 'jövevény' értelmezéséről lesz szó.  
+Az alábbiakban a vendég 'jövevény' értelmezéséről lesz szó.
 
 <!--section: 4-->
 #### Mózes Huba...
@@ -45,10 +45,10 @@ Aztán ott van az [[O/Oszét jövevényszavak\|oszét jövevényszavak]] helyen 
 
 A legkézenfekvőbb azt mondani, hogy a velencei venét (vesd össze a [[V/Vend\|vend]] és [[P/Pannon\|pannon]] nevekkel) mind régi magyar, vagy ha úgy tetszik őseurópai nevek, azaz a végső megoldás [[F/Fény\|fény]] szavunk, csak nem mindegy, mennyi logikai lépcső marad ki.  
 
-És ha már logika: nemcsak a magyar szempontból nézve vendég az idegen, mert más nyelvben jövevényt jelent, továbbá azt feltételezni, hogy a jövevény mindig velencei, értelmetlen, de azt is hogy, a latin `venire` = jönni ige (lásd [[V/Venue\|venue]]) Velence Venetia nevéhez lenne köthető. Ahogy Magyar Adorján részéről elhangzott, ennek a névnek már korábban hajós [[V/Vándor\|vándor]], kereskedő ([[V/Vendor\|vendor]]) értelme volt.  
+És ha már logika: nemcsak a magyar szempontból nézve vendég az idegen, mert más nyelvben jövevényt jelent, továbbá azt feltételezni, hogy a jövevény mindig velencei, értelmetlen, de azt is hogy, a latin `venire` = jönni ige (lásd [[V/Venue\|venue]]) Velence Venetia nevéhez lenne köthető. Ahogy Magyar Adorján részéről elhangzott, ennek a névnek már korábban hajós [[V/Vándor\|vándor]], kereskedő ([[V/Vendor\|vendor]]) értelme volt.
 
 <!--section: 5-->
 ## Lábjegyzetek
 
 [^1]: Lábjegyzet:  
-Jankovics Marcell Ahol a madár se jár című könyvében ennek egy kisebb fejezetet szánt: Az isteni vendég.  
+Jankovics Marcell Ahol a madár se jár című könyvében ennek egy kisebb fejezetet szánt: Az isteni vendég.
