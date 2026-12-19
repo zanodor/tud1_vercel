@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/P/Palást/","title":"Palást","created":"2025-04-29T10:02","updated":"2026-11-15T11:10"}
+{"dg-publish":true,"permalink":"/P/Palást/","title":"Palást","created":"2025-04-29T10:02","updated":"2026-12-20T00:42"}
 ---
 
 
