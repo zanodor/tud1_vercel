@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/V/Vár/","title":"Vár","tags":["Englishtexttranslated","containstransclusions","containscallouts"],"created":"2026-02-08T03:29","updated":"2026-12-08T23:41"}
+{"dg-publish":true,"permalink":"/V/Vár/","title":"Vár","tags":["Englishtexttranslated","containstransclusions","containscallouts"],"created":"2026-02-08T03:29","updated":"2026-12-20T00:12"}
 ---
 
 
