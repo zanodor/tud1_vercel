@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/D/Dad/","title":"Dad","tags":["Englishtexttranslated"],"created":"2024-04-25T12:55","updated":"2026-08-09T18:00"}
+{"dg-publish":true,"permalink":"/D/Dad/","title":"Dad","tags":["Englishtexttranslated"],"created":"2024-04-25T12:55","updated":"2026-12-20T00:28"}
 ---
 
 
