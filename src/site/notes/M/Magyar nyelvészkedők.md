@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Magyar nyelvészkedők/","title":"Magyar nyelvészkedők","tags":["containscallouts"],"created":"2023-11-19T03:30","updated":"2026-06-13T23:56"}
+{"dg-publish":true,"permalink":"/M/Magyar nyelvészkedők/","title":"Magyar nyelvészkedők","tags":["containscallouts"],"created":"2023-11-19T03:30","updated":"2026-12-20T00:07"}
 ---
 
 
