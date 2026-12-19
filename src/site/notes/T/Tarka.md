@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tarka/","title":"Tarka","created":"2023-11-14T03:20","updated":"2026-11-21T01:12"}
+{"dg-publish":true,"permalink":"/T/Tarka/","title":"Tarka","created":"2023-11-14T03:20","updated":"2026-12-19T17:26"}
 ---
 
 
@@ -15,10 +15,10 @@ Lényegében azt kell látni, hogy az egész csillagos ég (tarka) megszemélyes
 
 #### Péterfai János írja:
 
-> A [[T/Tiri\|Tiri]]-Tarka hármas tarka, és az állatvilágban jól megfigyelhető a hármas szín, amit őseink külön szóval is jelöltek. Mivel a Tir, Tér, Tár Csillag is, ezért a Tiri az égbolt színes csillagaira is vonatkozik.  
+> A Tiri-Tarka hármas tarka, és az állatvilágban jól megfigyelhető a hármas szín, amit őseink külön szóval is jelöltek. Mivel a Tir, Tér, Tár Csillag is, ezért a Tiri az égbolt színes csillagaira is vonatkozik.  
 
 A Hamlet Malma című könyv 152. oldalán áll:  
-A [[S/Szampó\|Szampó]] nem más, mint maga az ég. A kirjokansi, "sokszínű, tarka", mint állandó jelző, valóban használatos volt a mennyboltozat tetejére a finn népköltészetben, mint Comparetti és mások régen kimutatták.  
+> A [[S/Szampó\|Szampó]] nem más, mint maga az ég. A kirjokansi, "sokszínű, tarka", mint állandó jelző, valóban használatos volt a mennyboltozat tetejére a finn népköltészetben, mint Comparetti és mások régen kimutatták.  
 
 #### Jankovics Marcell Ahol a madár se jár...
 
