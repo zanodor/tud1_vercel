@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/E/Ecliptic/","title":"Ecliptic","tags":["Englishtexttranslated","containscallouts"],"created":"2023-11-17T06:56","updated":"2026-06-13T23:22"}
+{"dg-publish":true,"permalink":"/E/Ecliptic/","title":"Ecliptic","tags":["Englishtexttranslated","containscallouts"],"created":"2023-11-17T06:56","updated":"2026-12-19T17:26"}
 ---
 
 
@@ -89,8 +89,6 @@ Másrészt a kerékagy világkerék (nevezhetjük [[H/Hamlet malma\|Hamlet malm�
 John M. Jenkins egyik fontosnak tekinthető észrevétele, hogy a Tejút rávetíthető a földi hegyvonulatok vonalára. [[S/Szikla\|Szikla]] és [[S/Szümplegádok\|szümplegádok]] címnél volt arról még szó, hogy a Tejút nemcsak folyó, de hegyvonulat is lehet.  
 Érdekes, hogy a berajzolás alapján az ekliptika az [[O/Oroszlán-Vízöntő tengely\|Oroszlán-Vízöntő tengely]]re kerül. Lásd a csatolt képen.  
 ![assets/Ecliptic_image7.png|fix_dark fix_light|840](/img/user/E/assets/Ecliptic_image7.png)  
-
-Az Analemma-görbe a nap éves járása, de nyilván nem csillagászati, hanem fotós kifejezés lehet.  
 
 ## Ekliptika etimológiai vizsgálata
 
