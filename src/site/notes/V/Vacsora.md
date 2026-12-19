@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/V/Vacsora/","title":"Vacsora","tags":["titleandheadingonedontmatch"],"created":"2024-03-04T16:35","updated":"2026-04-24T09:40"}
+{"dg-publish":true,"permalink":"/V/Vacsora/","title":"Vacsora","tags":["titleandheadingonedontmatch"],"created":"2024-03-04T16:35","updated":"2026-12-20T00:47"}
 ---
 
 
