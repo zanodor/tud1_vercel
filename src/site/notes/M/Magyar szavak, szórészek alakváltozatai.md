@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Magyar szavak, szórészek alakváltozatai/","title":"Magyar szavak, szórészek alakváltozatai","tags":["containscallouts"],"created":"2023-11-04T11:49","updated":"2026-11-21T01:08"}
+{"dg-publish":true,"permalink":"/M/Magyar szavak, szórészek alakváltozatai/","title":"Magyar szavak, szórészek alakváltozatai","tags":["containscallouts"],"created":"2023-11-04T11:49","updated":"2026-12-20T00:06"}
 ---
 
 
