@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/Goal/","title":"Goal","tags":["containscallouts"],"created":"2024-11-23T05:08","updated":"2026-07-03T23:14"}
+{"dg-publish":true,"permalink":"/G/Goal/","title":"Goal","tags":["containscallouts"],"created":"2024-11-23T05:08","updated":"2026-12-20T00:51"}
 ---
 
 
