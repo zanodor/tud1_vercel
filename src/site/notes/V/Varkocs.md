@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/V/Varkocs/","title":"Varkocs","created":"2024-05-08T15:40","updated":"2026-06-13T23:23"}
+{"dg-publish":true,"permalink":"/V/Varkocs/","title":"Varkocs","created":"2024-05-08T15:40","updated":"2026-12-20T00:20"}
 ---
 
 
