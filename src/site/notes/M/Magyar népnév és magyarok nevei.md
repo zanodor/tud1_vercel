@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Magyar népnév és magyarok nevei/","title":"Magyar népnév és a magyarok nevei","tags":["containstransclusions"],"created":"2025-09-29T02:33","updated":"2026-11-21T01:06"}
+{"dg-publish":true,"permalink":"/M/Magyar népnév és magyarok nevei/","title":"Magyar népnév és a magyarok nevei","tags":["containstransclusions"],"created":"2025-09-29T02:33","updated":"2026-12-19T23:52"}
 ---
 
 
