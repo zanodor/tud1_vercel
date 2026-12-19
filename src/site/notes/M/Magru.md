@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Magru/","title":"Magru","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-10-29T07:02","updated":"2026-09-28T01:37"}
+{"dg-publish":true,"permalink":"/M/Magru/","title":"Magru","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-10-29T07:02","updated":"2026-12-20T00:49"}
 ---
 
 
