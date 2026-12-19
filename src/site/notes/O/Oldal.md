@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/O/Oldal/","title":"Oldal","created":"2024-11-05T15:11","updated":"2026-04-20T22:24"}
+{"dg-publish":true,"permalink":"/O/Oldal/","title":"Oldal","created":"2024-11-05T15:11","updated":"2026-12-20T00:51"}
 ---
 
 
