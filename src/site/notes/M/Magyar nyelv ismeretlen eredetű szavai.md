@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Magyar nyelv ismeretlen eredetű szavai/","title":"Magyar nyelv ismeretlen eredetű szavai","tags":["Englishtexttranslated","containscallouts"],"created":"2023-12-27T05:53","updated":"2026-11-15T11:09"}
+{"dg-publish":true,"permalink":"/M/Magyar nyelv ismeretlen eredetű szavai/","title":"Magyar nyelv ismeretlen eredetű szavai","tags":["Englishtexttranslated","containscallouts"],"created":"2023-12-27T05:53","updated":"2026-12-20T00:28"}
 ---
 
 
