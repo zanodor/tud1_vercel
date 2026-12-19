@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tűz/","title":"Tűz","tags":["containscallouts","Englishtexttranslated"],"created":"2024-12-18T11:46","updated":"2026-12-08T23:40"}
+{"dg-publish":true,"permalink":"/T/Tűz/","title":"Tűz","tags":["containscallouts","Englishtexttranslated"],"created":"2024-12-18T11:46","updated":"2026-12-19T23:51"}
 ---
 
 
