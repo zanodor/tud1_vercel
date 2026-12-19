@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kampó/","title":"Kampó","created":"2023-10-19T03:25","updated":"2026-06-12T22:46"}
+{"dg-publish":true,"permalink":"/K/Kampó/","title":"Kampó","created":"2023-10-19T03:25","updated":"2026-12-20T00:45"}
 ---
 
 
