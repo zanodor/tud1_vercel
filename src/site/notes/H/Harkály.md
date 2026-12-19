@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Harkály/","title":"Harkály","created":"2023-10-21T04:51","updated":"2026-03-25T02:22"}
+{"dg-publish":true,"permalink":"/H/Harkály/","title":"Harkály","created":"2023-10-21T04:51","updated":"2026-12-20T00:59"}
 ---
 
 
