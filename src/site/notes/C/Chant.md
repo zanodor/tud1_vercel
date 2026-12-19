@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/C/Chant/","title":"Chant","created":"2023-11-18T11:45","updated":"2026-06-19T22:16"}
+{"dg-publish":true,"permalink":"/C/Chant/","title":"Chant","created":"2023-11-18T11:45","updated":"2026-12-20T00:44"}
 ---
 
 
