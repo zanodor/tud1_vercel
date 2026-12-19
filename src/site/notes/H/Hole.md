@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Hole/","title":"Hole","created":"2025-07-12T23:53","updated":"2026-12-08T23:43"}
+{"dg-publish":true,"permalink":"/H/Hole/","title":"Hole","created":"2025-07-12T23:53","updated":"2026-12-20T00:47"}
 ---
 
 
