@@ -13,8 +13,8 @@
   <updated>{{ collections.notes | getNewestCollectionItemDate | dateToRfc3339 }}</updated>
   <id>{{ meta.siteBaseUrl }}</id>
   {%- set feedLimit = 50 -%}
-  {%- for note in collections.note | reverse -%}
-  {%- if loop.index <= feedLimit and note.url != "/" -%}
+  {%- for note in collections.note | reverse | head(feedLimit) -%}
+  {%- if note.url != "/" -%}
   <entry>
     <title>{%- if note.title -%}{{ note.title }}{%- else -%}{{ note.fileSlug }}{%- endif -%}</title>
     <updated>{%- if note.data.updated -%}{{ note.data.updated | dateToZulu }}{%- else -%}{{ note.date | dateToRfc3339 }}{%- endif -%}</updated>

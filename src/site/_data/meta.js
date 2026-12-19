@@ -6,6 +6,7 @@ module.exports = async (data) => {
   if (baseUrl && !baseUrl.startsWith("http")) {
     baseUrl = "https://" + baseUrl;
   }
+  baseUrl = baseUrl.replace(/\/+$/, "");
   let themeStyle = globSync("src/site/styles/_theme.*.css")[0] || "";
 
   // Check for logo file (supports multiple image formats)
@@ -98,6 +99,7 @@ module.exports = async (data) => {
     siteLogoPath: logoPath,
     mainLanguage: process.env.SITE_MAIN_LANGUAGE || "en",
     siteBaseUrl: baseUrl,
+    disallowCrawlers: process.env.DG_DISALLOW_CRAWLERS === "true",
     styleSettingsCss,
     uiStrings,
     buildDate: new Date(),

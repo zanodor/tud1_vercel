@@ -418,6 +418,12 @@
                 e.preventDefault();
                 toggleSearch();
             }
+            const activeEl = document.activeElement;
+            const isTyping = activeEl && (['INPUT', 'TEXTAREA', 'SELECT'].includes(activeEl.tagName) || activeEl.isContentEditable);
+            if (!isTyping && e.key === '/') {
+                e.preventDefault();
+                toggleSearch();
+            }
             if (e.key === 'Escape') {
                 document.getElementById('globalsearch').classList.remove('active');
             }
