@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Bolyai János/","title":"Bolyai János","created":"2024-04-21T14:22","updated":"2026-05-04T18:07"}
+{"dg-publish":true,"permalink":"/B/Bolyai János/","title":"Bolyai János","created":"2024-04-21T14:22","updated":"2026-12-20T00:21"}
 ---
 
 
