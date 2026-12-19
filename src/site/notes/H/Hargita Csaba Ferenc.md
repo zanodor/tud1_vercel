@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Hargita Csaba Ferenc/","title":"Hargita Csaba Ferenc","tags":["containscallouts","szerző"],"created":"2026-03-08T17:00","updated":"2026-09-28T01:36"}
+{"dg-publish":true,"permalink":"/H/Hargita Csaba Ferenc/","title":"Hargita Csaba Ferenc","tags":["containscallouts","szerző"],"created":"2026-03-08T17:00","updated":"2026-12-20T00:23"}
 ---
 
 
