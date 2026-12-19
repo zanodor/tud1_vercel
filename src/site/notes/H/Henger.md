@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Henger/","title":"Henger","tags":["Englishtexttranslated"],"created":"2024-11-19T11:20","updated":"2026-05-01T22:30"}
+{"dg-publish":true,"permalink":"/H/Henger/","title":"Henger","tags":["Englishtexttranslated"],"created":"2024-11-19T11:20","updated":"2026-12-20T00:42"}
 ---
 
 
