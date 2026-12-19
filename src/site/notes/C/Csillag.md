@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/C/Csillag/","title":"Csillag","created":"2024-05-09T17:16","updated":"2026-06-13T23:22"}
+{"dg-publish":true,"permalink":"/C/Csillag/","title":"Csillag","created":"2024-05-09T17:16","updated":"2026-12-20T00:16"}
 ---
 
 
