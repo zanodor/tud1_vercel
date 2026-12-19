@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/W/Well/","title":"Well","tags":["titleandheadingonedontmatch","containstransclusions","multipleentries","stitched"],"created":"2025-09-24T16:18","updated":"2026-08-09T18:03"}
+{"dg-publish":true,"permalink":"/W/Well/","title":"Well","tags":["titleandheadingonedontmatch","containstransclusions","multipleentries","stitched"],"created":"2025-09-24T16:18","updated":"2026-12-20T00:48"}
 ---
 
 
