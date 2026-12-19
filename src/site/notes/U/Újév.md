@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/U/Újév/"}
+{"dg-publish":true,"permalink":"/U/Újév/","title":"Újév","tags":["Englishtexttranslated"],"created":"2023-11-13T05:49","updated":"2026-12-19T17:24"}
 ---
 
 
@@ -40,9 +40,11 @@ Azt pedig tudjuk, [[H/Half\|half]], [[F/Félév\|félév]] és [[K/Káin és Áb
 ...című könyvében is írja:  
 > A XX. században Dél-Amerikában Ross professzor, hazánkban Beély Sándor mérnök megtérképezte a Nap útját. Egy éven át figyelték a Nap éves útját és annak napi elmozdulását póznák árnyéka segítségével, a földön kijelölve. A végtelen nyolcas /[[L/Lemniszkáta\|lemniszkáta]]/ formájára emlékeztető fekvő nyolcas rajzolódott ki a földön. A Nap a fekvő nyolcas mindkét hurkában spirál /csira vonalat/ formált. A nyári csira vonal tömörebb, sűrűbb volt, a téli lazább nagyobb körökkel.  
 
-Fontos észrevenni a spirálokban az ellentétes forgásirányt is, ahogyan a Johan Oldenkamp ábráiban is ezt látjuk. - [[C/Csigavonal\|Csigavonal]] címnél egy másik kutató is szól ugyanerről a témáról. - [[O/Obeliszk\|Obeliszk]] címnél is szerepelt a Nap éves útjának követése kapcsán kísérlet.  
+Fontos észrevenni a spirálokban az ellentétes forgásirányt is, ahogyan a Johan Oldenkamp ábráiban is ezt látjuk.
+- [[C/Csigavonal\|Csigavonal]] címnél egy másik kutató is szól ugyanerről a témáról.
+- [[O/Obeliszk\|Obeliszk]] címnél is szerepelt a Nap éves útjának követése kapcsán kísérlet.  
 
-Az Ősi Gyökér 2012/2-4. sz. megjelent A Szent Korona és a lemniszkáta című cikkében Végh Tibor a Szent Korona tervezésében is láttatja a fenti összefüggéseket.  
+Végh Tibor A Szent Korona és a lemniszkáta című, az Ősi Gyökér 2012/2-4. sz. megjelent cikkében a Szent Korona tervezésében is láttatja a fenti összefüggéseket.  
 [[A/Az aranyhajú királyfik mese\|Az aranyhajú királyfik mese]] Gyárfás Ágnes féle elemzésében is szó esik a Szíriusz által szabott [[F/Félév\|félév]]ekről:  
 > A cselekmény főszereplője az Orion, a király. Fiatalon megörökli a trónt és élete felszálló ágba lép ezáltal. Aztán ez még fokozódik, midőn vadászat közben az erdőben szert tesz egy tündérfeleségre, aki két szép aranyhajú fiút ígér neki. Aztán a király leszállóban, elmegy háborúskodni, és otthon hagyja ifjú hitvesét. A tündérfeleség a Szíriusz akkor van delelőn, midőn az Orion leszáll \[de ez hogy lehet\]. Boldog ifjú feleségként megszüli aranyhajú fiait, aztán leszálló ágba kerül, mert a banya a kutya kölyköket teszi mellé, és az ikreket vízre, vagyis a Tejútra bocsátja. A Szíriusz egy fél évre eltűnik, ezt a mese úgy fejezi ki, hogy a hazatérő király, az Orion derékig földbe ásatja gyönyörű feleségét. A királyné, mint Szíriusz egy fél évig tündököl, egy fél évig láthatatlan. A derekunk, testünk felezővonala, ezért kell félig eltűnnie a királynőnek, mert egy fél év az ő láthatatlan ideje. Az Orion a Nap születésének tanúja. A Szíriusz a nyári napéjegyenlőség királynője. És a király nyáron ismerte meg az erdőben tündérlány feleségét.  
 > ...  
