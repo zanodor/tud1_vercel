@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szláv és török jövevényszavak/","title":"Szláv és török jövevényszavak","tags":["containstransclusions"],"created":"2025-03-08T20:46","updated":"2026-08-09T17:52"}
+{"dg-publish":true,"permalink":"/S/Szláv és török jövevényszavak/","title":"Szláv és török jövevényszavak","tags":["containstransclusions"],"created":"2025-03-08T20:46","updated":"2026-12-19T23:58"}
 ---
 
 
