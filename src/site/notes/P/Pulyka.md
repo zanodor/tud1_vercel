@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/P/Pulyka/","title":"Pulyka","created":"2023-10-25T02:46","updated":"2026-03-06T16:22"}
+{"dg-publish":true,"permalink":"/P/Pulyka/","title":"Pulyka","created":"2023-10-25T02:46","updated":"2026-12-19T17:27"}
 ---
 
 
