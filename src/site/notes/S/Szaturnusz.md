@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szaturnusz/","title":"Szaturnusz","tags":["Englishtexttranslated"],"created":"2024-02-28T02:45","updated":"2026-11-21T01:05"}
+{"dg-publish":true,"permalink":"/S/Szaturnusz/","title":"Szaturnusz","tags":["Englishtexttranslated"],"created":"2024-02-28T02:45","updated":"2026-12-19T17:24"}
 ---
 
 
@@ -47,7 +47,7 @@ Varga Zsigmond Az ősmagyar mitológia sumir és ural-altáji öröksége című
 
 Robert Brown Jr. Primitive Constellations of the Greeks, Phoenicians and Babylonians című könyvének (első kötetének) 335. oldalán is arról van szó, hogy a Szaturnusz Nap-aspektusú. Nem véletlen, hogy a görög [[K/Kronosz\|Kronosz]] neve is a Nap K-R vázú nevéből alakult.  
 Persze ez korántsem jelenti azt, hogy Kronosz nevének eredete nem lehetne ismét női név ([[C/Crone\|crone]] éppen ilyen név is, de másutt, talán [[K/Korona\|korona]] címnél is volt szó ilyen szavakról); persze Kronosz már a kimért ciklikus idő istene, míg a végtelen [[I/Idő\|idő]] az, amely az istenanyához tartozó.  
-Amire itt végül is ki akarok lyukadni az az, hogy a halállal, sötétséggel kapcsolatba hozott **Szaturnusz éppúgy lehetett nőiség**i, mint a Hold. Lám, Falvay Károly Nagyboldogasszony című könyvének 326. oldalán elő is jön szakrális-lakodalmi kontextusban Szaturnusz asszonyként értelmezve, de mintha Németh Gergely [Szent Koronáról szóló előadásában](https://youtu.be/6FUOz2WibiM) is úgy emlékeznék, mintha Szaturnusz nőiségként jött volna elő.  
+Amire itt végül is ki akarok lyukadni az az, hogy a halállal, sötétséggel kapcsolatba hozott **Szaturnusz éppúgy lehetett nőiség**i, mint a Hold. Lám, Falvay Károly Nagyboldogasszony című könyvének 326. oldalán elő is jön szakrális-lakodalmi kontextusban Szaturnusz asszonyként értelmezve, de mintha Németh Gergely [Szent Koronáról szóló előadásában](https://www.youtube.com/watch?v=3t4XaAoLcoc) is úgy emlékeznék, mintha Szaturnusz nőiségként jött volna elő.  
 
 Folytatásként Jankovics Marcell A Nap könyve című könyvének passzusa jöjjön:  
 > A még szabad szemmel látható legkülső bolygó a lassú járású, sárga fényű Szaturnusz. Babilonban Ninib ([[N/Ningirsu\|Ningirszu]], [[N/Ninurta\|Ninurta]]), Hellaszban Kronosz néven tisztelték, Rómában a bolygónak nevet adó Saturnus isten védnöksége alá tartozott. Ninib és Kronosz is napisten lehetett eredetileg.  
