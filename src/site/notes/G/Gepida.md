@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/Gepida/","title":"Gepida","created":"2026-04-06T16:38","updated":"2026-06-05T20:53"}
+{"dg-publish":true,"permalink":"/G/Gepida/","title":"Gepida","created":"2026-04-06T16:38","updated":"2026-12-20T00:48"}
 ---
 
 
