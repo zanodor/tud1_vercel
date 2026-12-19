@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Toldi Miklós/","title":"Toldi Miklós","tags":["containstransclusions"],"created":"2023-11-02T11:01","updated":"2026-08-09T18:04"}
+{"dg-publish":true,"permalink":"/T/Toldi Miklós/","title":"Toldi Miklós","tags":["containstransclusions"],"created":"2023-11-02T11:01","updated":"2026-12-20T00:54"}
 ---
 
 
