@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Határ/","title":"Határ","tags":["Englishtexttranslated"],"created":"2024-11-19T19:55","updated":"2026-05-29T22:43"}
+{"dg-publish":true,"permalink":"/H/Határ/","title":"Határ","tags":["Englishtexttranslated"],"created":"2024-11-19T19:55","updated":"2026-12-20T00:21"}
 ---
 
 
