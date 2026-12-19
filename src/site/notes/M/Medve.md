@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Medve/","title":"Medve","tags":["Englishtexttranslated"],"created":"2023-10-14T05:41","updated":"2026-11-21T01:09"}
+{"dg-publish":true,"permalink":"/M/Medve/","title":"Medve","tags":["Englishtexttranslated"],"created":"2023-10-14T05:41","updated":"2026-12-19T17:26"}
 ---
 
 
@@ -35,7 +35,7 @@ A leplet [[M/MISZ\|MISZ]] címnél (az ott szereplő diagramok alapján is) rán
 #### Jankovics Marcell írja:
 
 > A vadásztársaságnak tagja még Favtna, más néven **Tiermesz, a medve** alakban járó lapp ég/viharisten \[az ég illetve menny neve is lapp nyelven Kandra Kabos adata szerint\]. A finn szerzők az Ökörhajcsár (Bootes) csillagképpel azonosítják. A csillagisten megfeszített és nyilakat lövöldöző íja a [[J/Jávor\|jávor]]szarvas csillagzatra "mutató" Nagy Medve (Ursa Maior) csillagkép.  
-> Bár ideillő lapp nevét a szerzők nem közlik, az égi mondában \[a Joseph Fontenrose Orionjában is taglalt görög mítoszokhoz hasonlóan\] a Tejút mentén folyik a vadászat.  
+> Bár ideillő lapp nevét a szerzők nem közlik, az égi mondában \[a Joseph Fontenrose Orion, The Myth of the Hunter and the Huntress c. könyvében is taglalt görög mítoszokhoz hasonlóan\] a Tejút mentén folyik a vadászat.  
 > A Jávorszarvas csillagzat, az Orion és az Ikrek egyaránt a Tejút csillagképei. Bizonyos értelemben a Kis Medve (Ursa Minor) is beleillik a képbe. Egy följegyzés szerint ui., amikor Favtna (Tiermesz) nem vadászik, íját szögre, a Sarkcsillagra (Polaris) akasztja; ez a Kis Medve csillagkép legfényesebb csillaga. (A két Medve csillagzat ilyetén együvé kapcsolása általános; lásd a Kis Medve – Nagy Medve, Kis Göncöl – Nagy Göncöl neveket.) Alapos okunk van arra is, hogy a Bika csillagképet (Taurus) – ennek vállán kotlik a Fiastyúk – szintén a menekülő szarvasok csapatába soroljuk, ám ennek bizonyítása már szétfeszítené írásunk kereteit.  
 - Ahogy [[C/Csudaszarvas\|Csudaszarvas]] címnél is írtuk, Jankovics Marcell Cirlot Dictionary of Symbols című könyvéből is vette gondolatait.
 
@@ -91,6 +91,6 @@ Fals etimológiák miatt inkább ne.
 A holtak lelkeinek bírálásáról is lehet még itt szó; bír szavunk is többértelmű. Lásd még legutóbb [[B/Bier\|bier]] címnél írottakat.  
 
 [^5]: Lábjegyzet:  
-Joseph Fontenrose Orionjában is szó van a Kallisztó Artemisz azonosságról (Artemisz mellékneve volt eredetileg, szépségére utalva).  
+Joseph Fontenrose Orion, The Myth of the Hunter and the Huntress c. könyvében is szó van a Kallisztó Artemisz azonosságról (Artemisz mellékneve volt eredetileg, szépségére utalva).  
 De Artemisz diófaistennő is:  
 Jankovics Marcell említ biz. karüatidákat, akik a karüai Artemisz diófaistennő papnői voltak/lehettek.  
