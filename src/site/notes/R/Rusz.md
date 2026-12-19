@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/R/Rusz/","title":"Rusz","tags":["Englishtexttranslated","containscallouts"],"created":"2024-10-26T21:20","updated":"2026-09-28T01:35"}
+{"dg-publish":true,"permalink":"/R/Rusz/","title":"Rusz","tags":["Englishtexttranslated","containscallouts"],"created":"2024-10-26T21:20","updated":"2026-12-20T00:15"}
 ---
 
 
