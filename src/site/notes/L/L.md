@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/L/L/","title":"L","tags":["Englishtexttranslated"],"created":"2026-01-30T18:02","updated":"2026-06-05T20:51"}
+{"dg-publish":true,"permalink":"/L/L/","title":"L","tags":["Englishtexttranslated"],"created":"2026-01-30T18:02","updated":"2026-12-20T00:09"}
 ---
 
 
