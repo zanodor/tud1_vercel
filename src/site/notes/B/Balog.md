@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Balog/","title":"Balog","tags":["Englishtexttranslated","containstransclusions"],"created":"2024-10-23T20:07","updated":"2026-06-05T20:51"}
+{"dg-publish":true,"permalink":"/B/Balog/","title":"Balog","tags":["Englishtexttranslated","containstransclusions"],"created":"2024-10-23T20:07","updated":"2026-12-19T23:57"}
 ---
 
 
