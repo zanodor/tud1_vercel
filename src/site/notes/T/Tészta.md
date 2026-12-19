@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tészta/","title":"Tészta","created":"2025-03-14T01:45","updated":"2026-04-24T09:40"}
+{"dg-publish":true,"permalink":"/T/Tészta/","title":"Tészta","created":"2025-03-14T01:45","updated":"2026-12-20T00:44"}
 ---
 
 
