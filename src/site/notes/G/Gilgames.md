@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/Gilgames/","title":"Gilgames","tags":["containscallouts"],"created":"2024-10-25T19:00","updated":"2026-05-15T22:33"}
+{"dg-publish":true,"permalink":"/G/Gilgames/","title":"Gilgames","tags":["containscallouts"],"created":"2024-10-25T19:00","updated":"2026-12-20T00:04"}
 ---
 
 
