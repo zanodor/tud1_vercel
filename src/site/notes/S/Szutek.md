@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szutek/","title":"Szutek","tags":["Englishtexttranslated"],"created":"2023-10-31T08:25","updated":"2026-08-09T17:54"}
+{"dg-publish":true,"permalink":"/S/Szutek/"}
 ---
 
 
