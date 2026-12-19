@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Sofa/","title":"Sofa","created":"2023-11-08T05:36","updated":"2026-06-19T22:16"}
+{"dg-publish":true,"permalink":"/S/Sofa/","title":"Sofa","created":"2023-11-08T05:36","updated":"2026-12-20T00:42"}
 ---
 
 # Sofa
