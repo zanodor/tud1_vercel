@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Sugar/","title":"Sugar","tags":["titleandheadingonedontmatch","containstransclusions","containscallouts"],"created":"2025-10-17T00:43","updated":"2026-06-05T20:52"}
+{"dg-publish":true,"permalink":"/S/Sugar/","title":"Sugar","tags":["titleandheadingonedontmatch","containstransclusions","containscallouts"],"created":"2025-10-17T00:43","updated":"2026-12-20T00:21"}
 ---
 
 
