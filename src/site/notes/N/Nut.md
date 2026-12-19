@@ -1,11 +1,11 @@
 ---
-{"dg-publish":true,"permalink":"/N/Nut/","title":"Nut","tags":["titleandheadingonedontmatch","multipleentries","stitched","Englishtexttranslated"],"created":"2025-05-29T16:57","updated":"2026-12-19T17:24"}
+{"dg-publish":true,"permalink":"/N/Nut/","title":"Nut","tags":["titleandheadingonedontmatch","multipleentries","stitched","Englishtexttranslated"],"created":"2025-05-29T16:57","updated":"2026-12-19T17:28"}
 ---
 
-ee
+
 # Nut 1)
 
-Nut-Ízisz (Ízisz később következett) megfelel a sumér-babiloni [[I/Inanna\|Inanna]]-[[I/Istár\|Istár]]nak és így a [[M/Magna Mater\|Magna Mater]] fogalmának, valamint a [[M/Magyar\|magyar]] [[T/Tündér Ilona\|Tündér Iloná]]nak és [[B/Boldogasszony\|Boldogasszony]]nak, valamint a római [[D/Diana\|Dianá]]nak és [[J/Juno\|Junó]]nak, a görög [[H/Héra\|Hérá]]nak, [[A/Artemisz\|Artemisz]]nek, a szír-asszír [[S/Szemirámisz\|Szemirámisz]]nak és sok más alaknak.  
+Nut-Ízisz megfelel a sumér-babiloni [[I/Inanna\|Inanna]]-[[I/Istár\|Istár]]nak és így a [[M/Magna Mater\|Magna Mater]] fogalmának, valamint a [[M/Magyar\|magyar]] [[T/Tündér Ilona\|Tündér Iloná]]nak és [[B/Boldogasszony\|Boldogasszony]]nak, valamint a római [[D/Diana\|Dianá]]nak és [[J/Juno\|Junó]]nak, a görög [[H/Héra\|Hérá]]nak, [[A/Artemisz\|Artemisz]]nek, a szír-asszír [[S/Szemirámisz\|Szemirámisz]]nak és sok más alaknak.  
 ![assets/NutGoddess_image1.png|fix_dark fix_light|840](/img/user/N/assets/NutGoddess_image1.png)  
 ![assets/NutGoddess_image3.png|fix_dark fix_light|840](/img/user/N/assets/NutGoddess_image3.png)  
 
