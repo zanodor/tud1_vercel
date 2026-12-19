@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kosár/","title":"Kosár","created":"2025-09-29T02:38","updated":"2026-07-03T23:13"}
+{"dg-publish":true,"permalink":"/K/Kosár/","title":"Kosár","created":"2025-09-29T02:38","updated":"2026-12-20T00:30"}
 ---
 
 
