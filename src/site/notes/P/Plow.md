@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/P/Plow/","title":"Plow","tags":["Englishtexttranslated"],"created":"2025-03-06T02:36","updated":"2026-05-29T22:44"}
+{"dg-publish":true,"permalink":"/P/Plow/","title":"Plow","tags":["Englishtexttranslated"],"created":"2025-03-06T02:36","updated":"2026-12-20T00:38"}
 ---
 
 
