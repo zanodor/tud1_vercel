@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tiszabezdédi tarsolylemez/","title":"Tiszabezdédi tarsolylemez","created":"2023-11-19T06:35","updated":"2026-11-15T11:09"}
+{"dg-publish":true,"permalink":"/T/Tiszabezdédi tarsolylemez/","title":"Tiszabezdédi tarsolylemez","created":"2023-11-19T06:35","updated":"2026-12-20T00:23"}
 ---
 
 
