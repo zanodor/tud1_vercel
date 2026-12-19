@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/N/Nemeszisz/","title":"Nemeszisz","tags":["Englishtexttranslated"],"created":"2023-10-14T07:03","updated":"2026-07-18T22:53"}
+{"dg-publish":true,"permalink":"/N/Nemeszisz/","title":"Nemeszisz","tags":["Englishtexttranslated"],"created":"2023-10-14T07:03","updated":"2026-12-20T00:37"}
 ---
 
 
