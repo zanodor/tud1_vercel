@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Hangátvetés/","title":"Hangátvetés","created":"2023-12-25T10:36","updated":"2026-08-20T17:37"}
+{"dg-publish":true,"permalink":"/H/Hangátvetés/","title":"Hangátvetés","created":"2023-12-25T10:36","updated":"2026-12-20T00:49"}
 ---
 
 
