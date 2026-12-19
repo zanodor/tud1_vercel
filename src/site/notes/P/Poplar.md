@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/P/Poplar/","title":"Poplar","created":"2023-12-03T05:13","updated":"2026-05-29T22:45"}
+{"dg-publish":true,"permalink":"/P/Poplar/","title":"Poplar","created":"2023-12-03T05:13","updated":"2026-12-20T00:48"}
 ---
 
 
@@ -17,7 +17,7 @@ Nyárfa. Ófrancia `poplier` és latin `populus` szavakat hoz rá Oxford. Ez ut�
 - Egyértelmű [[N/Népetimológia\|népetimológiá]]ról van szó.
 
 <!--section: 3-->
-#### Magyar Adorján Csodaszarvas...  
+#### Magyar Adorján Csodaszarvas...
 
 <!--section: 3.1-->
 ...című könyvében írja a nyárfáról:  
@@ -28,4 +28,4 @@ Nyárfa. Ófrancia `poplier` és latin `populus` szavakat hoz rá Oxford. Ez ut�
 > Végül megjegyezem még hogy a nyárfélék levelei amidőn ősszel elsárgulnak, valóban gyönyörű aranysárga színűek és emellett fényesek is, úgyhogy aranypénzekre emlékeztetnek. De az ide mellékelt lapi, elszáradván, úgy szép színét mint fényét már elvesztette, megbarnult.  
 
 Fák leveleiből, lombjaiból való susogásról [[T/Tölgy\|tölgy]] címnél is volt szó (görög és zsidó forrásokból).  
-A fehér nyár neve `abele`.  
+A fehér nyár neve `abele`.
