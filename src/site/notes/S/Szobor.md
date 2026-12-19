@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szobor/","title":"Szobor","tags":["containstransclusions"],"created":"2025-03-24T13:05","updated":"2026-11-21T01:13"}
+{"dg-publish":true,"permalink":"/S/Szobor/","title":"Szobor","tags":["containstransclusions"],"created":"2025-03-24T13:05","updated":"2026-12-20T00:53"}
 ---
 
 
