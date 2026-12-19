@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szómegfordítás/","title":"Szómegfordítás","tags":["containstransclusions","titleandheadingonedontmatch","containscallouts"],"created":"2026-02-09T17:32","updated":"2026-06-26T22:59"}
+{"dg-publish":true,"permalink":"/S/Szómegfordítás/","title":"Szómegfordítás","tags":["containstransclusions","titleandheadingonedontmatch","containscallouts"],"created":"2026-02-09T17:32","updated":"2026-12-19T17:25"}
 ---
 
 
@@ -269,7 +269,10 @@ A `bazi` szavunkból képződött volna a `zabi` szó is, hallottam/olvastam val
 Az internetről letöltésre elérhető The Origin of the Legend of the Stag című cikkben Fred Hámori cikkíró Bobula Ida The Great Stag, a Sumerian Divinity c. írására hivatkozva **Dara-mah** néven említi.  
 
 [^2]: Lábjegyzet:  
-V. Ivanov kimutatta, hogy egyes indoeurópai nyelvek (ógörög, latin és gót) az ugor nyelvekből (magyar, manysi, chanti) vették át a csikót jelentö szót. Görög `polosz` = csikó, latin `pullus`, gót `fula`, v.ö.: magyar és manysi ló-fi, régi összetételben fi-ló. \[Bíró Lajos; mivel a csikó `chico`, `chica` formában a spanyol nyelvben fiú, lány jelentéssel jelen vannak, kimondható, hogy a latin `pullus` = állatkölyök (honnan tovább: pulla = csirke, puer = gyerek) szó is a Tejútanya állatalakjának Napszülésére utalnak és ezen szavak a földre vetítve már emberek gyerekeinek nevére lettek használva.\]  
+Bíró Lajos írja:  
+V. Ivanov kimutatta, hogy egyes indoeurópai nyelvek (ógörög, latin és gót) az ugor nyelvekből (magyar, manysi, chanti) vették át a csikót jelentö szót. Görög `polosz` = csikó, latin `pullus`, gót `fula`, v.ö.: magyar és manysi ló-fi, régi összetételben fi-ló.
+——  
+Mivel a csikó `chico`, `chica` formában a spanyol nyelvben fiú, lány jelentéssel jelen vannak, kimondható, hogy a latin `pullus` = állat kölyke (főleg madárfióka és ló csikó; vö. `puer` = gyerek) szó is a Tejútanya állatalakjának Napszülésére utalnak és ezen szavak a földre vetítve már emberek gyerekeinek nevére lettek használva.
 
 [^3]: Lábjegyzet:  
 Egy másik hasonló Práczki István Szittya Biblia című könyvéből:  
