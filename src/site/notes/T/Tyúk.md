@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tyúk/","title":"Tyúk","created":"2024-05-10T14:35","updated":"2026-11-15T11:10"}
+{"dg-publish":true,"permalink":"/T/Tyúk/","title":"Tyúk","created":"2024-05-10T14:35","updated":"2026-12-20T00:49"}
 ---
 
 
