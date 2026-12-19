@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Bánya/","title":"Bánya","created":"2023-11-09T07:19","updated":"2026-11-21T01:13"}
+{"dg-publish":true,"permalink":"/B/Bánya/","title":"Bánya","created":"2023-11-09T07:19","updated":"2026-12-20T00:50"}
 ---
 
 
