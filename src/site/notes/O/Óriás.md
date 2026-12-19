@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/O/Óriás/","title":"Óriás","tags":["Englishtexttranslated","containscallouts"],"created":"2024-04-20T13:37","updated":"2026-11-23T00:15"}
+{"dg-publish":true,"permalink":"/O/Óriás/","title":"Óriás","tags":["Englishtexttranslated","containscallouts"],"created":"2024-04-20T13:37","updated":"2026-12-20T00:07"}
 ---
 
 
