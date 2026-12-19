@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Fehér/","title":"Fehér","tags":["Englishtexttranslated","containscallouts"],"created":"2026-02-09T16:00","updated":"2026-06-05T20:52"}
+{"dg-publish":true,"permalink":"/F/Fehér/","title":"Fehér","tags":["Englishtexttranslated","containscallouts"],"created":"2026-02-09T16:00","updated":"2026-12-20T00:26"}
 ---
 
 
