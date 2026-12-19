@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/C/Csálé/","title":"Csálé","created":"2023-10-23T02:33","updated":"2026-08-17T01:38"}
+{"dg-publish":true,"permalink":"/C/Csálé/","title":"Csálé","created":"2023-10-23T02:33","updated":"2026-12-20T00:57"}
 ---
 
 
