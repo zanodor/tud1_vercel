@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/C/Culann/","title":"Culann","tags":["Englishtexttranslated","containscallouts"],"created":"2026-02-09T18:03","updated":"2026-07-18T22:52"}
+{"dg-publish":true,"permalink":"/C/Culann/","title":"Culann","tags":["Englishtexttranslated","containscallouts"],"created":"2026-02-09T18:03","updated":"2026-12-20T00:33"}
 ---
 
 
