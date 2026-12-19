@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szoknya/","title":"Szoknya","created":"2025-02-19T01:55","updated":"2026-05-21T05:08"}
+{"dg-publish":true,"permalink":"/S/Szoknya/","title":"Szoknya","created":"2025-02-19T01:55","updated":"2026-12-20T00:58"}
 ---
 
 
