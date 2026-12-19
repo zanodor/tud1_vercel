@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Mássalhangzó-torlódás/","title":"Mássalhangzó-torlódás","created":"2024-05-10T03:45","updated":"2026-04-10T23:09"}
+{"dg-publish":true,"permalink":"/M/Mássalhangzó-torlódás/","title":"Mássalhangzó-torlódás","created":"2024-05-10T03:45","updated":"2026-12-20T00:32"}
 ---
 
 
