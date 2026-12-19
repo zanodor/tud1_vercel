@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/E/End/","title":"End","created":"2023-10-17T08:29","updated":"2026-08-09T18:02"}
+{"dg-publish":true,"permalink":"/E/End/","title":"End","created":"2023-10-17T08:29","updated":"2026-12-20T00:41"}
 ---
 
 
