@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/E/Ég/","title":"Ég","tags":["containstransclusions","Englishtexttranslated","containscallouts"],"created":"2025-10-18T17:53","updated":"2026-12-08T23:40"}
+{"dg-publish":true,"permalink":"/E/Ég/","title":"Ég","tags":["containstransclusions","Englishtexttranslated","containscallouts"],"created":"2025-10-18T17:53","updated":"2026-12-19T23:53"}
 ---
 
 
