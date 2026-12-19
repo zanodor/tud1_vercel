@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/I/Idegen/","title":"Idegen","created":"2023-10-20T10:02","updated":"2026-05-21T05:07"}
+{"dg-publish":true,"permalink":"/I/Idegen/","title":"Idegen","created":"2023-10-20T10:02","updated":"2026-12-20T00:43"}
 ---
 
 
