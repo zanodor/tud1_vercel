@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szümplegádok/","title":"Szümplegádok","tags":["Englishtexttranslated"],"created":"2023-10-29T05:16","updated":"2026-05-21T04:59"}
+{"dg-publish":true,"permalink":"/S/Szümplegádok/","title":"Szümplegádok","tags":["Englishtexttranslated"],"created":"2023-10-29T05:16","updated":"2026-12-20T00:03"}
 ---
 
 
