@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szamár/","title":"Szamár","tags":["Englishtexttranslated","containstransclusions"],"created":"2023-10-15T10:43","updated":"2026-09-28T01:34"}
+{"dg-publish":true,"permalink":"/S/Szamár/","title":"Szamár","tags":["Englishtexttranslated","containstransclusions"],"created":"2023-10-15T10:43","updated":"2026-12-19T17:24"}
 ---
 
 
@@ -211,7 +211,7 @@ Na most ezen szóalak azért is érdekes, mert – ahogy fentebb említésre ker
 - Legutóbb [[K/Khamor\|Khamor]] címnél is álló adat:  
 A héber `khamor` = szamár Práczki István szerint [[S/Szamár\|szamár]] szavunk, de valójában ezen fent említett Kámor/Kan-Úr kell legyen. A kám-urak azaz a hunok ugyanúgy szamárnak tekintettek tehát, ahogy a magyarok.  
 Az [[O/Onager\|onager]] nevű vadszamár is [[H/Hungár\|hungár]] alakú szó, míg a görög `onos` = szamár az An, Án istenség neve lehet, vagy ismét a hunokra utaló.  
-Na most a [[K/Kangaroo\|kangaroo]] (melyhez hasonló a bizonyos darling nyelvű `kaangkaru` = ló jelentéssel) is [[H/Hungár\|hungár]] alakú szó. Tóth Alfréd Etymological Dictionary of Hungarian című könyvének (nem a PDF) 704. oldala alján szerepel egy szóhalmaz ausztronéz szavakat sorolva, melyek közül a yu-ngar, mu-ngaru, ku-nguru és ku-ngara érdekesek ide. Könnyen lehet, hogy ezek az elnevezések átmennek a ló helyett a kengurura, de az is lehet, hogy a lentebb taglalt szamár = ős fogalom keresendő benne.  
+Na most a [[K/Kangaroo\|kangaroo]] (melyhez hasonló a bizonyos darling nyelvű `kaangkaru` = ló jelentéssel) is [[H/Hungár\|hungár]] alakú szó. Tóth Alfréd Etymological Dictionary of Hungarian című könyvének (nem a PDF) 704. oldala alján szerepel egy szóhalmaz ausztronéz szavakat sorolva, melyek közül a `yu-ngar`, `mu-ngaru`, `ku-nguru` és `ku-ngara` érdekesek ide. Könnyen lehet, hogy ezek az elnevezések átmennek a ló helyett a kengurura, de az is lehet, hogy a lentebb taglalt szamár = ős fogalom keresendő benne.  
 
 <!--section: 14-->
 #### Péterfai János...
