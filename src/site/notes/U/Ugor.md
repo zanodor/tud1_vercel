@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/U/Ugor/","created":"2023-10-20T09:42","updated":"2026-08-09T17:45"}
+{"dg-publish":true,"permalink":"/U/Ugor/","title":"Ugor","tags":["Englishtexttranslated","containscallouts"],"created":"2023-10-20T09:42","updated":"2026-12-19T23:48"}
 ---
 
 
