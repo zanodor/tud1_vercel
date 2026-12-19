@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/N/Nyáj/","title":"Nyáj","created":"2026-02-06T20:17","updated":"2026-03-31T18:33"}
+{"dg-publish":true,"permalink":"/N/Nyáj/","title":"Nyáj","created":"2026-02-06T20:17","updated":"2026-12-20T00:46"}
 ---
 
 
