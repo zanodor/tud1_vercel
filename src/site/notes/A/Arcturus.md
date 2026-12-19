@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Arcturus/","title":"Arcturus","tags":["Englishtexttranslated"],"created":"2023-10-13T12:49","updated":"2026-08-09T18:02"}
+{"dg-publish":true,"permalink":"/A/Arcturus/","title":"Arcturus","tags":["Englishtexttranslated"],"created":"2023-10-13T12:49","updated":"2026-12-20T00:37"}
 ---
 
 
