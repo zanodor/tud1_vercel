@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Fo-kutya/","title":"Fo-kutya","tags":["Englishtexttranslated"],"created":"2023-11-05T04:33","updated":"2026-08-09T17:59"}
+{"dg-publish":true,"permalink":"/F/Fo-kutya/","title":"Fo-kutya","tags":["Englishtexttranslated"],"created":"2023-11-05T04:33","updated":"2026-12-20T00:25"}
 ---
 
 
