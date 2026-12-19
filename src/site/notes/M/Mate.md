@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Mate/","title":"Mate","created":"2025-05-29T17:04","updated":"2026-08-03T20:45"}
+{"dg-publish":true,"permalink":"/M/Mate/","title":"Mate","created":"2025-05-29T17:04","updated":"2026-12-20T00:52"}
 ---
 
 
