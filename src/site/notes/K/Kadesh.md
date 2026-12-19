@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kadesh/","title":"Kadesh","tags":["Englishtexttranslated","containscallouts"],"created":"2023-11-03T02:51","updated":"2026-08-09T18:03"}
+{"dg-publish":true,"permalink":"/K/Kadesh/","title":"Kadesh","tags":["Englishtexttranslated","containscallouts"],"created":"2023-11-03T02:51","updated":"2026-12-20T00:50"}
 ---
 
 
