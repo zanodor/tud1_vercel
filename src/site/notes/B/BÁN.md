@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/BÁN/","title":"BÁN","tags":["Englishtexttranslated"],"created":"2023-10-23T05:27","updated":"2026-09-28T01:37"}
+{"dg-publish":true,"permalink":"/B/BÁN/","title":"BÁN","tags":["Englishtexttranslated"],"created":"2023-10-23T05:27","updated":"2026-12-20T00:47"}
 ---
 
 
