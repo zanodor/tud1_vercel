@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Asag/","title":"Asag","tags":["Englishtexttranslated"],"created":"2026-02-27T21:35","updated":"2026-11-21T01:11"}
+{"dg-publish":true,"permalink":"/A/Asag/","title":"Asag","tags":["Englishtexttranslated"],"created":"2026-02-27T21:35","updated":"2026-12-20T00:25"}
 ---
 
 
