@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Aegis/","title":"Aegis","created":"2025-04-29T10:03","updated":"2026-11-15T11:10"}
+{"dg-publish":true,"permalink":"/A/Aegis/","title":"Aegis","created":"2025-04-29T10:03","updated":"2026-12-20T00:43"}
 ---
 
 
