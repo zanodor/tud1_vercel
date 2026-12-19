@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/C/Csángó/","title":"Csángó","created":"2025-03-25T22:48","updated":"2026-07-03T23:13"}
+{"dg-publish":true,"permalink":"/C/Csángó/","title":"Csángó","created":"2025-03-25T22:48","updated":"2026-12-20T00:18"}
 ---
 
 
