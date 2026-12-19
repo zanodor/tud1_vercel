@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Aranyszóló pintyőke mese/","title":"Aranyszóló pintyőke mese","created":"2023-10-14T07:38","updated":"2026-05-04T18:07"}
+{"dg-publish":true,"permalink":"/A/Aranyszóló pintyőke mese/","title":"Aranyszóló pintyőke mese","created":"2023-10-14T07:38","updated":"2026-12-20T00:19"}
 ---
 
 
