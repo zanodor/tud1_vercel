@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/V/Vályú/","title":"Vályú","tags":["Englishtexttranslated"],"created":"2024-10-24T16:22","updated":"2026-06-05T20:53"}
+{"dg-publish":true,"permalink":"/V/Vályú/","title":"Vályú","tags":["Englishtexttranslated"],"created":"2024-10-24T16:22","updated":"2026-12-20T00:36"}
 ---
 
 
