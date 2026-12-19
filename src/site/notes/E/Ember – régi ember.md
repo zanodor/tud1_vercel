@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/E/Ember – régi ember/","title":"Ember – régi ember","created":"2025-11-03T22:14","updated":"2026-05-01T22:30"}
+{"dg-publish":true,"permalink":"/E/Ember – régi ember/","title":"Ember – régi ember","created":"2025-11-03T22:14","updated":"2026-12-20T00:10"}
 ---
 
 
