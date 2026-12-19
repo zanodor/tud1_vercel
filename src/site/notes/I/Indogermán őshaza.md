@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/I/Indogermán őshaza/","title":"Indogermán őshaza","tags":["nyelvészet","őstörténet","containstransclusions"],"created":"2025-06-12T01:33","updated":"2026-07-18T22:52"}
+{"dg-publish":true,"permalink":"/I/Indogermán őshaza/","title":"Indogermán őshaza","tags":["nyelvészet","őstörténet","containstransclusions"],"created":"2025-06-12T01:33","updated":"2026-12-20T00:23"}
 ---
 
 
