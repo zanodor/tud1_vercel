@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Anger/","title":"Anger","tags":["containscallouts"],"created":"2024-10-27T00:46","updated":"2026-12-08T23:43"}
+{"dg-publish":true,"permalink":"/A/Anger/","title":"Anger","tags":["containscallouts"],"created":"2024-10-27T00:46","updated":"2026-12-20T00:52"}
 ---
 
 
