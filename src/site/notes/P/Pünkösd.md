@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/P/Pünkösd/","title":"Pünkösd","tags":["Englishtexttranslated"],"created":"2024-12-18T11:44","updated":"2026-04-24T09:35"}
+{"dg-publish":true,"permalink":"/P/Pünkösd/","title":"Pünkösd","tags":["Englishtexttranslated"],"created":"2024-12-18T11:44","updated":"2026-12-20T00:00"}
 ---
 
 
@@ -31,7 +31,7 @@ Internet blogon hasonló olvasható:
 #### Jankovics Marcell Jelkép-kalendárium...
 
 ...című könyvében írja:  
-> A május 22-ével kezdődő csillagászati hónap az Ikrek jegyének védelme alatt áll. A jegy névadója az Ikrek ([[G/Gemini\|Gemini]]) csillagkép. Ennek az állatövi csillagképnek különös jelentőséget ad, hogy a nappályára merőleges égi körív, a Tejút is áthalad rajta, s az elmúlt kétezer évben a [[N/Nyári napforduló\|nyári napforduló]] otthona volt. A legrégibb közel-keleti kozmogóniák a világ teremtését arra az időre teszik, amikor a [[T/Tavaszpont\|tavaszpont]] állott az Ikrek csillagképben (ha az év tavasszal kezdődik, gondolhatták, legyen tavasszal a "minden dolgok kezdete").  
+> A május 22-ével kezdődő csillagászati hónap az Ikrek jegyének védelme alatt áll. A jegy névadója az Ikrek ([[GEMINI\|Gemini]]) csillagkép. Ennek az állatövi csillagképnek különös jelentőséget ad, hogy a nappályára merőleges égi körív, a Tejút is áthalad rajta, s az elmúlt kétezer évben a [[N/Nyári napforduló\|nyári napforduló]] otthona volt. A legrégibb közel-keleti kozmogóniák a világ teremtését arra az időre teszik, amikor a [[T/Tavaszpont\|tavaszpont]] állott az Ikrek csillagképben (ha az év tavasszal kezdődik, gondolhatták, legyen tavasszal a "minden dolgok kezdete").  
 > A Pünkösd az Ikrek jegyéhez kapcsolódik, amikor a Nap az Állatövön megtett éves útja során elér a Tejút felső végéhez az Ikrek jegyénél. Itt nyílik meg a világfa tetején a felső világ, a Menny [[K/Kapu\|kapu]]ja. Ezért állítottak régen ekkor májusfát és énekelték: "...nyitva van az aranykapu, csak bújjatok rajta!"  
 > A [[K/Kapus játék\|kapus játék]] címnél előjövő "Bújj, bújj zöld ág" ének-mondóka szövegének "Nyitva van az aranykapu, csak bújjatok rajta" sorai a fordulópontra \[kapu\] utalnak, amelyen ekkor kél át a Nap.  
 
