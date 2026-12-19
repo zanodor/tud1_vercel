@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/BAT/","title":"BAT","tags":["titleandheadingonedontmatch","multipleentries","stitched"],"created":"2025-04-30T17:28","updated":"2026-07-30T02:39"}
+{"dg-publish":true,"permalink":"/B/BAT/","title":"BAT","tags":["titleandheadingonedontmatch","multipleentries","stitched"],"created":"2025-04-30T17:28","updated":"2026-12-20T00:30"}
 ---
 
 
