@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tame/","title":"Tame","tags":["containstransclusions"],"created":"2023-10-17T08:15","updated":"2026-08-09T18:05"}
+{"dg-publish":true,"permalink":"/T/Tame/","title":"Tame","tags":["containstransclusions"],"created":"2023-10-17T08:15","updated":"2026-12-20T01:00"}
 ---
 
 
