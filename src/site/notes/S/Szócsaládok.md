@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szócsaládok/","title":"Szócsaládok","tags":["containscallouts"],"created":"2024-05-15T20:01","updated":"2026-08-03T20:45"}
+{"dg-publish":true,"permalink":"/S/Szócsaládok/","title":"Szócsaládok","tags":["containscallouts"],"created":"2024-05-15T20:01","updated":"2026-12-20T00:55"}
 ---
 
 
