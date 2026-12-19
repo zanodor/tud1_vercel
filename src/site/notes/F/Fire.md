@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Fire/","title":"Fire","created":"2026-11-23T16:33","updated":"2026-11-23T16:34"}
+{"dg-publish":true,"permalink":"/F/Fire/","title":"Fire","created":"2026-11-23T16:33","updated":"2026-12-20T00:49"}
 ---
 
 
