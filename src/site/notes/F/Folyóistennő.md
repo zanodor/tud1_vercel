@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Folyóistennő/","title":"Folyóistennő","created":"2023-11-13T06:15","updated":"2026-05-21T05:07"}
+{"dg-publish":true,"permalink":"/F/Folyóistennő/","title":"Folyóistennő","created":"2023-11-13T06:15","updated":"2026-12-20T00:56"}
 ---
 
 
