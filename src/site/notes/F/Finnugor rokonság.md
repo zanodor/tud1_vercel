@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Finnugor rokonság/","title":"Finnugor rokonság","tags":["containscallouts","containstransclusions"],"created":"2025-11-08T23:12","updated":"2026-08-09T17:50"}
+{"dg-publish":true,"permalink":"/F/Finnugor rokonság/","title":"Finnugor rokonság","tags":["containscallouts","containstransclusions"],"created":"2025-11-08T23:12","updated":"2026-12-19T23:55"}
 ---
 
 
