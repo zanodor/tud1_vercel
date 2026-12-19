@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tűzlopás/","title":"Tűzlopás","created":"2024-05-15T19:59","updated":"2026-06-13T23:24"}
+{"dg-publish":true,"permalink":"/T/Tűzlopás/","title":"Tűzlopás","created":"2024-05-15T19:59","updated":"2026-12-20T00:36"}
 ---
 
 
