@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Bovine/","title":"Bovine","created":"2024-10-24T01:52","updated":"2026-10-28T23:45"}
+{"dg-publish":true,"permalink":"/B/Bovine/","title":"Bovine","created":"2024-10-24T01:52","updated":"2026-12-20T00:45"}
 ---
 
 
