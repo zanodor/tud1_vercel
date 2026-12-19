@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/O/Őz/","title":"Őz","tags":["Englishtexttranslated"],"created":"2023-11-14T03:20","updated":"2026-11-21T01:12"}
+{"dg-publish":true,"permalink":"/O/Őz/","title":"Őz","tags":["Englishtexttranslated"],"created":"2023-11-14T03:20","updated":"2026-12-20T00:45"}
 ---
 
 
