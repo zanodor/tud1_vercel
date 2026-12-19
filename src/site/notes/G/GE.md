@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/GE/","title":"GE","tags":["titleandheadingonedontmatch"],"created":"2024-04-29T00:06","updated":"2026-03-31T18:33"}
+{"dg-publish":true,"permalink":"/G/GE/","title":"GE","tags":["titleandheadingonedontmatch"],"created":"2024-04-29T00:06","updated":"2026-12-20T00:54"}
 ---
 
 
