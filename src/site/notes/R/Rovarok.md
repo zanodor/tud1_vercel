@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/R/Rovarok/","title":"Rovarok","created":"2023-10-21T04:07","updated":"2026-03-10T22:59"}
+{"dg-publish":true,"permalink":"/R/Rovarok/","title":"Rovarok","created":"2023-10-21T04:07","updated":"2026-12-20T00:57"}
 ---
 
 
