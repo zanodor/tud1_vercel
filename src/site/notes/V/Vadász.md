@@ -1,12 +1,12 @@
 ---
-{"dg-publish":true,"permalink":"/V/Vadász/","title":"Vadász","created":"2023-10-13T05:41","updated":"2026-06-13T23:21"}
+{"dg-publish":true,"permalink":"/V/Vadász/","title":"Vadász","created":"2023-10-13T05:41","updated":"2026-12-19T17:27"}
 ---
 
 
 # Vadász
 
 Bevezetést lásd [[V/Vad\|vad]].  
-Vad, Vadász szavunk megjelenik a hindiben, ahol (lásd bővebben [[S/Szíriusz\|Szíriusz]] és [[M/Mriga\|mriga]]) a Mrigavyadha elnevezés Szarvasölő értelmű. Ez a `Vyadha` nem más, mint Vadász szavunk, mely [[O/Orion\|Orion]] neve is.  
+`Vad` ill. `vadász` szavunk megjelenik a hindiben, ahol (lásd bővebben [[S/Szíriusz\|Szíriusz]] és [[M/Mriga\|mriga]]) a Mrigavyadha elnevezés Szarvasölő értelmű. Ez a `Vyadha` nem más, mint Vadász szavunk, mely [[O/Orion\|Orion]] neve is.  
 - Ahol a szanszkrit `व्याध` (`vyādha`) = vadász értelmű.  
 - A szanszkrit `वध्या` (`vadhyā`) = gyilkolás, gyilkosság alapalakját lásd alant.
 
@@ -19,8 +19,7 @@ A [[M/Mriga#Mriga név elemzése\|mriga név értelmezése során]] egy `mrg` = 
 
 A sri lankai dravida **veddák** nevéhez is a vadász értelmet adják meg (tamil és szanszkrit eredettel is [adják](https://en.wikipedia.org/wiki/Vedda#Etymology)).  
 Előjön Ipolyi Arnold Magyar mythologia című könyvének 220. oldalán egy germán **Vade** óriás neve is. Mivel az óriás Orion, aki Vadász is, kétségtelennek tartható a germán név eredete. (A germán Wotan/[[W/Wodan\|Wodan]] nevet lásd helyén).  
-
-Az óriás neve Tokarevnél **Wode**.  
+- Az óriás neve Tokarevnél **Wode**.
 
 CzF szótár `vadol` szónál írja:  
 > A székelyeknél (Udvarhely székben) am. utána jár. Ezt a leányt nem igen vadolják a legények.  
@@ -70,7 +69,7 @@ Nimród nagy vadász volt az Úr előtt, írja a Biblia.
 | Norwegian       | blev han bueskytter                           |
 
 Gen 10.9 (Nimród) nagy vadász (volt az Úr előtt):  
-Na most, a (kétes) latin eredetre visszavitt francia `chasseur`, spanyol `cazador` és olasz `cacciatore` = vadász szavak (idetartozik az angol [[C/Chase\|chase]] = űz ige is) olyan hazar/kazár alakú törzsre visszavihetőek[^1], mint a [[H/Hazard\|hazard]] címnél előjövő perzsa `házár` = garázdálkodás és a CzF ugyancsak házsárt címszavánál taglalt, franczia szótárakban ismeretlen viaskodási jelentések is előjönnek.  
+Na most, a (kétes) latin eredetre visszavitt francia `chasseur`, spanyol `cazador` és olasz `cacciatore` = vadász szavak (idetartozik az angol [[C/Chase\|chase]] = űz ige is) olyan hazar/kazár alakú törzsre visszavihetőek[^1], mint a [[H/Hazard\|hazard]] címnél előjövő perzsa `házár` = garázdálkodás és a CzF ugyancsak házsárt címszavánál taglalt, francia szótárakban ismeretlen viaskodási jelentések is előjönnek.  
 
 Hogy a perzsa `házár` arab eredetű-e, nem tudni, mindenesetre a török `hasar` = kár, veszteség; gonoszkodás; előítélet szót arab `ḵasār` eredetre viszik vissza és könnyen a [[K/Kazár\|kazár]] zsidókra utalhat, de lehet akár ez is Orionra utaló név.  
 
@@ -106,7 +105,7 @@ Az is elképzelhető ezután, hogy a tupi indiánoktól ismert [[J/Jaguar\|jagua
 Azaz, a görög és latin igékre visszautalva lehet agar magyar ige értelme hajtani, akár [[A/Akar\|akar]]ni. Ahol írtuk legutóbb: Szíriusz-Orion hajtja a csillagképeket és valóban az ott említett életkörről van szó, mely félévekre tagolható ([[F/Félév\|félév]] címnél lásd Gyárfás Ágnes Szíriuszos adatait).  
 Ezek alapján is kimondható, hogy a hajt és akar (óhajt, vágy, sóvárog, stb.) fogalmai összefüggenek, úgy ahogy az [[I/Íj\|íj]] és [[E/Éh\|éh]] fogalmak/szavak és a [[H/Hunger\|hunger]]/hanker a Hungár-Hunor-[[K/Khamor\|Khamor]]-ral. Az elmúlt időszakban főleg ezen szavak gyűjtésével és vizsgálatával foglalkoztam.  
 
-Joseph Fontenrose Orionjában mindenféle isten folyton vadászik. Úgy tűnik, a vadászat azt jelenti, hogy űzni a (Csuda)szarvast, azaz körözni az égen (nemzés-teremtés az életkörben). Márpedig a [[K/KÁR\|KÁR]] = vadász(?) szóban is K-R/kör váz szerepel.  
+Joseph Fontenrose Orion, The Myth of the Hunter and the Huntress c. könyvében mindenféle isten folyton vadászik. Úgy tűnik, a vadászat azt jelenti, hogy űzni a (Csuda)szarvast, azaz körözni az égen (nemzés-teremtés az életkörben). Márpedig a [[K/KÁR\|kár]] = vadász(?) szóban is K-R/kör váz szerepel.  
 Valóban vadászni nem más, mint szexuálisan űzni. Ilyen értelemben a kár = cigány `káró` és perzsa [[K/Kir\|kir]] = hímtag értelme is tisztázott. Vegyük észre, az Orionnal azonosított [[N/Nimrud\|Nimrud]] nevében – Tomory Zsuzsa szerint is – a Nemző Rúd, azaz a hímtag értelem van meg. Ezen témáról [[M/Magyar istencsalád\|magyar istencsalád]] és [[H/Hunor csillagkép\|Hunor csillagkép]] címnél is volt szó.  
 
 #### Varsa Mátyás A legrégibb magyar mítosz...
@@ -135,7 +134,7 @@ Lásd [[F/FOG#Vadász és a vad\|vadász és a vad]] cím/alcímnél.
 
 ## Vadász csillagkép
 
-Mivel Vadász csillagkép címet nem vettem fel, a Vadász kapcsán ide tegyük még az alábbiakat.  
+Mivel külön Vadász csillagkép címet nem vettem fel, a Vadász kapcsán ide tegyük még az alábbiakat.  
 Elsőként, hogy az [alábbi](https://en.wikipedia.org/wiki/Orion_(constellation)) angol Wiki oldalon Nimrud-Orion-t Archer-ként, magyarra fordítva Íjászként (és Kaszásként) említik. De azt már eddig is tudtuk, [[I/Íj csillagkép\|Íj csillagkép]] és [[H/Hunor csillagkép\|Hunor csillagkép]] (valamint legutóbb [[S/Szkíta\|szkíta]], [[J/Jász\|jász]], [[T/Tír\|Tír]], [[P/Panther\|Panther]], [[K/Khamor\|Khamor]] és [[M/Mul.Pan\|Mul.Ban]]) címnél írottak alapján, hogy az Íjazó/Íjász/Nyilazó és a Vadász illetve Vezér (Osiris-Széth-Nimrud)-Orion mind ugyanarra a csillagképre utalnak, bár kimondottan [[M/Mulapin\|MulApin]] és [[M/Mul.Pan\|Mul.Ban]] címnél írottak alapján nem egészen érthető, mennyire azonosak a csillagképek (csak a generális irányuk egyértelmű).  
 De mi újság azzal a védikus [[L/Lubdhaka\|Lubdhaka]] csillaggal (vagy inkább csillagképpel?), melynek a szanszkritban éppen vadász értelme van (de persze a Dakák Csillagképe jelentésből gyúrták utólag)? Hiszen a Vadász nem egy csillagból kell álljon, hanem ez egy, a pártus-perzsa [[T/Tír\|Tír]]-rel azonos csillagkép kellett legyen.  
 Aztán ott van még az, hogy [[N/Nefilim\|Nefilim]] címnél is láttunk adatot arra nézve, hogy az arámi Nephila Orion, de más(ok) szerint(?) Szíriuszra utaló lenne. Akkor ez is egy komplett csillagkép, mely magában hordozná Szíriuszt is?  
