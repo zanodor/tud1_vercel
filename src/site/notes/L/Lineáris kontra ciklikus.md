@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/L/Lineáris kontra ciklikus/","title":"Lineáris kontra ciklikus","created":"2024-05-12T13:21","updated":"2026-04-17T22:43"}
+{"dg-publish":true,"permalink":"/L/Lineáris kontra ciklikus/","title":"Lineáris kontra ciklikus","created":"2024-05-12T13:21","updated":"2026-12-20T00:42"}
 ---
 
 
