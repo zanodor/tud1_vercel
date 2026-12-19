@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kép/","title":"Kép","tags":["Englishtexttranslated","containscallouts"],"created":"2023-10-31T10:43","updated":"2026-12-08T23:42"}
+{"dg-publish":true,"permalink":"/K/Kép/","title":"Kép","tags":["Englishtexttranslated","containscallouts"],"created":"2023-10-31T10:43","updated":"2026-12-20T00:28"}
 ---
 
 
