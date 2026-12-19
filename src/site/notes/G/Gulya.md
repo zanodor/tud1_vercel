@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/Gulya/","title":"Gulya","created":"2024-05-07T18:36","updated":"2026-08-03T20:51"}
+{"dg-publish":true,"permalink":"/G/Gulya/","title":"Gulya","created":"2024-05-07T18:36","updated":"2026-12-20T00:49"}
 ---
 
 
