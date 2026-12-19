@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tiermesz/","title":"Tiermesz","created":"2023-10-13T12:47","updated":"2026-12-19T17:26"}
+{"dg-publish":true,"permalink":"/T/Tiermesz/","title":"Tiermesz","created":"2023-10-13T12:47","updated":"2026-12-20T00:31"}
 ---
 
 
