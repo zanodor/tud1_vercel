@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/C/COM hypothesis/","title":"COM hypothesis","created":"2024-04-22T12:50","updated":"2026-05-21T05:08"}
+{"dg-publish":true,"permalink":"/C/COM hypothesis/","title":"COM hypothesis","created":"2024-04-22T12:50","updated":"2026-12-20T01:01"}
 ---
 
 
