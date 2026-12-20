@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Böszörmény/","title":"Böszörmény","tags":["containstransclusions"],"created":"2023-10-11T06:16","updated":"2026-08-09T18:05"}
+{"dg-publish":true,"permalink":"/B/Böszörmény/","title":"Böszörmény","tags":["containstransclusions"],"created":"2023-10-11T06:16","updated":"2026-12-20T01:03"}
 ---
 
 
