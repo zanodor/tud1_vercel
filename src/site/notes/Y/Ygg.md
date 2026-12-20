@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Y/Ygg/","title":"Ygg","created":"2024-01-02T06:37","updated":"2026-03-31T18:34"}
+{"dg-publish":true,"permalink":"/Y/Ygg/","title":"Ygg","created":"2024-01-02T06:37","updated":"2026-12-20T01:05"}
 ---
 
 
