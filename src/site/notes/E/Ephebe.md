@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/E/Ephebe/","title":"Ephebe","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-10-27T10:24","updated":"2026-08-09T18:06"}
+{"dg-publish":true,"permalink":"/E/Ephebe/","title":"Ephebe","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-10-27T10:24","updated":"2026-12-20T01:07"}
 ---
 
 
