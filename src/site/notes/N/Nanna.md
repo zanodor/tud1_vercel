@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/N/Nanna/","title":"Nanna","created":"2025-08-17T00:37","updated":"2026-04-05T02:44"}
+{"dg-publish":true,"permalink":"/N/Nanna/","title":"Nanna","created":"2025-08-17T00:37","updated":"2026-12-20T01:05"}
 ---
 
 
