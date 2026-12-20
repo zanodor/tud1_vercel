@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Forr/","title":"Forr","created":"2023-10-26T02:49","updated":"2026-08-09T18:05"}
+{"dg-publish":true,"permalink":"/F/Forr/","title":"Forr","created":"2023-10-26T02:49","updated":"2026-12-20T01:02"}
 ---
 
 
