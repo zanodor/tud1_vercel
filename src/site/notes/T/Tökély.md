@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tökély/","title":"Tökély","created":"2024-02-10T20:10","updated":"2026-05-08T02:25"}
+{"dg-publish":true,"permalink":"/T/Tökély/","title":"Tökély","created":"2024-02-10T20:10","updated":"2026-12-20T01:08"}
 ---
 
 
