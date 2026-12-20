@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Bowel/","title":"Bowel","created":"2023-11-29T02:15","updated":"2026-06-05T20:54"}
+{"dg-publish":true,"permalink":"/B/Bowel/","title":"Bowel","created":"2023-11-29T02:15","updated":"2026-12-20T01:08"}
 ---
 
 
