@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Macarize/","title":"Macarize","tags":["Englishtexttranslated"],"created":"2024-02-05T11:09","updated":"2026-06-13T23:59"}
+{"dg-publish":true,"permalink":"/M/Macarize/","title":"Macarize","tags":["Englishtexttranslated"],"created":"2024-02-05T11:09","updated":"2026-12-20T01:05"}
 ---
 
 
