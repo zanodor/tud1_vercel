@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Flott/","title":"Flott","created":"2023-10-22T05:08","updated":"2026-04-10T23:10"}
+{"dg-publish":true,"permalink":"/F/Flott/","title":"Flott","created":"2023-10-22T05:08","updated":"2026-12-20T01:06"}
 ---
 
 
