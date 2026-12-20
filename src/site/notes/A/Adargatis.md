@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Adargatis/","title":"Adargatis","tags":["Englishtexttranslated"],"created":"2023-11-06T01:45","updated":"2026-06-13T23:59"}
+{"dg-publish":true,"permalink":"/A/Adargatis/","title":"Adargatis","tags":["Englishtexttranslated"],"created":"2023-11-06T01:45","updated":"2026-12-20T01:01"}
 ---
 
 
