@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Bondor/","title":"Bondor","created":"2023-11-21T02:02","updated":"2026-06-05T20:54"}
+{"dg-publish":true,"permalink":"/B/Bondor/","title":"Bondor","created":"2023-11-21T02:02","updated":"2026-12-20T01:04"}
 ---
 
 
