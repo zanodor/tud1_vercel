@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Fial/","title":"Fial","tags":["Englishtexttranslated"],"created":"2023-11-13T06:09","updated":"2026-12-19T17:27"}
+{"dg-publish":true,"permalink":"/F/Fial/","title":"Fial","tags":["Englishtexttranslated"],"created":"2023-11-13T06:09","updated":"2026-12-20T01:03"}
 ---
 
 
