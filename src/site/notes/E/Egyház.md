@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/E/Egyház/","title":"Egyház","created":"2024-02-12T04:49","updated":"2026-11-21T01:14"}
+{"dg-publish":true,"permalink":"/E/Egyház/","title":"Egyház","created":"2024-02-12T04:49","updated":"2026-12-20T01:05"}
 ---
 
 
