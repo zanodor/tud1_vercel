@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/C/Csinvát/","title":"Csinvát","created":"2023-10-14T06:58","updated":"2026-11-15T11:10"}
+{"dg-publish":true,"permalink":"/C/Csinvát/","title":"Csinvát","created":"2023-10-14T06:58","updated":"2026-12-20T01:06"}
 ---
 
 
