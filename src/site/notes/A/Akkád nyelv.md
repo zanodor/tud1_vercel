@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Akkád nyelv/","title":"Akkád nyelv","created":"2023-11-06T01:56","updated":"2026-03-19T17:11"}
+{"dg-publish":true,"permalink":"/A/Akkád nyelv/","title":"Akkád nyelv","created":"2023-11-06T01:56","updated":"2026-12-20T01:02"}
 ---
 
 
