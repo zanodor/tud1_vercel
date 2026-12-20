@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/Galgal/","title":"Galgal","created":"2023-11-12T12:58","updated":"2026-11-21T01:14"}
+{"dg-publish":true,"permalink":"/G/Galgal/","title":"Galgal","created":"2023-11-12T12:58","updated":"2026-12-20T01:03"}
 ---
 
 
