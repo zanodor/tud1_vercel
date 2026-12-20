@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Mennyi/","title":"Mennyi","created":"2024-05-11T04:09","updated":"2026-05-08T02:25"}
+{"dg-publish":true,"permalink":"/M/Mennyi/","title":"Mennyi","created":"2024-05-11T04:09","updated":"2026-12-20T01:07"}
 ---
 
 
