@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Ajax/","title":"Ajax","tags":["containstransclusions"],"created":"2023-10-21T03:03","updated":"2026-08-09T18:06"}
+{"dg-publish":true,"permalink":"/A/Ajax/","title":"Ajax","tags":["containstransclusions"],"created":"2023-10-21T03:03","updated":"2026-12-20T01:09"}
 ---
 
 
