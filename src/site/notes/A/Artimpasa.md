@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Artimpasa/","title":"Artimpasa","tags":["Englishtexttranslated","containstransclusions"],"created":"2024-04-20T11:20","updated":"2026-08-09T18:48"}
+{"dg-publish":true,"permalink":"/A/Artimpasa/","title":"Artimpasa","tags":["Englishtexttranslated","containstransclusions"],"created":"2024-04-20T11:20","updated":"2026-12-20T01:02"}
 ---
 
 
