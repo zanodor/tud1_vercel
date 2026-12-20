@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/C/Csöcs/","title":"Csöcs","tags":["titleandheadingonedontmatch"],"created":"2023-11-21T02:37","updated":"2026-07-03T23:15"}
+{"dg-publish":true,"permalink":"/C/Csöcs/","title":"Csöcs","tags":["titleandheadingonedontmatch"],"created":"2023-11-21T02:37","updated":"2026-12-20T01:02"}
 ---
 
 
