@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kine/","title":"Kine","tags":["Englishtexttranslated"],"created":"2024-02-03T05:35","updated":"2026-08-09T18:05"}
+{"dg-publish":true,"permalink":"/K/Kine/","title":"Kine","tags":["Englishtexttranslated"],"created":"2024-02-03T05:35","updated":"2026-12-20T01:04"}
 ---
 
 
