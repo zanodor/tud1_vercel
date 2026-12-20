@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Marton Veronika/","title":"Marton Veronika","tags":["szerző"],"created":"2023-10-25T02:20","updated":"2026-09-28T01:37"}
+{"dg-publish":true,"permalink":"/M/Marton Veronika/","title":"Marton Veronika","tags":["szerző"],"created":"2023-10-25T02:20","updated":"2026-12-20T01:01"}
 ---
 
 
