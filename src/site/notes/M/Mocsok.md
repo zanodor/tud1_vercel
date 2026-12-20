@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Mocsok/","title":"Mocsok","created":"2025-09-16T13:23","updated":"2026-03-27T13:25"}
+{"dg-publish":true,"permalink":"/M/Mocsok/","title":"Mocsok","created":"2025-09-16T13:23","updated":"2026-12-20T01:03"}
 ---
 
 
