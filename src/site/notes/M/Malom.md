@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Malom/","title":"Malom","created":"2026-11-22T23:11","updated":"2026-11-22T23:12"}
+{"dg-publish":true,"permalink":"/M/Malom/","title":"Malom","created":"2026-11-22T23:11","updated":"2026-12-20T01:01"}
 ---
 
 
