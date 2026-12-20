@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/N/Noose/","title":"Noose","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-10-15T09:23","updated":"2026-06-22T17:53"}
+{"dg-publish":true,"permalink":"/N/Noose/","title":"Noose","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-10-15T09:23","updated":"2026-12-20T01:02"}
 ---
 
 
