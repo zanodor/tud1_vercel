@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Hatti/","title":"Hatti","created":"2024-10-23T19:36","updated":"2026-12-08T23:44"}
+{"dg-publish":true,"permalink":"/H/Hatti/","title":"Hatti","created":"2024-10-23T19:36","updated":"2026-12-20T01:08"}
 ---
 
 
