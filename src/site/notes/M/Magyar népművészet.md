@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Magyar népművészet/","title":"Magyar népművészet","tags":["Englishtexttranslated"],"created":"2024-05-14T12:18","updated":"2026-12-19T23:50"}
+{"dg-publish":true,"permalink":"/M/Magyar népművészet/","title":"Magyar népművészet","tags":["Englishtexttranslated"],"created":"2024-05-14T12:18","updated":"2026-12-28T22:57"}
 ---
 
 
@@ -241,6 +241,6 @@ A "költői igazságszolgáltatás" természetesen büntetésben is a mi meséin
 
 [^2]: Lábjegyzet:  
 [Ezen](https://www.henrymakow.com/incest_survivor_lifted_veil_on.html) Henry Makow féle cikk adatai szerint:  
-She is describing the Illuminati which originated in the Frankist Movement in the Eighteenth Century. Jacob Frank, born Jacob Leibowitz (1726-1791) led a major Satanic heresy that shook the Jewish world. They believed that the Messiah would return if the world went over to evil completely. Thus they encouraged all sexual license and satanic evil as the ultimate good.  
+She is describing the Illuminati which originated in the Frankist Movement in the Eighteenth Century. Jacob Frank, born Jacob Leibowitz (1726–1791) led a major Satanic heresy that shook the Jewish world. They believed that the Messiah would return if the world went over to evil completely. Thus they encouraged all sexual license and satanic evil as the ultimate good.  
 —  
-Az Illuminátusokat írja le, amelyek a tizennyolcadik századi frankista mozgalomból indultak ki. Jacob Frank, született Jacob Leibowitz (1726-1791) egy nagyszabású sátánista eretnekséget vezetett, amely megrázta a zsidó világot. Úgy hitték, hogy a Messiás akkor tér vissza, ha a világ teljesen átáll a gonoszságra. Így minden szexuális szabadosságot és sátáni gonoszságot mint végső jót bátorítottak.  
+Az Illuminátusokat írja le, amelyek a tizennyolcadik századi frankista mozgalomból indultak ki. Jacob Frank, született Jacob Leibowitz (1726–1791) egy nagyszabású sátánista eretnekséget vezetett, amely megrázta a zsidó világot. Úgy hitték, hogy a Messiás akkor tér vissza, ha a világ teljesen átáll a gonoszságra. Így minden szexuális szabadosságot és sátáni gonoszságot mint végső jót bátorítottak.  
