@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Sugar/","title":"Sugar","tags":["titleandheadingonedontmatch","containstransclusions","containscallouts"],"created":"2025-10-17T00:43","updated":"2026-12-20T00:21"}
+{"dg-publish":true,"permalink":"/S/Sugar/","title":"Sugar","tags":["titleandheadingonedontmatch","containstransclusions","containscallouts"],"created":"2025-10-17T00:43","updated":"2026-12-28T23:10"}
 ---
 
 
@@ -40,7 +40,7 @@ De hogy mennyire [[S/Szarv\|szarv]] gyökével is azonosítható, jól látszik 
 > [!note] &nbsp;
 > Azt már megállapítottuk, hogy a Csodaszarvas agancsa fény/lángjelkép, honnan [[C/Csuda\|csuda]] = ég (akár igeként is).
 
-Badiny Jós Ferenc A világuralom 5000 évvel előttünk és ma című Ősi Gyökér 2004./3. sz. megjelent cikkében, illetve annak [[J/Jahve#Földönkívüli messiásvárás a zsidó jahvizmusban?\|földönkívüli messiásvárás a zsidó jahvizmusban?]] cím/alcímhez tett soraiban említi a sumér(nek összeállított?) Su-Gar-Ra szót, tulajdonképpen antenna jelentéssel: a bemutatott istennő homlokán lévő, két szarv alakú végződés neve: "sugára". Az írástudók úgy mondják: "Ez köti össze az Istennőt az égiekkel."  
+Badiny Jós Ferenc A világuralom 5000 évvel előttünk és ma című, az Ősi Gyökér 2004./3. sz. megjelent cikkében, illetve annak [[J/Jahve#Földönkívüli messiásvárás a zsidó jahvizmusban?\|földönkívüli messiásvárás a zsidó jahvizmusban?]] cím/alcímhez tett soraiban említi a sumér(nek összeállított?) Su-Gar-Ra szót, tulajdonképpen antenna jelentéssel: a bemutatott istennő homlokán lévő, két szarv alakú végződés neve: "sugára". Az írástudók úgy mondják: "Ez köti össze az Istennőt az égiekkel."  
 [[K/Kutya\|Kutya]] és [[K/KUS\|kus]] címnél már volt szó szarvakról.  
 Molnár V. József Világ-Virág című könyvének 88-90. oldalán szól a sugár(zás)ról. Az a rész, amit Diószegi Vilmostól idéz (miszerint sugár, a Nap sugara hozza a lelket az anyai materiális szülés előtt), az [[A/Álmos\|Álmos]] és [[J/Jézus\|Jézus]] fogantatása kapcsán taglalt témához illeszkedik.  
 
