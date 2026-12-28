@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/N/Nyelvújítás/","title":"Nyelvújítás","created":"2024-05-11T00:40","updated":"2026-03-03T17:23"}
+{"dg-publish":true,"permalink":"/N/Nyelvújítás/","title":"Nyelvújítás","created":"2024-05-11T00:40","updated":"2026-12-28T23:16"}
 ---
 
 
@@ -19,7 +19,7 @@ Az igazán tanulságos dolgokat felsorakoztató ...
 
 ...című az Ősi Gyökér 2010/4. sz. megjelent cikkében írja:  
 > A TESZ-szótár többször is arról beszél, hogy ezt vagy azt a szót Kazinczy terjesztette el. Nos,  
-> 1\. A magyar nyelvű elemi iskolát csak 1868-tól tették kötelezővé. A latin betűs olvasás- és írástudatlanság szinte általános volt Kazinczy (1759-1831) idejében.  
+> 1\. A magyar nyelvű elemi iskolát csak 1868-tól tették kötelezővé. A latin betűs olvasás- és írástudatlanság szinte általános volt Kazinczy (1759–1831) idejében.  
 > 2\. Épp azért tudott a nyelv fennmaradni, mert a földműves nép ezer dolga mellett nem volt ideje – az előbbi miatt módja sem – megtudni, hogy "ő tulajdonképpen rosszul tudja". S, hogy **az íróasztal mellettiek "tudják jól"**. Szerencsére a paraszt úgy adta tovább fiának, ahogy az édesanyjától, édesapjától hallotta.  
 > Egész egyszerűen nem tudta, nem tudhatta Kazinczy elterjeszteni a nyomorgatott, elfoglalt parasztság körében. Ugyanis könyv, újság (röpülő lap, futó könyv – "king pao") csak igen kevés volt Kazinczy idejében. Az első magyar nyelvű újság a Magyar Hírmondó 1780. jan. 1-én jelent meg. 1800-ig csak néhány újságot alapítottak, s közülük csak kettő lépett be a XIX. századba! Azaz, Kazinczy idejében lényegében még nem létezett tömegkommunikáció. Írásait csak írótársai és a nemesség ez iránt érdeklődő része olvasta, olvashatta.  
 > Adalékul Kazinczyhoz a Révai-lexikonból:  
