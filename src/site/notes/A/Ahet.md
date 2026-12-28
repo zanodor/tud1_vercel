@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Ahet/","title":"Ahet","tags":["containstransclusions"],"created":"2024-04-28T22:30","updated":"2026-12-20T00:20"}
+{"dg-publish":true,"permalink":"/A/Ahet/","title":"Ahet","tags":["containstransclusions"],"created":"2024-04-28T22:30","updated":"2026-12-28T23:10"}
 ---
 
 
@@ -96,7 +96,7 @@ Hasonló lehet a Falvay Károly Nagyboldogasszony című könyvének 259. oldal�
 
 [[T/Téli napforduló\|Téli napforduló]] címnél egy másik pecséthenger képe szerepel Samash-sal. Onnan ide utaltunk vissza.  
 Az egyiptomi `ahet` szóra visszatérve, Ehnaton nevében is megvan (Hajdú Katalin írja):  
-> IV. Amenhotep fáraó (ur. Kr. e. 1364-1347) Aton napisten tiszteletére nevét Ehnatonra ('Aton fénye') változtatta és székhelyét Thébából áthelyezte egy új városba, amelynek az Ahet-Aton, 'Aton fénynyárban úszó hegye' nevet adta.  
+> IV. Amenhotep fáraó (ur. Kr. e. 1364–1347) Aton napisten tiszteletére nevét Ehnatonra ('Aton fénye') változtatta és székhelyét Thébából áthelyezte egy új városba, amelynek az Ahet-Aton, 'Aton fénynyárban úszó hegye' nevet adta.  
 
 Akhet Wiki oldala [itt](https://en.wikipedia.org/wiki/Season_of_the_Inundation) található.  
 
