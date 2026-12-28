@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Ábrahám/","title":"Ábrahám","created":"2023-10-21T04:40","updated":"2026-12-20T00:09"}
+{"dg-publish":true,"permalink":"/A/Ábrahám/","title":"Ábrahám","created":"2023-10-21T04:40","updated":"2026-12-28T23:06"}
 ---
 
 
@@ -79,7 +79,7 @@ Hogy miért és hogyan rendelkezne [[J/Jahve\|Jahve]] a név csekély módosít�
 ## Ábrahám kontra Nimród
 
 Fentebb már a téridőbeli helyet és az ószövetségi istenekkel való egylényegűségét említettük.  
-[[N/Nimrud#Nimrud harca Jahve ellen\|Nimrud harca Jahve ellen]] cím/alcímnél volt szó a héber ellenfélről. Schmidt Irén Nimród ősapánkról című Ősi Gyökér 2004/4. sz. megjelent cikkében Endrey Antal nyomán írja, hogy a mohamedán mitológiában Nimród következetesen mint Ábrahám hagyományos ellensége és nagy építkező szerepel. (L. Cottrell: The Land of Shinar, London, 1965. 13. old., in Endrey, Antal: A magyarság eredete)  
+[[N/Nimrud#Nimrud harca Jahve ellen\|Nimrud harca Jahve ellen]] cím/alcímnél volt szó a héber ellenfélről. Schmidt Irén Nimród ősapánkról című, az Ősi Gyökér 2004/4. sz. megjelent cikkében Endrey Antal nyomán írja, hogy a mohamedán mitológiában Nimród következetesen mint Ábrahám hagyományos ellensége és nagy építkező szerepel. (L. Cottrell: The Land of Shinar, London, 1965. 13. old., in Endrey, Antal: A magyarság eredete)  
 Ugye a mohamedánoknál nincs [[J/Jahve\|Jahve]], így úgy tűnik, Ábrahámmal lett párba állítva. Azzal az Ábrahámmal, akiről szintén bizonyítottuk, hogy égi szereplő, Jahve párja, melyek mindketten Nimrud duplikációi.  
 
 ## Ábrahám turáni alakjának egy újabb bizonyítéka
