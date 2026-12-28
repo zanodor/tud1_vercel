@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/P/Pleiadok/","title":"Pleiadok","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-11-09T04:07:00","updated":"2026-12-19T23:52"}
+{"dg-publish":true,"permalink":"/P/Pleiadok/","title":"Pleiadok","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-11-09T04:07:00","updated":"2026-12-28T22:58"}
 ---
 
 
@@ -37,7 +37,7 @@ Ez utóbbi témáról...
 > Az Új Tűz szertartás minden ötvenkét éves naptári kör végén történt. Közvetlenül az inváziót megelőzően a szertartás mindig novemberben zajlott. A Plejádokat gondosan megfigyelték, és a várt éjszakán pontosan éjfélkor kellett áthaladniuk a zeniten. Ha elfogadjuk ezt a beszámolót pontosnak, és nincs okunk ellene, akkor egy nagyon pontos méréssel rendelkezünk. Mivel a Plejádok az ekliptikán helyezkednek el, az év folyamán valóban elég gyakran áthaladnak a zeniten, de évente csak egyszer érkeznek a zenithez pontosan éjfélkor. Ha nem így lenne, akkor a népi mítosz szerint vége lenne a világnak.  
 - Folytatást lásd könyvében.
 
-Antal István Tündéres, derengő című Ősi Gyökér 2005/4. sz. megjelent cikkében nyugati forrásból idézi a [[P/Piroska és a farkas\|Piroska és a farkas]] mesének egy rövid változatát, ahol a farkas szájába adva előjön az alábbi kérdés: "És melyik úton mész, a gombostűk vagy a varrótűk útján?"  
+Antal István Tündéres, derengő című, az Ősi Gyökér 2005/4. sz. megjelent cikkében nyugati forrásból idézi a [[P/Piroska és a farkas\|Piroska és a farkas]] mesének egy rövid változatát, ahol a farkas szájába adva előjön az alábbi kérdés: "És melyik úton mész, a gombostűk vagy a varrótűk útján?"  
 
 Aztán AI Jankovics Marcell adata segítségével tisztázza, hogy közép-ázsiai felfogás szerint a ránk boruló égbolt hatalmas [[S/Sátor\|sátor]], melyen a csillagok a varrás döféspontjain beszűrődő fények.  
 
