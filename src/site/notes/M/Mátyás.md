@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Mátyás/","title":"Mátyás","created":"2023-11-17T07:56","updated":"2026-12-20T00:04"}
+{"dg-publish":true,"permalink":"/M/Mátyás/","title":"Mátyás","created":"2023-11-17T07:56","updated":"2026-12-28T23:04"}
 ---
 
 
@@ -27,7 +27,7 @@ Gergely cikke ide tehető:
 > Mátyás királyunk egyik nagyon fontos szentje volt Alamizsnás [[S/Szent János\|Szent János]] (556 - †619. január 23.) A székelység ma is hálás a három rendjének kialakításáért (gyalog, lófő és primor). A király megmentette a székelységet. Tudjuk, hogy a király is **önmagát szkítának tartotta**. (Az "igazságos Mátyás" uralkodói magatartása a Szentkorona törvénye és a szkítáknak Szent András próféta magatartásából adódó forrásból fakadt.) A Mathias rex történetének egyik fontos eleme a király fiának, Corvin János utódlásának biztosítása volt, ezért bécsi utazása előtt újból esküt tetetett a főurakkal, hogy fiát, Jánost utódjául elismerik.  
 > Mátyás tervei Corvin János örökösödésére nem tetszettek a királynénak, aki abban reménykedett, hogy megkoronázott magyar királynéként ő maga örökölheti majd a trónt, illetve Ulászló feleségeként királynő maradhat.  
 > Verancsics Antal feljegyzése a XVI. század második felében megerősíti a tényt, hogy Mátyás utolsó éveiben (1489. május 5-én) gyűlést tartott, amelyen a magyar urak János herceget trónörökösnek fogadták el, így János herceg királlyá választatott és neki az urak hűséget esküdtek.  
-> A Magyar Királyság területeket veszített Mátyás halála után az 1490-1494 között lezajlott háborúk során. A nagy királyt Székesfehérvárott, Szent István bazilikájában temették el. Trónigénnyel lépett fel Mátyás fia, Corvin János, Jagelló Ulászló cseh király, valamint János Albert lengyel királyfi. Corvin János az újjáalakuló ligákkal alkudozva lemondott a trónról, 1490. július 15-én Ulászlót választotta királlyá. Mátyás király hatalmának alapját, a Fekete sereget feloszlatták, a maradékát a sereg legendás vezérei, Kinizsi Pál és Báthory István erdélyi vajda csatában szórták szét.  
+> A Magyar Királyság területeket veszített Mátyás halála után az 1490–1494 között lezajlott háborúk során. A nagy királyt Székesfehérvárott, Szent István bazilikájában temették el. Trónigénnyel lépett fel Mátyás fia, Corvin János, Jagelló Ulászló cseh király, valamint János Albert lengyel királyfi. Corvin János az újjáalakuló ligákkal alkudozva lemondott a trónról, 1490. július 15-én Ulászlót választotta királlyá. Mátyás király hatalmának alapját, a Fekete sereget feloszlatták, a maradékát a sereg legendás vezérei, Kinizsi Pál és Báthory István erdélyi vajda csatában szórták szét.  
 
 #### Krizsai Mónika Alamizsnás Szent János és Mátyás király...  
 
