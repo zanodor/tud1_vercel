@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Hold/","title":"Hold","tags":["titleandheadingonedontmatch","multipleentries","Englishtexttranslated"],"created":"2023-10-14T05:35","updated":"2026-12-19T23:49"}
+{"dg-publish":true,"permalink":"/H/Hold/","title":"Hold","tags":["titleandheadingonedontmatch","multipleentries","Englishtexttranslated"],"created":"2023-10-14T05:35","updated":"2026-12-28T22:56"}
 ---
 
 
@@ -262,7 +262,7 @@ Hasonló (nem tudom mire vélhető) adatot találunk ...
 
 <!--section: 14.1-->
 ...című az Ősi Gyökér 2009/1. sz. megjelent cikkében:  
-> Az ausztráliai Sydneiben működő Dr. Alphons Tchetchin asztrofizikus és asszisztense Dr. Jokenak sikerült egy modern elektronmikroszkóp segítségével a "Kos" csillagképben levő "Lirpa" ködben – mely ködkép tudvalevőleg higany gőzökből áll –, a "Föld" tükörképét megtalálniuk. Ezekről több fényképfelvételt készítettek és azokat pontosan kiértékelték 1940-1950 között. Mivel a Lipra köd a Földtől 80 millió fényévnyire van, így a Tchetchin által felvett képek a Föld 160 millió év előtti képét mutatták. Ezen fényképekről, bennünket érdeklő két adat olvasható le:  
+> Az ausztráliai Sydneiben működő Dr. Alphons Tchetchin asztrofizikus és asszisztense Dr. Jokenak sikerült egy modern elektronmikroszkóp segítségével a "Kos" csillagképben levő "Lirpa" ködben – mely ködkép tudvalevőleg higany gőzökből áll –, a "Föld" tükörképét megtalálniuk. Ezekről több fényképfelvételt készítettek és azokat pontosan kiértékelték 1940–1950 között. Mivel a Lipra köd a Földtől 80 millió fényévnyire van, így a Tchetchin által felvett képek a Föld 160 millió év előtti képét mutatták. Ezen fényképekről, bennünket érdeklő két adat olvasható le:  
 > a.) A képen pontosan megtalálható a Föld, rajta a kontinensek és szigetek körvonalai, különösen pedig Atlantis két nagy szigete.  
 > b.) De pontosan megállapítható az is, hogy a Földnek ekkor még két Holdja volt.  
 - Amit ezután írnak, hogy annak a másik Holdnak lett volna a [[L/Luna\|Luna]] a neve, stb. ide már nem tehető be. Ha vicces akarok lenni, Tchetchin az alant említett Sitchin alteregója lehet..
