@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/P/Portus Moger/","title":"Portus Moger","created":"2023-11-29T01:38","updated":"2026-03-05T01:54"}
+{"dg-publish":true,"permalink":"/P/Portus Moger/","title":"Portus Moger","created":"2023-11-29T01:38","updated":"2026-12-28T23:18"}
 ---
 
 
@@ -10,7 +10,7 @@
 
 #### Bakk István és Bakk Erzsébet A Boldogasszony szigeti pálosok...  
 
-...című az Ősi Gyökér 2016/3. sz. megjelent cikkükben **Hell Miksa térképét** közlik a lehetséges átkelés helyét mutatva viszont [ezen](http://nuclearmorphology.hu/tortenelem/hol-lehet-az-eredeti-buda/) blogposztban a cikkíró Eördögh Árpád Szobot ír s kommentben is ismétli:  
+...című az Ősi Gyökér 2016/3. sz. megjelent cikkükben **Hell Miksa térképét** közlik a lehetséges átkelés helyét mutatva viszont [ezen](https://nuclearmorphology.hu/hol-lehet-az-eredeti-buda/) blogposztban a cikkíró Eördögh Árpád Szobot ír s kommentben is ismétli:  
 > A Képes Krónika és Kézai krónikája mondja, hogy a szobi és a pesti révnél keltek át. Anonymus ír a magyar révről, de ő sem megyert ír, és a helyét sem mondja meg.  
 
 A térképen **Volcea**-tó néven látjuk [[B/Balaton\|Balaton]]t. Gondolom az [[O/Oláh\|oláh]]ok sok helyen idézik. Persze ez a név a kelta **Volcae** nép nevét is viselhetné.  
