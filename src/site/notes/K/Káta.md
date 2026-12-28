@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Káta/","title":"Káta","created":"2023-11-23T06:08","updated":"2026-12-20T00:41"}
+{"dg-publish":true,"permalink":"/K/Káta/","title":"Káta","created":"2023-11-23T06:08","updated":"2026-12-28T23:15"}
 ---
 
 
@@ -10,7 +10,7 @@
 > Káta ma is élő helynév, például Nagykáta névben. További szkíta városok amelyek kátát tartalmazzák: Kraknakátai, Szalmakátai, Szakakátai, Giaiukátai.  
 - Péterfai adatát alátámasztandó, a kelta-ír `gcathair` = város.
 
-Na most, a helyzet az, hogy Pintye Mihály Besenyők és besgurok című Ősi Gyökér 2005/1. sz. megjelent cikkében és Anonymus végzetes névcseréje – Kik voltak a besenyők? c. az Ősi Gyökér 2007/2-3. sz. megjelent cikkében írottak[^1] alapján, ahol a Konstantin császár által felsorolt `káta` nevű besenyő földvárakról tesz említést, kiderül, hogy valójában a földvár jelentés vitetett át város jelentésre. Honnan tudjuk ezt? Talán onnan, hogy a káta nagyon úgy tűnik nekem, mintha olyan Tejútra vonatkozó értelme lenne, mint az [[A/Árok\|árok]] és [[D/Debre\|debre]] szavaknak. [[K/KÁD\|Kád]] is árok formájú. Az már csak megerősítés, hogy a kota, [[K/Kútya\|kútya]] és hasonló nevek ház jelentése is a [[N/Nap háza\|Nap házá]]ra, a Tejútra vonatkoznak.  
+Na most, a helyzet az, hogy Pintye Mihály Besenyők és besgurok című, az Ősi Gyökér 2005/1. sz. megjelent cikkében és Anonymus végzetes névcseréje – Kik voltak a besenyők? c. az Ősi Gyökér 2007/2-3. sz. megjelent cikkében írottak[^1] alapján, ahol a Konstantin császár által felsorolt `káta` nevű besenyő földvárakról tesz említést, kiderül, hogy valójában a földvár jelentés vitetett át város jelentésre. Honnan tudjuk ezt? Talán onnan, hogy a káta nagyon úgy tűnik nekem, mintha olyan Tejútra vonatkozó értelme lenne, mint az [[A/Árok\|árok]] és [[D/Debre\|debre]] szavaknak. [[K/KÁD\|Kád]] is árok formájú. Az már csak megerősítés, hogy a kota, [[K/Kútya\|kútya]] és hasonló nevek ház jelentése is a [[N/Nap háza\|Nap házá]]ra, a Tejútra vonatkoznak.  
 
 #### Pintye Mihály Nyelvünkről...  
 
