@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/O/Ostya/","title":"Ostya","tags":["containstransclusions"],"created":"2023-10-21T03:35","updated":"2026-12-20T00:37"}
+{"dg-publish":true,"permalink":"/O/Ostya/","title":"Ostya","tags":["containstransclusions"],"created":"2023-10-21T03:35","updated":"2026-12-28T23:14"}
 ---
 
 
@@ -28,7 +28,7 @@ Végvári József Kölcsönszavak c. YouTube-ra feltöltött előadásában eml�
 
 #### Tomory Zsuzsa Istenes magyar emlékeink III. rész...
 
-...című Ősi Gyökér 2005/3. sz. megjelent cikkében írja:  
+...című, az Ősi Gyökér 2005/3. sz. megjelent cikkében írja:  
 > Hasonló gondolatkört foglal magába a Magyarság Néprajza című mű III. kötetében leírt mátravidéki ostyahordozás is: "...a cifra sütők, mint tárgyi emlékek is figyelmet érdemelnek. Az ostyát fehér kendőbe takarva gyermekek viszik házakhoz, annyi ostyát hagynak, ahány személy van a házban. Az ostyát nem eszik meg, hanem a közepében lévő Jézus képét, vagy egy [[K/Kereszt\|kereszt]]alakot vágva ki belőle, cifra cérnával a gerendára akasztják jövő Karácsonyig." Itt is a kereszt, vagy Jézus képe az új életet hozó, újjáéledő Napot jelenti, mint ahogy maga a nap is "eleven ostya" népi imáinkban. Itt világosodik meg Jézus mondása is: "Ez az én testem..." ami nem az anyagelvű társadalmak által feltételezett kannibalizmust, hanem a diadalmas, egyetemes Életet hozza emlékezetünkbe. Ugyancsak meg kell említeni a magus, illetve mag-papság fényünnepéhez tartozó kellékek között a kizárólagosan ez alkalomra sütött ostyát és [[K/Kalács\|kalács]]ot. Ehhez kapcsolódik egyes vidékeink köralakúra formált karácsonyi fonott kalácsa is, ami a szent anyaság anyagi emlékei közé tartozik a [[K/Karácsony\|Karácsony]], Korasszony emlékére.  
 
 #### Jankovics Marcell Jelkép-kalendárium...
