@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Magyar nyelv ősisége – ősnyelv-e a magyar/","title":"Magyar nyelv ősisége – ősnyelv-e a magyar","tags":["Englishtexttranslated"],"created":"2023-10-09T06:38","updated":"2026-12-19T23:59"}
+{"dg-publish":true,"permalink":"/M/Magyar nyelv ősisége – ősnyelv-e a magyar/","title":"Magyar nyelv ősisége – ősnyelv-e a magyar","tags":["Englishtexttranslated"],"created":"2023-10-09T06:38","updated":"2026-12-28T23:02"}
 ---
 
 
@@ -42,7 +42,7 @@ Jókai Mór elegáns és maró gúnnyal tiltakozva ezt írta:
 
 #### Oláh Imre A magyar lélekhit keleti elemei...
 
-...című Ősi Gyökér 2004/3. számában megjelent cikkében is hoz hasonlókat (a nem-magyarokat nem veszem ide, és John Bowring méltató szövegét sem):  
+...című, az Ősi Gyökér 2004/3. számában megjelent cikkében is hoz hasonlókat (a nem-magyarokat nem veszem ide, és John Bowring méltató szövegét sem):  
 > Füst Milán találóan írja:  
 > "Szent ez a nyelv! S több kincsed nincs neked! Oly csodás nyelv a magyar. Révület fog el, ha rágondolok is....... Halld meg szavam! Én prófétáktól származom." (A magyarokhoz, 1934)  
 > Babits Mihály is, aki gondolom, hajlandó lett volna esküt is tenni arra, hogy "a magyar nyelv a világirodalom minden zenéjének leghívebb letéteményese, legméltóbb edénye lehet."  
@@ -96,7 +96,7 @@ Jókai Mór elegáns és maró gúnnyal tiltakozva ezt írta:
 > Oh Búdenc, Búdenc! magad is már mennyire túlmensz, Nézd fiadat, Simonyit! Elhagya, rád se konyit.  
 > (Az utolsó évekből)  
 >
-> Mint kiderül, nemcsak Arany János foglalta versbe a finnugrászokat és a szkíta hősmúlt lappra cserélését, hanem az Ősi Gyökér 2007/4. sz. megjelent, (az Arany előtt élő) Barcsay Ábrahám (1742-1806) Tsillag néző Sajnovits és Hell hibái tzáfoltatnak című versében megtette ezt korábban:  
+> Mint kiderül, nemcsak Arany János foglalta versbe a finnugrászokat és a szkíta hősmúlt lappra cserélését, hanem az Ősi Gyökér 2007/4. sz. megjelent, (az Arany előtt élő) Barcsay Ábrahám (1742–1806) Tsillag néző Sajnovits és Hell hibái tzáfoltatnak című versében megtette ezt korábban:  
 >
 > *Meg szűnik nap kelet nép özönt küldeni,  
 > Délszín villongásit kezdi felejteni,  
