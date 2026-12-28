@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Arany/","title":"Arany","tags":["Englishtexttranslated"],"created":"2025-03-13T02:29","updated":"2026-12-20T00:04"}
+{"dg-publish":true,"permalink":"/A/Arany/","title":"Arany","tags":["Englishtexttranslated"],"created":"2025-03-13T02:29","updated":"2026-12-28T23:04"}
 ---
 
 
@@ -156,7 +156,7 @@ Az alant említett, ...
 
 #### Győriné Luca Ágnes Ősiség, tudatfosztás és a darwini származáselmélet...
 
-...című Ősi Gyökér 2004/3. sz. megjelent cikkében írja:  
+...című, az Ősi Gyökér 2004/3. sz. megjelent cikkében írja:  
 > Miért nő az ember haja? A szépre áhítozó, a szépre fogékony ember a haját is ápolta, gondozta, s ez serkentőleg hathatott a hajhagymákra. Tudvalévő, hogy a hunok aranyporral hintették be hajukat. Népmeséink aranyhajú lánya olyan gyönyörűséges volt, hogy a Napra lehetett nézni, de őrá nem.  
 
 ## Aranyér
