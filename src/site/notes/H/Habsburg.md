@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Habsburg/","title":"Habsburg","tags":["containscallouts"],"created":"2023-11-17T07:57","updated":"2026-12-20T00:00"}
+{"dg-publish":true,"permalink":"/H/Habsburg/","title":"Habsburg","tags":["containscallouts"],"created":"2023-11-17T07:57","updated":"2026-12-28T23:02"}
 ---
 
 
@@ -12,7 +12,7 @@ Szöllősi Ildikó említi egy műsorában, hogy a római zsidó származású H
 
 #### Somplákné Karaffa Katalin Közeleg a haza-tér-és-idő?...
 
-...című Ősi Gyökér 2005/3. sz. megjelent cikkében is leírja:  
+...című, az Ősi Gyökér 2005/3. sz. megjelent cikkében is leírja:  
 > A Habsburgok származása megint csak nem kétséges. Hiszen IX. Leo pápa bankárától, a pápa nógatására kikeresztelkedett, és a keresztapa – pápa által a keresztségben a Benedictus Christianus nevet kapott Pierleone családból származnak. Fajtabéli pribékjeik, udvari történészeik tovább "munkálkodtak" a magyar nemzet megsemmisítésén ([[H/Hunfalvy Pál\|Hunsdorfer]], [[B/Budenz József\|Budenz]]).  
 - A szerző más gondolataiért lásd [[T/Trianon\|Trianon]] és [[K/Kali Yuga\|Kali Yuga]].
 
