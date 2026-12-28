@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Hágár/","title":"Hágár","tags":["containstransclusions","Englishtexttranslated"],"created":"2025-03-14T00:03","updated":"2026-12-19T23:56"}
+{"dg-publish":true,"permalink":"/H/Hágár/","title":"Hágár","tags":["containstransclusions","Englishtexttranslated"],"created":"2025-03-14T00:03","updated":"2026-12-28T23:00"}
 ---
 
 
@@ -79,7 +79,7 @@ A szöveg:
 > ..."És nem lesz szükségünk fiára Hágárnak, aki leánya Fáraonak, aki fia Nimródnak.""  
 > Bognár Ferenc természetesen Hágárt maga is élő, történelmi személynek veszi:  
 > A nimródi "óriások" elődműveltségéhez kapcsolódó Hágár/Hungár Ősanya, "Királylányi-Szűzi" mivoltából, a későbbi latin és görög nyelvű biblia-változatokban rangvesztett Ágyasszolgáló lett, aki a pusztába "futott." A Biblia, Egyiptom (Micraim) és Nimród ősatyákat rokonná teszi, és Hágárnak is egyiptomi származást ad. A zsidó Targum ezt megtoldva, Hágárt egy nimród-fi fáraó lányának ismeri[^5].  
-> Az iszlám hagyományokban Hágár, egyrészt szintén az egyiptomi fáraó lánya, másrészt a prófétákról szóló részben (Khiszasz al-Anbijja), a (Nílustól Marokkóig terjedő) Magreb királyának lánya, aki csak apja halála után lett egyiptomi rabszolga. Ezen adat további összecsengést ad, hiszen a maga is magrebi származású Al-Garnati szemtanú (1150-1153 között átutazó) az árpádi Magyarország lakosságának jelentős részét, Észak-Afrika Magreb térségéből való magrebinek (arabul nyugati) ismerte fel.  
+> Az iszlám hagyományokban Hágár, egyrészt szintén az egyiptomi fáraó lánya, másrészt a prófétákról szóló részben (Khiszasz al-Anbijja), a (Nílustól Marokkóig terjedő) Magreb királyának lánya, aki csak apja halála után lett egyiptomi rabszolga. Ezen adat további összecsengést ad, hiszen a maga is magrebi származású Al-Garnati szemtanú (1150–1153 között átutazó) az árpádi Magyarország lakosságának jelentős részét, Észak-Afrika Magreb térségéből való magrebinek (arabul nyugati) ismerte fel.  
 
 Itt jön az a rész, ahol Bognár Ferenc felismeri, hogy [[K/Konc\|Konc]]-Honszu ([[K/Kanca\|Kanca]]) holdisten azonos lehet Hungár/Hágárral de sajnos azt nem látja be, hogy nem valós személyről van szó (csak a lényeg kerüljön ide):  
 > 8\. Nagy veszteségünkre az Egyiptom történelmével foglalkozó írások nem ismerik Hágár (a Futó, máshol a Vándor) személyét! Nagy szerencsére viszont említenek egy másik Futó holdistent, az időnként sólyomfejjel ábrázolt Honsu-t, Chonsu/Khonsu formával is! (Mezopotámiában Sin, és megfordítva Ensi és Inzu néven is.)  
