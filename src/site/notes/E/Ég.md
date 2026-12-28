@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/E/Ég/","title":"Ég","tags":["containstransclusions","Englishtexttranslated","containscallouts"],"created":"2025-10-18T17:53","updated":"2026-12-19T23:53"}
+{"dg-publish":true,"permalink":"/E/Ég/","title":"Ég","tags":["containstransclusions","Englishtexttranslated","containscallouts"],"created":"2025-10-18T17:53","updated":"2026-12-28T22:59"}
 ---
 
 
@@ -153,7 +153,7 @@ Lásd még [[E/Egg\|egg]].
 ...című könyvében így írja körül ég homonimánkat:  
 > Az ég szavunkat akár igeként a tűzhöz kapcsoljuk, akár főnévként: ég, égbolt értelemben használjuk, mindkét esetben a világossághoz, az esőhöz, a felső vizekhez kapcsolódik. (A tűzzel ellentétes értelemben a folyó, mozgó vizek eloltják a tüzet.) A világosság és az eső \[mindkettő hímségi\] indítja el a szervetlen anyag szervessé változását. A növények és a fák a fényt a víz segítségével szerves földi anyagra változtatják át. Majd ez az állapot vezet az állatok és az ember megjelenéséhez, létfeltételeinek kialakulásához. A fák levelei által elnyelt fény és hőenergiát akár fa, akár olaj, gáz, szén formájában meggyújtva fény és hőenergia formájában kaphatjuk vissza.  
 
-Tomory Zsuzsa Istenes magyar emlékeink 1. rész című Ősi Gyökér 2005/1. sz. megjelent cikkének táblázatos anyaga [[I/Isten\|Isten]] címnél, közvetlen Borbola János azon adata után szerepelt, ahol Borbola kimondja, hogy a magyar legelső istenneve nem Isten volt ([[M/Mén\|mén]] és [[B/Bárány\|bárány]] címnél is megvolt (utóbbinál saját táblázatos adatként):  
+Tomory Zsuzsa Istenes magyar emlékeink 1. rész című, az Ősi Gyökér 2005/1. sz. megjelent cikkének táblázatos anyaga [[I/Isten\|Isten]] címnél, közvetlen Borbola János azon adata után szerepelt, ahol Borbola kimondja, hogy a magyar legelső istenneve nem Isten volt ([[M/Mén\|mén]] és [[B/Bárány\|bárány]] címnél is megvolt (utóbbinál saját táblázatos adatként):  
 ![assets/Ég_image1.png|fix_dark fix_light|840](/img/user/E/assets/%C3%89g_image1.png)  
 Itt is azt látjuk, hogy egyrészt kerüli [[I/Isten\|Isten]] kétszótagos nevét, továbbá lakóhelyét és magát minőségét és nevét (nem [[E/Egy\|egy]]-gyel, hanem) Ég-gel jelöli. Másutt kimondja:  
 > Az Ég, az Egy a teremtés mögött álló láthatatlan Isten kifejezésére szolgált. Továbbá:  
