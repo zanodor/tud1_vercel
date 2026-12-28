@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Álmos/","title":"Álmos","created":"2023-10-11T04:38","updated":"2026-03-05T01:37"}
+{"dg-publish":true,"permalink":"/A/Álmos/","title":"Álmos","created":"2023-10-11T04:38","updated":"2026-12-28T23:08"}
 ---
 
 
@@ -43,7 +43,7 @@ Híre ment annak, hogy Álmost valamilyen szakrális áldozatnak vetették volna
 
 #### Siklósi András Árpád a magyarok legfényesebb csillaga...
 
-...című Ősi Gyökér 2004/3. sz. megjelent cikkében szintén:  
+...című, az Ősi Gyökér 2004/3. sz. megjelent cikkében szintén:  
 > Szó sincs arról, hogy "szakrálisan feláldozták" (ez durva szemita szokás!); öregen halt meg természetes halállal, vagy egy másik verzió szerint testvérharcban esett el (a lázadó Ond vezér csalta tőrbe) a Bodrogközben.  
 - Az [[O/Önfeláldozás\|önfeláldozás]]sal kapcsolatos nézeteket is el kell vetni akkor.
 
