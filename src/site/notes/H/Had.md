@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Had/","title":"Had","tags":["containscallouts"],"created":"2026-03-26T14:23","updated":"2026-12-20T00:44"}
+{"dg-publish":true,"permalink":"/H/Had/","title":"Had","tags":["containscallouts"],"created":"2026-03-26T14:23","updated":"2026-12-28T23:15"}
 ---
 
 
@@ -28,7 +28,7 @@ A Gyárfás Ágnes vagy Záhonyi András által az Ősi Gyökér 2014/3. sz. meg
 
 Ott, [[G/Göd\|Göd]] címnél szó is esett az Ipolyi Arnold által körüljárt hadnemtőkről (tündér-Tejút vonatkozás ismét) és az oromo `godda` = had(sereg) szóról.  
 A sumér `kud` = klán, `gud` = ház, család szavak is tökéletesen ide illenek (első gondolatom ezekre is `had` szavunk volt, de [[G/Göd\|Göd]] és [[K/Kutya\|kutya]] – mely ős is sok régi nép hagyományában – is ilyen szavak).  
-Antal István Tündéres, derengő című Ősi Gyökér 2005/4. sz. megjelent cikkében említi a hadat és Hattyú csillagképet és tündéreket [[N/Nép#Nép és nemzet\|nép és nemzet]] cím/alcímnél.  
+Antal István Tündéres, derengő című, az Ősi Gyökér 2005/4. sz. megjelent cikkében említi a hadat és Hattyú csillagképet és tündéreket [[N/Nép#Nép és nemzet\|nép és nemzet]] cím/alcímnél.  
 Valóban, `had` = `has` = `ház`.  
 
 #### Götz László Keleten kél a Nap...
