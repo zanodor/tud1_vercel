@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Bibliai teremtéstörténet/","title":"Bibliai teremtéstörténet","tags":["Englishtexttranslated","containscallouts"],"created":"2026-06-24T17:41","updated":"2026-12-20T00:07"}
+{"dg-publish":true,"permalink":"/B/Bibliai teremtéstörténet/","title":"Bibliai teremtéstörténet","tags":["Englishtexttranslated","containscallouts"],"created":"2026-06-24T17:41","updated":"2026-12-28T23:05"}
 ---
 
 
@@ -148,9 +148,9 @@ Lásd még [elohista forrás](https://hu.wikipedia.org/wiki/Elohista_forr%C3%A1s
 
 ...című könyvének első fejezetében őt nem, de másokat említ:  
 > Archbishop James Ussher in 1630 announced that the world was created by god in the year 4004 B.C. (Annals of The Ancient and New Testament, London: 1650, cited by Andrew Dickson White, A History of The Warfare of Science with Theology in Christendom, Vol. I, New York: D. Appleton and Co., 1896, p.9).  
-> This date has been accepted by large numbers of orthodox Christians. A more precise estimate of the age of the earth was made by Dr. John Lightfoot \[1602-1675\], Vice-Chancellor of the University of Cambridge who declared that:  
+> This date has been accepted by large numbers of orthodox Christians. A more precise estimate of the age of the earth was made by Dr. John Lightfoot \[1602–1675\], Vice-Chancellor of the University of Cambridge who declared that:  
 > "Heaven and earth, centre and circumference, were created all together, in the same instant...this work took place and man was created by the Trinity on October 23, 4004 B.C., at nine o'clock in the morning." (White, History, Vol. I, p. 256.)  
 > —  
 > James Ussher érsek 1630-ban kijelentette, hogy a világot Isten Kr.e. 4004-ben teremtette (Annals of The Ancient and New Testament, London: 1650, idézi Andrew Dickson White, A History of The Warfare of The Science with Theology in Christendom, Vol. I, New York: D. Appleton and Co., 1896, 9. o.).  
-> Ezt a dátumot az ortodox keresztények nagy része elfogadta. A Föld korának pontosabb becslését Dr. John Lightfoot \[1602-1675\], a Cambridge-i Egyetem alkancellárja tette, aki kijelentette, hogy:  
+> Ezt a dátumot az ortodox keresztények nagy része elfogadta. A Föld korának pontosabb becslését Dr. John Lightfoot \[1602–1675\], a Cambridge-i Egyetem alkancellárja tette, aki kijelentette, hogy:  
 > "Az ég és a föld, a középpont és a kerület együtt, egyazon pillanatban teremtődött... ez a munka megtörtént, és az embert a Szentháromság teremtette i. e. 4004. október 23-án, reggel kilenc órakor." (White, History, I. kötet, 256. o.)
