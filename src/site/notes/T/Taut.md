@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Taut/","title":"Taut","tags":["titleandheadingonedontmatch","multipleentries","stitched","Englishtexttranslated"],"created":"2023-10-20T02:21","updated":"2025-10-10T21:55"}
+{"dg-publish":true,"permalink":"/T/Taut/","title":"Taut","tags":["titleandheadingonedontmatch","multipleentries","stitched","Englishtexttranslated"],"created":"2023-10-20T02:21","updated":"2026-12-28T23:12"}
 ---
 
 
@@ -17,7 +17,7 @@ Fáy Elek azt akarná bemutatni, hogy Thot eredete föníciai, ha jól értelmez
 ...című könyvének 260. oldaláról származó adatsora [[T/TÁT\|TÁT]] címnél is szerepelt:  
 > Az egyiptomi [[T/Thot\|Thot]] istent Movers a feniciektől kölcsönzöttnek tartja s mint ilyet a feniciek Tautjával azonosítja. Azonban az egyiptomiaknak volt Taut vagy Tat nevű istenük is, akit pedig a feniciek Tat vagy Athotisz istenével s egyszersmind a feniciai 8-ik a legfőbb kabirral: Esmunnal (a Sarkcsillaggal), valamint a görög-római [[A/Aszklépiosz\|Aszklépiosz]]-Eszkuláppal (a levegőtisztító villámmal) tartanak azonosnak, aki a feniciai mithoszban Taut isten alterógója vagy helyettese.  
 
-Tomory Zsuzsa Istenes magyar emlékeink III. rész című Ősi Gyökér 2005/3. sz. megjelent cikkében **Thautos** néven kerül elő. Alább **Taautos** formában inkább gyakoribb.  
+Tomory Zsuzsa Istenes magyar emlékeink III. rész című, az Ősi Gyökér 2005/3. sz. megjelent cikkében **Thautos** néven kerül elő. Alább **Taautos** formában inkább gyakoribb.  
 
 #### Varga Géza A magyar ősvallás...
 
