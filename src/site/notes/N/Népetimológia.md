@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/N/Népetimológia/","title":"Népetimológia","tags":["containscallouts","containstransclusions"],"created":"2025-07-16T14:23","updated":"2026-12-20T00:14"}
+{"dg-publish":true,"permalink":"/N/Népetimológia/","title":"Népetimológia","tags":["containscallouts","containstransclusions"],"created":"2025-07-16T14:23","updated":"2026-12-28T23:07"}
 ---
 
 
@@ -62,7 +62,7 @@ Amiről fentebb szó volt, ezt szokták népetimológiának nevezni. Az körülb
 
 #### Schmidt Irén Nimród ősapánkról...  
 
-...című Ősi Gyökér 2004/4. sz. megjelent cikkéből való az alábbi ismert népetimológiai értelmezés:  
+...című, az Ősi Gyökér 2004/4. sz. megjelent cikkéből való az alábbi ismert népetimológiai értelmezés:  
 > Igen érdekes, szinte megdöbbentő az a Nagyvárad környéki néphagyomány, ami úgy gondolja, hogy Nimród jelentése "Nemrótt", azaz e mondakörnek csak a nép ajkán megőrzött szóbeliségben van helye. Ez a tény azon túl, hogy utal a magyarok ősi írásbeliségére, biztosítja az igazán fontosnak tartott dolgok "rejtőzködő" megtartását a nép emlékezetében.  
 
 [[N/Nyelvészet mint tudomány\|Nyelvészet mint tudomány]] címnél is szerepelt:  
