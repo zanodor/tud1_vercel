@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Sátor/","title":"Sátor","created":"2025-03-21T22:16","updated":"2026-12-20T00:18"}
+{"dg-publish":true,"permalink":"/S/Sátor/","title":"Sátor","created":"2025-03-21T22:16","updated":"2026-12-28T23:09"}
 ---
 
 
@@ -45,7 +45,7 @@ A sátor mint tudjuk égjelkép. Itt már csak annak eldöntése kell következz
 > **Az ég palástja pedig valóban kettéhasad, mégpedig egy nyári és egy téli égfélre az Ikrek meg a Skorpió csillagkép között. A látható repedés a tejútágak közrefogta sötét hasadék lehet, ahol a keresztény időszámítás kezdetén még novemberben tartózkodott a Nap**. Az új időszámítás kezdetét jelzi Jézus evangéliumi történetében, hogy halála bekövetkeztével a jeruzsálemi templom kárpitja meghasad. Megjegyezni kívánom, hogy az egyházi év nem január 1-jével, hanem egy hónappal korábban, advent beköszöntével kezdődik ma is, s hogy november naptári szimbolikájában a kelta hatás (az eredeti november 1-jei évkezdés szokása) sem elhanyagolandó. (Emlékeztetném az olvasót az észak-európai szent, Hubertus égi stólájára. A latin `stola` "palástot", "karinget" jelentett eredetileg.)  
 > A repedés az égen lehet maga a Tejút is. A képzet ilyen formában Szibériából és Belső-Ázsiából ismert. A sátorlakó nomádok költészetében a csillagok az ég sátorán átszüremlő fények, a **Tejút pedig varrat az égi sátortakarón**.  
 
-Antal István Tündéres, derengő című Ősi Gyökér 2005/4. sz. megjelent cikkében nyugati forrásból idézi a [[P/Piroska és a farkas\|Piroska és a farkas]] mesének egy rövid változatát, ahol a farkas szájába adva előjön az alábbi kérdés: "És melyik úton mész, a gombostűk vagy a varrótűk útján?"  
+Antal István Tündéres, derengő című, az Ősi Gyökér 2005/4. sz. megjelent cikkében nyugati forrásból idézi a [[P/Piroska és a farkas\|Piroska és a farkas]] mesének egy rövid változatát, ahol a farkas szájába adva előjön az alábbi kérdés: "És melyik úton mész, a gombostűk vagy a varrótűk útján?"  
 Miután AI Jankovics Marcell adata segítségével tisztázza, hogy közép-ázsiai felfogás szerint a ránk boruló égbolt hatalmas sátor, melyen a csillagok a varrás döféspontjain beszűrődő fények, pontosabban az égsátor csillagai a szöveten átcsillanó fények, varrata a Tejút, arra a következtetésre jut, hogy a varrótűk és a gombostűk útja az égnek csillagokkal sűrűbben-ritkábban megrajzolt jellegzetes részei lehetnek, de hogy melyik lenne a [[T/Tejút és az ekliptika\|Tejút és az ekliptika]], ennek megoldására nem vállalkozik (itt még egyébként említi hasonlatként a hímes tojás égmodellként mutatkozó tojás-mintáit és egy kínai feng-shui eszközt, ami valami tájoló, ezoterikus boltokban néha lehet kapni, melynek egyik skálája szintén az ég és a varrás összekapcsolhatóságát engedné).  
 
 A sátor tehát maga a csillagos ég és hozzá hasonlóan a [[J/Jurta\|jurta]] (lásd róla főleg [[M/Magyar térrendezés\|magyar térrendezés]]), és egyes öltözékek, mint a [[D/Dolmány\|dolmány]], [[S/Suba\|suba]], [[S/Szűr\|szűr]], [[S/Szoknya\|szoknya]], (koronázási) [[P/Palást\|palást]] szintén hasonló alakúak és hasonló elven működnek.  
@@ -55,7 +55,7 @@ Sátor képletes használata ...
 
 #### Nagyné dr. Fülöp Krisztina Mária élete, édesanyák lelke...
 
-...című Ősi Gyökér 2006/1. sz. megjelent cikkében (bevezetést lásd [[B/Bába\|bába]]):  
+...című, az Ősi Gyökér 2006/1. sz. megjelent cikkében (bevezetést lásd [[B/Bába\|bába]]):  
 > A pólyából szabadult, a növekvő gyermek, ha lánynak született, 4-7 esztendős korában szívesen rajzolja a királylányt, azt a fényes nőalakot, amelyben, akiben a kettős-anyaság testesül-lelkesül. A királylány gyakran földig érő haja-sátra az anyaméhben öntudatlanul átélt kerek szeretetről vall, s az anya áldozatos gondoskodásáról, amellyel körbe fogja, öleli a cseperedő gyermeket; mindez a gyermeklánnyal születő, benne javarészt tudat mögött munkálkodó anyaságvágy táplálója, életben tartója, s növelő-nevelője egyben. A királylány alak szoknya-sátra-háza a rajzoló gyermeklány anyaság-óhajtásáról, a "szűz anyaság"-ról beszél, a [[K/Korona\|korona]] e kettős anyaság szentséges voltára utal. A kettő, illetve három együtt adja, adhatja az emberélet folyamatosságát, nemzedékről nemzedékre megújuló szakadatlan láncolatát. A királylány alakban föllelhető kettős anyaság jelen van őshitünk Boldogasszony képében... A hajsátor a Nagyasszony megfelelője, a szoknyasátra-háza annak szűz lányát, a Kisasszonyt varázsolja, idézi meg.  
 - Amint Fülöp Krisztina Mária ezen sorait olvastam, a [[S/Sziget\|sziget]] címnél ábrázolt finn hímzés istenanyaképe ötlött fel.
 
