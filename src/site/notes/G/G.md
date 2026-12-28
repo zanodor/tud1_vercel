@@ -1,11 +1,11 @@
 ---
-{"dg-publish":true,"permalink":"/G/G/","title":"G","tags":["Englishtexttranslated","containstransclusions","containscallouts"],"created":"2023-10-19T11:35","updated":"2026-12-20T00:19"}
+{"dg-publish":true,"permalink":"/G/G/","title":"G","tags":["Englishtexttranslated","containstransclusions","containscallouts"],"created":"2023-10-19T11:35","updated":"2026-12-28T23:10"}
 ---
 
 
 # G
 
-Immáron két sumér szót találtam, melyek elején szerepel egy feleslegesnek tűnő 'g' hang. Az egyik az [[A/Asszony\|asszony]] és [[B/Boldogasszony\|Boldogasszony]] címnél is taglalt `Gasan` (Asan = asszony), a másik a Gyárfás Ágnes A kék emlékkő című Ősi Gyökér 2005/2. sz. megjelent cikkében hozott, Labat 554 jelű `Geme` (lásd azóta Götz László féle adatokkal is [[G/Geme\|geme]]), mely rendesen [[E/Eme\|eme]], mely [[E/Emese\|Emese]] nevében is szerepel.  
+Immáron két sumér szót találtam, melyek elején szerepel egy feleslegesnek tűnő 'g' hang. Az egyik az [[A/Asszony\|asszony]] és [[B/Boldogasszony\|Boldogasszony]] címnél is taglalt `Gasan` (Asan = asszony), a másik a Gyárfás Ágnes A kék emlékkő című, az Ősi Gyökér 2005/2. sz. megjelent cikkében hozott, Labat 554 jelű `Geme` (lásd azóta Götz László féle adatokkal is [[G/Geme\|geme]]), mely rendesen [[E/Eme\|eme]], mely [[E/Emese\|Emese]] nevében is szerepel.  
 
 Ismert még a szumer `sal` = asszony, nő (vö. a főképpen René Labat adataira támaszkodó [[D/Dudás Rudolf\|Dudás Rudolf]] közlése alapján ismert szinte azonos alakú sumér `ŠUL` = férfi, hős szóval).  
 
