@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/V/Vízöntő paradoxon/","title":"Vízöntő paradoxon","created":"2024-12-18T07:42","updated":"2026-03-05T22:15"}
+{"dg-publish":true,"permalink":"/V/Vízöntő paradoxon/","title":"Vízöntő paradoxon","created":"2024-12-18T07:42","updated":"2026-12-28T23:01"}
 ---
 
 
@@ -19,7 +19,7 @@ A fentebb mellékelt kép Farkas Zoltán, Az Égigérő Fa című könyvecskéj�
 Hogy a rendellenességet "hivatalosan" mi okozza, annak "kultúrtörténeti és egyéb vonatkozásai vannak," írja, Farkas, és utal arra, hogy Pap Gábor Sors-könyvében szól róluk, de aligha hihetjük, hogy a Szíriusszal jönne benne elő.  
 
 ![assets/Vizontoparadoxon_image3.png|fix_dark fix_light](/img/user/V/assets/Vizontoparadoxon_image3.png)  
-Pálfi Ágnes József Attila költészete és a nagy Nap-év című Ősi Gyökér 2006/2. sz. megjelent cikkében is szolgáltat Pap Gábortól származó adatot. A hozzá való szöveg tőle nem érdekes; Pap Gábortól érdekesebb lenne, ha meg lenne a könyve.  
+Pálfi Ágnes József Attila költészete és a nagy Nap-év című, az Ősi Gyökér 2006/2. sz. megjelent cikkében is szolgáltat Pap Gábortól származó adatot. A hozzá való szöveg tőle nem érdekes; Pap Gábortól érdekesebb lenne, ha meg lenne a könyve.  
 Amit itt a képen látunk, hasonló gondolat, mint amilyen nekem volt korábban. Csak nálam a tojás/ellipszis sokkal elnyújottabb.  
 
 Henry Kroll témában (lásd diagramot [[N/Napunk bináris rendszerben\|Napunk bináris rendszerben]]) 90:1 elnyújtásról volt szó.  
