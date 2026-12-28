@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Men/","title":"Men","tags":["containstransclusions","Englishtexttranslated"],"created":"2025-09-28T19:59","updated":"2026-12-19T23:53"}
+{"dg-publish":true,"permalink":"/M/Men/","title":"Men","tags":["containstransclusions","Englishtexttranslated"],"created":"2025-09-28T19:59","updated":"2026-12-28T22:59"}
 ---
 
 
@@ -135,7 +135,7 @@ Több helyen szól arról, hogy egyes indo-európai szavak hímneműként jelöl
 
 #### Karcagi Oláh Imre Külföldi és magyar írók a magyar mitológiáról...
 
-...című Ősi Gyökér 2005/2. sz. megjelent cikkében bizonyos Kulcsár Józseftől idézi:  
+...című, az Ősi Gyökér 2005/2. sz. megjelent cikkében bizonyos Kulcsár Józseftől idézi:  
 > Egy egyiptomi felirat azt mondja, hogy "Borral terhes az Ég, amikor megszüli leányát a hajnalt."  
 
 Valójában itt is az ég helyett a men = menny szó kell szerepeljen, hiszen a [[H/Hajnal\|hajnal]] előtt a csillagos eget látjuk. A meny-asszony lánya a hajnal. Ez lehet akár a [[N/Napistennő\|Napistennő]] képzet alapja is.  
@@ -262,7 +262,7 @@ Falvay Károly Nagyboldogasszony című könyvének 336. oldalán oldalán emlí
 
 ...című könyvében írja:  
 > A Nap és a csillagok járásának ilyen célú megfigyelése igen régi eredetű lehet, mert a civilizálatlan népeknél is megtaláljuk elsődleges formájában: ezek természetes menhireket használnak. Herman Wirth a következő adatokat gyűjtötte össze: "Az eszkimóknál a napjárás rendkívül fejlett megfigyelését találjuk a tájak meghatározott pontjaihoz kötötten. Régi tudósítók szerint az eszkimók a sziklákra eső napfényből meg tudják állapítani a legrövidebb napot. Újabban az amaszalikokról ismeretes, hogy előre pontosan ki tudják számítani a legrövidebb napot, nemcsak a napforduló pontjának segítségével, hanem az Altar csillag állásának alapján a reggeli szürkületben. A tavasz náluk akkor kezdődik, midőn a Nap ugyanazon a ponton kel fel, mint az Altar. A Hudson Bay eszkimói aszerint határozzák meg a napforduló közeledését, hogy a Nap mozgása hogyan viszonyul a tájék egyes fix pontjaihoz. Az év náluk akkor kezdődik, midőn a Nap a legalsó ponthoz ér, azaz téli napfordulókor... Az év legnagyobb eseménye, mikor a Nap visszatér: ez jeladás a népnek nagy ünnepi örömre. Az arizonai indián törzsek pontosan figyelik a Nap mozgását, mind kultikus ünnepek időpontjának meghatározása céljából, mind pedig köznapi munkáik végzéséhez. A zuniknál a téli napfordulat akkor kezdődik, ha a felkelő Nap a Maghegy délnyugati kifutójának egyik pontját érinti; ekkor nagy ünnepet ülnek. A Nap ettől fogva Észak felé halad, megelőzi a Holdat, és továbbvonul északnyugatnak a **Nagy Hegy egyik pontjáig; ott négy napon át ugyanazon a helyen nyugszik le. Ez a nyári napforduló**, s nagy ünnepséggel jár." (Der Aufgang der Menschheit, 1-2. Bd., 1928.)  
-> Ilyen természetes menhireket használtak a görögök még műveltségük fénykorában is, mind a csillagászok, mind a nép. Ernst Curtius ir erről: "Az [[J/Jón\|ión]] természetbölcselők az Archipelagosz szigetein felhasználták a földfelület alakulásait csillagászati megfigyeléseikre; elsősorban a Nap útjának tanulmányozására. Leszbosz szigetén Methümnaia lakóinak a magas Lepetümnosz szolgált erre a célra, Tenedosz lakóinak pedig az [[I/Ida\|Ida]] hegység: az előbbi helyen Kleosztratosz, az utóbbin Matiszkétasz végzett így csillagászati megfigyeléseket. Athénban különösen jó szolgálatokat tett a meredek Lükabettosz, ugyanis nyári napfordulókor a Nap éppen abból a szögletböl emelkedett fel, melyet a Lükabettosz éles pereme alkot a Brilesszosz alatta fekvő hegyvonulatával. Az attikai tájnak ez a különlegessége vonzotta Athénba Phaeinoszt, hogy Kisázsiában kezdett megfigyeléseit a napforduló pontos meghatározásával kapcsolatban a Lükabettosz segítségével tökéletesítse." (Griechische Geschichte, 1-3. Bd., 1887-1888.)  
+> Ilyen természetes menhireket használtak a görögök még műveltségük fénykorában is, mind a csillagászok, mind a nép. Ernst Curtius ir erről: "Az [[J/Jón\|ión]] természetbölcselők az Archipelagosz szigetein felhasználták a földfelület alakulásait csillagászati megfigyeléseikre; elsősorban a Nap útjának tanulmányozására. Leszbosz szigetén Methümnaia lakóinak a magas Lepetümnosz szolgált erre a célra, Tenedosz lakóinak pedig az [[I/Ida\|Ida]] hegység: az előbbi helyen Kleosztratosz, az utóbbin Matiszkétasz végzett így csillagászati megfigyeléseket. Athénban különösen jó szolgálatokat tett a meredek Lükabettosz, ugyanis nyári napfordulókor a Nap éppen abból a szögletböl emelkedett fel, melyet a Lükabettosz éles pereme alkot a Brilesszosz alatta fekvő hegyvonulatával. Az attikai tájnak ez a különlegessége vonzotta Athénba Phaeinoszt, hogy Kisázsiában kezdett megfigyeléseit a napforduló pontos meghatározásával kapcsolatban a Lükabettosz segítségével tökéletesítse." (Griechische Geschichte, 1-3. Bd., 1887–1888.)  
 
 ### Menny szavunk idegen nyelvekben
 
