@@ -1,18 +1,65 @@
 ---
-{"dg-publish":true,"permalink":"/L/Lemniszkáta/","title":"Lemniszkáta","tags":["Englishtexttranslated","containstransclusions"],"created":"2024-04-22T01:48","updated":"2026-12-19T23:58"}
+{"dg-publish":true,"permalink":"/L/Lemniszkáta/","title":"Lemniszkáta","tags":["Englishtexttranslated","containstransclusions","containscallouts"],"created":"2024-04-22T01:48","updated":"2026-12-28T23:00"}
 ---
 
 
 # Lemniszkáta
 
+Fektetett [[N/Nyolc\|nyolc]]as, melyről [Wikipedia](https://hu.wikipedia.org/wiki/Lemniszk%C3%A1ta) oldalán többet olvashatunk.  
+
+## Lemniszkáta kontra analémma
+
+Fontos az alábbiakat lefektetni:  
+> [!info] &nbsp;
+> - **Lemniszkáta (a geometriai forma).** A lemniszkáta egy tiszta matematikai síkgörbe, amelynek két szimmetrikus hurka van, és pontosan a végtelen jelre vagy egy fekvő nyolcasra hasonlít.
+> - **Analémma (a valós fizikai görbe).** Az [analémma](https://hu.wikipedia.org/wiki/Analemma) az a görbe, amelyet a Nap ír le az égen (vagy egy függőleges pálca árnyékának csúcsa a földön; illetve a Nap látszólagos helye az égen; az árnyékcsúcs a földön ennek nemlineáris vetülete, nem ugyanaz az alak: a talajon a magasság kotangense miatt keskeny, erősen aszimmetrikus alak jön ki), ha egy éven át minden nap pontosan ugyanabban az órában és percben rögzítjük a helyzetét. Bár az analémma **nagyon hasonlít** a lemniszkátára, a valóságban **aszimmetrikus**: az egyik hurka kisebb, a másik nagyobb.
+
+Tehát ha valaki lemniszkátára hivatkozik, az nem biztos, hogy a helyes kifejezést használja.  
+Gyárfás Ágnes az Ősi Gyökér 2012/1. sz. megjelent Szíriusz Boldogasszonyként való ábrázolása című cikkében, majd Virágemberek Istenháza c. könyvecskéjében is foglalkozott a témával, továbbá egy A képjelekről – Tenger – Szabir ország c. könyvecskéjében bizonyos Dr. Ross mellett Beély Sándor mérnök hivatkozva szól újfent a lemniszkátáról, hogy kisgyermekkori emlékei közé tartozik, hogy édesapja és Beély ugyancsak véghezvittek egy kísérletet: fehér termésköveket raktak le, s a Nap éves útját követve január 1. és július 1. egymásra esett volna.  
+
+> [!fail] &nbsp;
+> Na most, az igazsághoz hozzátartozik, hogy egy szabályos, tökéletesen szimmetrikus nyolcast formázó analémma, amely lemniszkátaként értékelhető lenne, csak akkor jöhetne létre, ha a bolygó pályája tökéletes körpálya, jelentős tengelyferdeséggel. (*Kepler I. törvénye*: A bolygók nem tökéletes körpályán, hanem elnyújtott ellipszispályán keringenek csillaguk körül.) (A körpálya elhanyagolt excentricitás esetén az analémma a **Gerono-lemniszkáta**: x ≈ −9,9′·sin 2λ (tengelyferdeség), y = 23,44°·sin λ; a valódi aszimmetriát a pályaexcentricitás egyszeri frekvenciájú tagja (≈ 7,7′) adja.)  
+> 
+> Ha nem délben és nem egyetlen bot árnyékát mérték, hanem két távoli pontról irányozták be a napkelte és a napnyugta irányát – ahogy erről [[C/Csiga#^gscxfn\|csiga]] címnél egy másik, Gyárfás Ágnes adatai által befolyásolt szerző írja bővebben –, akkor sem jön ki szimmetrikusabb nyolcas és akkor *sem* eshet január 1. és július 1. egymásra. (Ez a Szíriusz-tengely konvenciója (delelés/alászállás), nem a nyolcas metszése.)  
+
+Úgy tűnik, hogy a magyar népi jelképrendszert és a szakrális geometriát kutató, például Pap Gábor vagy Molnár V. József köréhez kapcsolódó értelmezésekre épülő leírások – dacára a szakemberek mérései által bemutatott alakzatok emlékére – nem csillagászati tankönyvi elnevezésekre és pontosságra törekedtek, hanem szimbolikus és művészettörténeti összefüggéseket kerestek.  
+> [!summary] &nbsp;
+> A szabályos fekvő nyolcas a modell idealizált formája, nem mérési eredmény.
+
+A jelképek egyeztetése kedvéért szabályosítanak: a népművészetben az emberek nem a Föld ellipszispályájának apró aszimmetriáját rajzolták le, hanem a jelenség lényegét: a végtelen körforgást szimbolizáló, szabályos fekvő nyolcast (lemniszkátát) és a spirált (csigavonalat). A szerzők ezért moshatták össze a kissé torz csillagászati analémmát a tökéletes matematikai lemniszkátával.  
+
+Tehát a továbbiakban minden olyan állítás és rajz, ami különböző folyóiratokból került ide és más rokon jegyzetekbe, csak jelképi szinten fogandó fel.  
+
+### Árnyékkísérlet és az analémma földi megrajzolása
 
 
-Fektetett [[N/Nyolc\|nyolc]]as, melyről [ezen](https://en.wikipedia.org/wiki/Lemniscate) oldalon is szó esik. Kutatásaink során kiderül, hogy a lemniszkáta a Nap éves útjának egyik megjelenítési módja: az évkör két, [[H/Homorú\|homorú]] és domború [[F/Félév\|félév]]ét mutatja úgy, hogy egyszerre értelmezhető a nyári és téli napfordulós képletként (ugye mi általában a Kutyával való együttállást nyáriként vizsgáljuk, de télen is van együttállás).  
-A [[T/Tükörképes világkép\|tükörképes világkép]]nek megfelelő [[T/Tükör\|tükör]] szóban tetten érhető, az alanti diagramon látott, nyári napforduló rácsúsztatva a téli napfordulóra állapot is azt mutathatja, hogy a domború félévnek megfelelő, télitől a nyári napfordulóig tartó félév tükörképe a nyáritól a téli napfordulóig tartó homorú félévnek.  
 
-Lásd még [[K/Kör#Kör – két kör\|kör – két kör]] cím/alcímnél, és [[B/Bal és jobb\|bal és jobb]] címnél, [[H/Homorú\|homorú]] és domború ideái kapcsán.  
+Január 1-jén a Föld a perihélium közelében jár, így az átlagosnál gyorsabban száguld pályáján. Emiatt nagyobb ívet tesz meg a Nap körül, és több mint 3 perc 56 másodperc pótlólagos forgási időre van szükség ahhoz, hogy a Nap ugyanarra a helyre kerüljön az égen.  
+
+> [!example] &nbsp;
+> Ha január 1-jén pontosan délben leverünk egy karót a földbe, és megjelöljük az árnyékának hegyét, majd másnap pontosan 24 óra múlva visszatérünk, a Nap kissé keletebbre fog állni az égen, mint előző nap, így az árnyék elmozdul.
+
+A kísérletet azonos időpontban ismételve a Nap minden nap egyre keletebbre látszik egészen április elejéig. Ekkorra a Föld keringési sebessége lelassul az átlag alá, és a folyamat megfordul: a Nap napról napra nyugatabbra vándorol az égen egészen október elejéig. Októberben az irány ismét megfordul, míg január 1-jén a rendszer pontosan visszaér a kiindulási pontba.
+
+Ha az év során minden délben rögzített árnyékcsúcsot összekötünk a talajon, magunk előtt láthatjuk az analémma vetületét.  
+
+
+![lemniszkáta_analemma_hu.gif|fix_dark fix_light|840](/img/user/L/assets/lemniszk%C3%A1ta_analemma_hu.gif)
+
+Az alábbi esetben azt mutatjuk be, hogy az ideális alakzathoz képest a valóság hogy néz ki:  
+![lemniszkáta_analemma_ideális_és_valódi.gif|fix_dark fix_light|840](/img/user/L/assets/lemniszk%C3%A1ta_analemma_ide%C3%A1lis_%C3%A9s_val%C3%B3di.gif)
+
+Az analémma szimmetriavonala az égi egyenlítő; a keresztezés ettől északra, kb. +9°-nál, április 12. és augusztus 29. körül van (azaz a Szíriusszal való együttállások nem illeszkednek rá):  
+![lemniszkáta_analemma_vazlat_fekete_feher.png|fix_dark fix_light|840](/img/user/L/assets/lemniszk%C3%A1ta_analemma_vazlat_fekete_feher.png)
+
+## Korábban itt álló adatok és rendezésük
+
+A Nap éves útjának mért alakja egy aszimmetrikus analémmát ad; a szabályos fekvő nyolcas ennek idealizált, jelképi formája. Az év két, domború és homorú [[F/Félév\|félév]]e (184, illetve 181 nap) és a nyári/téli napfordulós Szíriusz-együttállások (kb. július 3. és január 3.) *külön szimbolikus réteget* alkotnak; nem azonosak az analémma két hurkával (kb. 139 és 226 nap) és nem a metszésben (ápr. 12./aug. 29., +9°) jelennek meg; a két napforduló „fedésbe hozatala" tehát kizárólag jelképi művelet.  
+
+
+
 Kecskés András Szolfa a magyar zene életfája című az Ősi Gyökér 2007/2-3. sz. megjelent cikkében írja, hogy a fekvő nyolcast az ember már évezredek óta a egyisteni végtelenség jelképének tudja.  
-De tudja-e miért? Mert ez a [[K/Kör#Kör – két kör\|kör – két kör]] cím/alcímnél is taglalt [[I/Idő\|idő]] folytonosságára utal.  
+Ez a [[K/Kör#Kör – két kör\|kör – két kör]] cím/alcímnél is taglalt [[I/Idő\|idő]] folytonosságára utal.  
 
 Előbbi ([[K/Kör\|kör]]) címnél szerepelt:  
 Az analóg órán is két kör van, egymáson: éjféltől délig megy le az első kör, és déltől éjfélig a másik 12 órás kör. Ugye a régiekhez képest mi már nem kettősórákban számítunk, azaz napunk 24 órás, így a mi óralapunkon ez a művelet naponta kétszer ismétlődik. Mondhatnánk úgy is, hogy a kettősórát más kettőző értelemben használjuk/tuk, de azt is, hogy a kettősórának eredeti ötlete mögött is ezen utóbbi értelmezés állt (mármint hogy két időkör követi egymást).  
@@ -22,18 +69,17 @@ Lásd a témát [[C/Csigavonal\|csigavonal]] és [[K/Kalács\|kalács]] címnél
 
 A [[B/Balance\|balance]] címnél is említett [[B/Bilincs\|bilincs]] kapcsán gondolkodva is a lemniszkáta jut eszünkbe, és mivel ott az alant még taglalt [[L/Lánc\|lánc]]ról is volt szó, érdekes lehet a Bi-Lánc vagy Bil-Lánc összetétele is.  
 
-[[A/Alma\|Alma]] és [[S/Szív\|szív]] címnél is a lemniszkáta két felét láttuk, valamint képeken már korábban hasonlót [[E/Ecliptic\|ecliptic]] és [[T/Tejút-kapuk\|Tejút-kapuk]] címnél (két kört egymás mellett).  
-Azaz az az érdekessége, hogy az éggömb, illetve a csillagtérkép is ilyen felbontású. Gyárfás Ágnes írásai kapcsán lemniszkáta időkörök részt (kiegészítve az éggömb két körével) lásd [[U/Újév\|újév]] és [[K/Kalács\|kalács]].  
-![assets/Lemniszkáta_image1.png|fix_dark fix_light|840](/img/user/L/assets/Lemniszk%C3%A1ta_image1.png)  
-Előbbi címtől lett átmentve a mellékelt Gyárfás Ágnes féle, [ezen](<zotero://open-pdf/library/items/4JKUBAZU?page=36>) helyről való rajz is (de az [[B/Bal és jobb\|bal és jobb]] címhez is bekerült), melyen azt látjuk, hogy a második, bal oldalon mutatott félév hosszabb.  
+[[A/Alma\|Alma]] és [[S/Szív\|szív]] címnél is a lemniszkáta két felét láttuk, valamint képeken már korábban hasonlót [[E/Ecliptic\|ecliptic]] és [[T/Tejúton fekvő csillagképek\|Tejúton fekvő csillagképek]] címnél (két kört egymás mellett).  
+
+.  
 ![assets/Lemniszkáta_image2.png|fix_dark fix_light](/img/user/L/assets/Lemniszk%C3%A1ta_image2.png)  
-Ahogy [[S/Sárkány#Hétfejű sárkány\|hétfejű sárkány]] cím/alcímnél az ott is csatolt Ninurta a hétfejű sárkány elleni viaskodása kapcsán szóltunk róla, a levágott fejek utalhatnak a sötét félévbe tartozó holdhónapok múlására is, míg a másik oldalon a kígyószerű test kunkora a lemniszkáta másik felét idézi (csak éppen itt a kép a Gyárfás Ágnes által közölt rajzhoz képest fordított helyzetű).  
+Ahogy [[S/Sárkány#Hétfejű sárkány\|hétfejű sárkány]] cím/alcímnél Ninurta a hétfejű sárkány elleni viaskodása kapcsán szóltunk róla, a levágott fejek (vö. Széth [[F/Feldarabolás\|feldarabolja]] Oziriszt) utalhatnak a sötét félévbe tartozó holdhónapok múlására is, míg a másik oldalon a kígyószerű test kunkora a lemniszkáta másik felét idézi.  
 Az mondjuk a képből jól/úgy látszik, hogy a hetedik (a felső két levágott fej csonkja/nyaka közül a bal oldali) inkább a bal oldali lemniszkáta-félhez tartozna, viszont ez talán semmit sem jelent (egyszerűen így rajzolta meg).  
 
-[[F/Farkas#Kutya és farkas nyelvi kapcsolatok\|Kutya és farkas nyelvi kapcsolatok]] cím/alcímnél csillagászatról is volt szó. A csillagos égen a **Kutya és Farkas pontosan az éggömb egymással szemközti, ellentétes oldalán található**, ahol a "**szabad farkas**"...  
+[[F/Farkas#Kutya és farkas nyelvi kapcsolatok\|Kutya és farkas nyelvi kapcsolatok]] cím/alcímnél csillagászatról is volt szó. A csillagos égen a **Kutya és Farkas majdnem pontosan az éggömb egymással szemközti, ellentétes oldalán található**, ahol a "**szabad farkas**"...  
 - [[K/Kutya és farkas\|Kutya és farkas]] címnél már volt szó Petőfi Sándor ikerverseiről, a Kutyák daláról és a Farkasok daláról, mely utóbbiban a farkasok azt mondják, "Fázunk és éhezünk, de szabadok vagyunk." Ahogy Kubínyi Tamás megállapítja, a farkas nem adja a fejét olyan természetellenes kompromisszumra, mint a kutya.
 
-...kapcsolódik a Tejútközponthoz, azaz a téli napfordulós, déli oldalhoz, míg a lemniszkátában is középen "**kötött kutya**" a nyári napfordulós téridőbeli ponthoz, északhoz.  
+...kapcsolódik a Tejútközponthoz, azaz a téli napfordulós, déli oldalhoz, míg a középen "**kötött kutya**" a nyári napfordulós téridőbeli ponthoz, északhoz.  
 
 Az a kutya, melyről közben [[C/Chain\|chain]] és [[L/Lánc\|lánc]] címnél is volt szó. (A magyar [[R/Rózsa vitéz mese\|Rózsa vitéz mesé]]ben is találkozunk két leláncolt kutyával. A [[Z/Zöld király mese\|Zöld király mesé]]ben az alant még taglalt hegy gyomrában is megkötözve várja a Nap, hogy kiszabadítsák, de ott nem kutya, hanem királyfi képében látjuk a Napot.)  
 
@@ -48,12 +94,12 @@ A csatolt Hoppál-Jankovics-Nagy-Szemadám Jelképtár című könyvükből val�
 ![assets/Lemniszkáta_image3.jpeg|fix_dark fix_light](/img/user/L/assets/Lemniszk%C3%A1ta_image3.jpeg)  
 A csillagban nem tudok mást látni, mint a Kutyacsillagot (nyári és téli napfordulós együttállásait).  
 
-A lemniszkáta meg[[K/Köt\|köt]]ő [[K/Közép\|közép]]ső pontjával kapcsolatosan a [[M/Masni\|masni]], [[C/Csokor\|csokor]], [[H/Hurok\|hurok]], [[G/Gúzs\|gúzs]], [[K/Köt\|köt]]és fogalmain keresztül vizsgálandó [[K/Knot\|knot]] és [[L/Loop\|loop]] szavak közül utóbbival foglalkoztunk bőven, míg a [[K/Knot\|knot]] szóban a [[K/KAN\|KAN]] van meg, mert a Kutya a kötőpont ([[K/Közép\|közép]]pont).  
+A [[K/Köt\|köt]]ő [[K/Közép\|közép]]ső ponttal kapcsolatosan a [[M/Masni\|masni]], [[C/Csokor\|csokor]], [[H/Hurok\|hurok]], [[G/Gúzs\|gúzs]], [[K/Köt\|köt]]és fogalmain keresztül vizsgálandó [[K/Knot\|knot]] és [[L/Loop\|loop]] szavak közül utóbbival foglalkoztunk bőven, míg a [[K/Knot\|knot]] szóban a [[K/KAN\|kan]] van meg, mert a Kutya a kötőpont (középpont).  
 
 Ami [[K/Kötél\|kötél]] címnél állt:  
-Megkötni a kutyát szokták, és [[K/Köt\|köt]], [[K/Kut\|kut]], [[K/Kutya\|kutya]] és másutt írottak alapján a Szíriusz nem is változtatja helyét (hivatalos [[P/Precesszió\|precesszió]] elmélet ide vagy oda): ki van kötve a Nappályánkhoz.  
+Megkötni a kutyát szokták, és [[K/Köt\|köt]], [[K/Kut\|kut]], [[K/Kutya\|kutya]] és másutt írottak alapján a Szíriusz nem is változtatja helyét (hivatalos [[P/Precesszió\|precesszió]] elmélet ide vagy oda): ki látszik kötve a Nappályánkhoz.  
 A kutya kötésére használt [[P/Póráz\|póráz]] szavunk Bal Gangadhar Tilak Orion or the Antiquity of the Vedas c. könyvének 145. oldalán is megjelenni látszik. [[O/Orion övcsillagai\|Orion övcsillagai]] címszó alján szóltunk legutóbb arról, hogy Tilak szerint az öv Orion övére utal. Viszont a póráz a kutyára, a Kutyacsilagra, annak megkötöttségére kell utaljon, vagy a Nappályához, vagy (látszólagosan?) Orionhoz.  
-[[L/Loop\|Loop]] címnél írtuk legutóbb, hogy [[R/Rope\|rope]]-pal közös eredetük lehet. Az imént taglalt megkötöttség pedig a lemniszkátára utal.  
+[[L/Loop\|Loop]] címnél írtuk legutóbb, hogy [[R/Rope\|rope]] szóval közös eredetük lehet.  
 Az [[I/Idő\|idő]] és [[G/Galactic centre\|Tejútközpont]] címnél is taglalt tizenkettesség előjött [[D/Dél#Dél és éjfél\|dél és éjfél]] cím/alcímnél, ahol szintén szóba került a lemniszkáta:  
 
 <div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/D/Dél/#nhb77h" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">
@@ -75,8 +121,8 @@ Az [[I/Idő\|idő]] és [[G/Galactic centre\|Tejútközpont]] címnél is taglal
 </div></div>
 
 
-[Ezen](https://www.youtube.com/watch?v=kj00fWcqHCs) műsorban Pap Gábor elmondta, hogy Keleten nem a Nap-Föld viszonyhoz, hanem az eggyel nagyobb minőséghez, a Tejútnak a rendszeréhez viszonyítottak: a [[N/Nyilas-Ikrek tengely\|Nyilas-Ikrek tengely]] adja meg az egész időrendszer tengelyét[^2]. Amit Pap Gábor nem említ, hogy a 12-es rendszerű kettősóra analógiáját[^3] megtaláljuk népünk ajkáról: a Jankovics Marcell A fa mitológiája című könyvének 160. oldaláról származó képileg mellékelt adata alapján az derül ki, hogy (az ellenlábasról szóló részben előjövő) eb, kutya fent, északon de déli 12 órára utalóan kerül említésre, míg a téli napfordulós [[L/Luca\|Luca]] nap éjfélre vonatkozik. Az [[E/Ebéd\|ebéd]] szavunk tehát valóban azt jelenti, amit Péterfai János mondott.  
-A téma ott folytatható, ahol [[B/Bal és jobb\|bal és jobb]], [[K/Kör#Kör – két kör\|kör – két kör]], [[F/Félév\|félév]], [[K/Kalács\|kalács]], lemniszkáta és más címnél abbahagytuk: a tizenkettesség 24 órára, a kis és nagy éves időkörben 6 sötét és világos hónapra bontva lemniszkátára ültethető!  
+[Ezen](https://www.youtube.com/watch?v=kj00fWcqHCs) műsorban Pap Gábor elmondta, hogy Keleten nem a Nap-Föld viszonyhoz, hanem az eggyel nagyobb minőséghez, a Tejút rendszeréhez viszonyítottak: a [[N/Nyilas-Ikrek tengely\|Nyilas-Ikrek tengely]] adja meg az egész időrendszer tengelyét[^2]. Amit Pap Gábor nem említ, hogy a 12-es rendszerű kettősóra analógiáját[^3] megtaláljuk népünk ajkáról: a Jankovics Marcell A fa mitológiája című könyvének 160. oldaláról származó adata alapján az derül ki, hogy (az ellenlábasról szóló részben előjövő) eb, kutya fent, északon de déli 12 órára utalóan kerül említésre, míg a téli napfordulós [[L/Luca\|Luca]] nap éjfélre vonatkozik. [[E/Ebéd\|Ebéd]] szavunk tehát valóban azt jelenti, ahogy Péterfai János elemezte.  
+A téma ott folytatható, ahol [[B/Bal és jobb\|bal és jobb]], [[K/Kör#Kör – két kör\|kör – két kör]], [[F/Félév\|félév]], [[K/Kalács\|kalács]], lemniszkáta és más címnél abbahagytuk: a tizenkettesség 24 órára, a kis és nagy éves időkörben 6 sötét és világos hónapra bontva lemniszkátára ültethető! (De ne keverjük az analémmával.)  
 
 A [[K/Khamor#Khamor – Makor íjazók\|Khamor – Makor íjazók]] cím/alcímnél hosszasan kidolgozott téma végére azt írtuk, hogy lemniszkáta domború bal oldala Magor/Bukor/Bog-Úr, jobb oldala [[K/Khamor\|Khamor]], homorú. Azóta [[M/Meter#Meter 2)\|meter]] címnél írottak alapján arra jutottunk, hogy a [[M/Magyar\|Magyar]]/[[M/Magor\|Magor]] nemcsak ívet, de kört is jelenthet (az állatkört is akár).  
 Lásd még idevágó témát lentebb.  
@@ -107,10 +153,6 @@ Azaz az imént említett Világhegy/gúla felső pontja a kereszt középpontja,
 Ahogy [[K/Közép\|közép]] címnél még megjegyeztük, a szó -ép fele megfelelhet az [[E/EB\|EB]] szónak. Másutt a szavak végén AB/Apa állhat. Miről van szó? A Nap útján a legmagasabb EB/AB pontjára jut, ott ahol az egyik Nyilazó csillagkép is van. Ugyanis a két egymásra ültethető a (Földről nézve) téridőben valójában egymással szemben lévő Nyilazó csillagképek a napfordulati helyek jelzői.  
 
 Lemniszkáta időtémához említhető az [[I/Idő#Idő szövése\|idő szövése]] cím/alcímnél taglalt téma még.  
-
-## Lemniszkáta-kötőpontra vonatkozó összefüggések ív szavunk magyar és idegen nyelvű változataival
-
-![Lemniszkáta_image20250405031632388.jpeg|fix_dark fix_light|840](/img/user/L/assets/Lemniszk%C3%A1ta_image20250405031632388.jpeg)
 
 
 
