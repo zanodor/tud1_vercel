@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/V/Vándor/","title":"Vándor","tags":["Englishtexttranslated"],"created":"2023-10-20T10:10","updated":"2026-12-20T00:12"}
+{"dg-publish":true,"permalink":"/V/Vándor/","title":"Vándor","tags":["Englishtexttranslated"],"created":"2023-10-20T10:10","updated":"2026-12-28T23:06"}
 ---
 
 
@@ -78,7 +78,7 @@ A vándorlás viszont azon [[C/Cigány\|cigány]]okhoz köthető leginkább (a f
 #### Czeglédi Katalin Földrajzi nevek és a magyar őstörténet – a Kárpát-medence földrajzi neveinek keleti kapcsolatai...
 
 <!--section: 6.1-->
-...című Ősi Gyökér 2005/1. sz. megjelent cikkében egy korábbi vándorlásról van szó (a kontextust tekintve itt a már visszahúzódó jégpáncél utáni időkről van szó):  
+...című, az Ősi Gyökér 2005/1. sz. megjelent cikkében egy korábbi vándorlásról van szó (a kontextust tekintve itt a már visszahúzódó jégpáncél utáni időkről van szó):  
 > A párhuzamos adatok vizsgálatakor nem hagyhatjuk figyelmen kívül azt, hogy "Az őskőkor vadászai az északra húzódó állatvilág nyomában zömmel maguk is északra vándoroltak..." (LÁSZLÓ 1999.I:38).  
 > Valószínű, "...Kisázsia felől hatoltak be hazánk... területére..." (LÁSZLÓ 1999.I:36). Miután "...a természeti környezetbe belenőtt ember együtt vándorol a megszokott "életterével", eleve fel kell tennünk, hogy a növény- és állatvilággal együtt déli népesség is érkezett Közép-Európába az előző korokból itt maradt népesség mellé." (LÁSZLÓ 1999.I:40).  
 
