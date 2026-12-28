@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/D/Dél/","title":"Dél","tags":["Englishtexttranslated","containstransclusions","containscallouts"],"created":"2026-03-01T20:10","updated":"2026-03-01T20:11"}
+{"dg-publish":true,"permalink":"/D/Dél/","title":"Dél","tags":["Englishtexttranslated","containstransclusions","containscallouts"],"created":"2026-03-01T20:10","updated":"2026-12-28T23:08"}
 ---
 
 
@@ -103,7 +103,7 @@ Mivel déltájt van a Nap fényerőben, ekkor gyilkos a tüze. Azaz délnek a [[
 Több címnél szerepelt:  
 Az analóg órán is két kör van, egymáson: éjféltől délig megy le az első kör, és déltől éjfélig a másik 12 órás kör. Ugye a régiekhez képest mi már nem kettősórákban számítunk, azaz napunk 24 órás, így a mi óralapunkon ez a művelet naponta kétszer ismétlődik. Mondhatnánk úgy is, hogy a kettősórát más kettőző értelemben használjuk/tuk, de azt is, hogy a [[H/Hour\|hour]] címnél taglalt kettősórának eredeti ötlete mögött is ezen utóbbi értelmezés állt (mármint hogy két időkör követi egymást).  
 
-[Ezen](https://www.youtube.com/watch?v=kj00fWcqHCs) Ne Legyen Áldozatos Felgyorsuló események és gyorsuló idő 4. rész című műsorban Pap Gábor 10:50-nél arról beszél, hogy a napi ciklusban értelmezett 12 kettősóra rendszer **délnek és éjfélnek megfelelő téridőbeli helye** a kis éves időkörben a napéjegyenlőségi [[K/Kos-Mérleg tengely\|Kos-Mérleg tengely]]re helyezhető lenne, viszont, ahogy mondja, keleten nem (ezzel velem egyetértően nyilatkozik, ugyanis több címnél ugyanerre jutottam). Keleten nem a Nap-Föld viszonyhoz, hanem az eggyel nagyobb minőséghez, a Tejútnak a rendszeréhez viszonyítottak: a [[N/Nyilas-Ikrek tengely\|Nyilas-Ikrek tengely]] adja meg az egész időrendszer tengelyét[^1].  
+[Ezen](https://www.youtube.com/watch?v=kj00fWcqHCs) Ne Legyen Áldozatos Felgyorsuló események és gyorsuló idő 4. rész című műsorban Pap Gábor 10:50-nél arról beszél, hogy a napi ciklusban értelmezett 12 kettősóra rendszer **délnek és éjfélnek megfelelő téridőbeli helye** a kis éves időkörben a napéjegyenlőségi [[K/Kos-Mérleg tengely\|Kos-Mérleg tengely]]re helyezhető lenne, viszont, ahogy mondja, keleten nem (ezzel velem egyetértően nyilatkozik, ugyanis több címnél ugyanerre jutottam). Keleten nem a Nap-Föld viszonyhoz, hanem az eggyel nagyobb minőséghez, a Tejút rendszeréhez viszonyítottak: a [[N/Nyilas-Ikrek tengely\|Nyilas-Ikrek tengely]] adja meg az egész időrendszer tengelyét[^1].  
 
 Amit Pap Gábor nem említ, hogy a 12-es rendszerű kettősóra analógiáját megtaláljuk népünk ajkáról.  
 
@@ -124,8 +124,8 @@ Amit Pap Gábor nem említ, hogy a 12-es rendszerű kettősóra analógiáját m
 { #nhb77h}
 
 
-[[E/Ebéd\|Ebéd]] szavunk tehát valóban azt jelenti, amit Péterfai János mondott.  
-A téma ott folytatható, ahol [[B/Bal és jobb\|bal és jobb]], [[K/Kör#Kör – két kör\|kör]], [[F/Félév\|félév]], [[K/Kalács\|kalács]], [[L/Lemniszkáta\|lemniszkáta]] és más címnél abbahagytuk: a tizenkettesség 24 órára, a kis és nagy éves időkörben 6 sötét és világos hónapra bontva lemniszkátára ültethető!  
+[[E/Ebéd\|Ebéd]] szavunk tehát valóban azt jelenti, ahogy Péterfai János elemezte.  
+A téma ott folytatható, ahol [[B/Bal és jobb\|bal és jobb]], [[K/Kör#Kör – két kör\|kör]], [[F/Félév\|félév]], [[K/Kalács\|kalács]], [[L/Lemniszkáta\|lemniszkáta]] és más címnél abbahagytuk: a tizenkettesség 24 órára, a kis és Nagy éves időkörben 6 sötét és világos hónapra bontva lemniszkátára ültethető! (De ne keverjük az [[L/Lemniszkáta#Lemniszkáta kontra analémma\|analémmá]]val.)  
 
 [[E/Észak és dél\|Észak és dél]] címnél is szerepelt, hogy a lengyel `północ` = észak és `południe` = dél szavak (szó szerint fél-éjszaka és fél-nappal) az éjfél és dél összefüggését rejtik (tehát a két lengyel szó ezeket is jelenti eredeti alapértelmük szerint!).  
 Ugyanígy az olaszban `sud` mellett a `mezzogiorno` (nap közepe) kifejezés is jelent égtáj-delet.  
