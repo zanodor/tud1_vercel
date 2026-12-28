@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tűz/","title":"Tűz","tags":["containscallouts","Englishtexttranslated"],"created":"2024-12-18T11:46","updated":"2026-12-19T23:51"}
+{"dg-publish":true,"permalink":"/T/Tűz/","title":"Tűz","tags":["containscallouts","Englishtexttranslated"],"created":"2024-12-18T11:46","updated":"2026-12-28T22:57"}
 ---
 
 
@@ -199,7 +199,7 @@ Ezen furcsa kifejezést ...
 #### Oláh Imre A magyar lélekhit keleti elemei...
 
 <!--section: 13.1-->
-...című Ősi Gyökér 2004/3. számában megjelent cikkében említi:  
+...című, az Ősi Gyökér 2004/3. számában megjelent cikkében említi:  
 > Egy másik felfogás alapján a [[S/Szentháromság\|Szentháromság]]: Az Atya-Anya, kevésbé allegorikus szempontból, a Szellem és az Állag \[állag = állat\], amelynek eredője, úgymond, maga a Világegyetem: a Fiú. Egy további keleti elképzelésben: a "sötétség" az Atya-Anya, a Világosság a fiuk. Ez persze vehető úgy is, hogy ez a Világosság az – amely Szent János szerint – a sötétségben fénylik. Esetleg lehet Horatius "Sötét tüze" is. (A Kabalában is szó esik a "Fekete Tűzről." Horatiusnak ezeket a szavait: nigrorumque memor, dum licet ignum, Vas István így fordította le: Emlékezz a sötét tűzre..)  
 
 <!--section: 14-->
