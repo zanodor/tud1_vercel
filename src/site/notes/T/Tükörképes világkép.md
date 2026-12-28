@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tükörképes világkép/","title":"Tükörképes világkép","tags":["containscallouts"],"created":"2026-04-01T14:14","updated":"2026-12-20T00:28"}
+{"dg-publish":true,"permalink":"/T/Tükörképes világkép/","title":"Tükörképes világkép","tags":["containscallouts"],"created":"2026-04-01T14:14","updated":"2026-12-28T23:12"}
 ---
 
 
@@ -25,7 +25,7 @@ Amikor tehát...
 
 #### Pintye Mihály Avarok egy kitalált nép...  
 
-...című Ősi Gyökér 2004/4. sz. megjelent cikkében László Gyulának egy korábbi cikkére hivatkozva látszólag ellent akár mondani, nem látja be, hogy ugyanarról a fényes-árnyékos (ellentétes oldalas) leosztásról van szó:  
+...című, az Ősi Gyökér 2004/4. sz. megjelent cikkében László Gyulának egy korábbi cikkére hivatkozva látszólag ellent akár mondani, nem látja be, hogy ugyanarról a fényes-árnyékos (ellentétes oldalas) leosztásról van szó:  
 > Más munkámban elvégeztem a szakrális kettős királyság tematikus feldolgozását. Bemutattam, csak a magyarnál van kozmikus vonatkozása, ezért magyar eredetű intézmény. A Tarján a Naptól származtatta magát, ezért néprészével együtt a kelő-nyugvó Nap irányába tájolták sírjaikat. A Gyula a Holdtól származtatta magát, néprészével a "rossz oldal" sötétség kultikus Ny-K irányba tájoltak. Elvileg ennek felel meg az É-D is. Bizonyítottnak tekinthető, hogy a kettős királyságból eredő kétféle temetkezés különbözősége várhun-székely és Árpád népe (besenyő) között nem etnikai másságot jelent. László Gyula észrevette Árpádék temetkezésében, hogy a tárgyak ellenkező oldalon, tükörképszerűen lettek elhelyezve, mint életükben használták. Magyarázata szerint azért, mert az alvilágot (halál) a fenti világ (élet) fordítottjának tartották. Magyarázata nem kielégítő. Szerintem a Holdat (Gyula) a Nap (Tarján) tükörképének (ikrek) tartották, ezért a két király és népe egymáshoz képest tükörképszerűen temetkezett. A részleges ló\[vas temetkezés Árpád népét tekintve\] K-Ny tükörképe egész ló Ny-K.  
 - Pintye ezen adatai [[E/Észak és dél\|észak és dél]] és más adataival [[F/Fehér és fekete\|fehér és fekete]] címnél is szerepeltek. 
 
