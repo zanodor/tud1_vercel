@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/C/Csángó/","title":"Csángó","created":"2025-03-25T22:48","updated":"2026-12-20T00:18"}
+{"dg-publish":true,"permalink":"/C/Csángó/","title":"Csángó","created":"2025-03-25T22:48","updated":"2026-12-28T23:09"}
 ---
 
 
@@ -23,7 +23,7 @@ A Péterfai János köréhez tartozni látszó...
 #### Pintye Mihály Besenyők és besgurok...  
 
 <!--section: 3.1-->
-...című Ősi Gyökér 2005/1. sz. megjelent cikkében San-Hu-nak írja ki talán külföldi forrása alapján:  
+...című, az Ősi Gyökér 2005/1. sz. megjelent cikkében San-Hu-nak írja ki talán külföldi forrása alapján:  
 > A hun uralkodók egyik méltóságnevét **san-hu** alakban írták le a kínaiak. Meglepően észrevétlen maradt ezidáig, hogy a magyar Úr rangjelző szó fordítása ez.
 { #260618}
 
