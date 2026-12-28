@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/L/Labyrinth/","title":"Labyrinth","tags":["Englishtexttranslated"],"created":"2023-10-22T03:46","updated":"2026-12-20T00:16"}
+{"dg-publish":true,"permalink":"/L/Labyrinth/","title":"Labyrinth","tags":["Englishtexttranslated"],"created":"2023-10-22T03:46","updated":"2026-12-28T23:08"}
 ---
 
 
@@ -62,7 +62,7 @@ Egyiptomi párhuzamát a jelnek lásd [[M/Magor\|Magor]], ahol több Gyárfás f
 
 #### Pintye Mihály A phaisztoszi korong értelmezése...
 
-...című Ősi Gyökér 2005/1. sz. megjelent cikkében tökéletesen leírja a fentebb taglalt témák lényegét, csak éppen kis éves kontextusban kellett volna elsődlegesen értelmezni:  
+...című, az Ősi Gyökér 2005/1. sz. megjelent cikkében tökéletesen leírja a fentebb taglalt témák lényegét, csak éppen kis éves kontextusban kellett volna elsődlegesen értelmezni:  
 > A Kr. e. 2. évezredben készített, kiégetett agyagkorong feliratának sorvezetése csigavonalú. Eddigi kutatások nem tárták fel, hogy a csigavonal kapcsolatban van az ókori világban általánosan elterjedt csigavezetésű labirintus ábrázolásokkal. A görög, etruszk, indiai stb. labirintus ábrázolások kultikus jelképek. A Nap akadályt (labirintust) győz le és találja meg a kivezető utat az esti, alvilági sötétségből, hogy reggel újjászületve ismét felragyogjon. Az embereknek haláluk után szintén labirintuson kell átjutniuk a halottak birodalmában. Akinek sikerül az ismét emberi alakban születik újjá. A sikertelenek szellemként kóborolnak az alvilágban. Labirintussal kapcsolatos legendákban befelé sohasem, mindig a kivezető utat kell megtalálni (Thészeusz Ariadné fonalát követve talál ki).  
 
 #### Acharia S The Christ Conspiracy...
