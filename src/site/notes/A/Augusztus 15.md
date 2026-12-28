@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Augusztus 15/","title":"Augusztus 15","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-11-06T01:03","updated":"2026-12-20T00:00"}
+{"dg-publish":true,"permalink":"/A/Augusztus 15/","title":"Augusztus 15","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-11-06T01:03","updated":"2026-12-28T23:03"}
 ---
 
 
@@ -14,7 +14,7 @@
 
 #### Nagyné dr. Fülöp Krisztina Mária élete, édesanyák lelke...
 
-...című Ősi Gyökér 2006/1. sz. megjelent cikkében [[M/Mária\|Mária]] életének 7 állomása, a hét Boldogasszony, hét fő Mária ünnep fejezetcím alatt hetedik állomásként taglalja ezt az ünnepet:  
+...című, az Ősi Gyökér 2006/1. sz. megjelent cikkében [[M/Mária\|Mária]] életének 7 állomása, a hét Boldogasszony, hét fő Mária ünnep fejezetcím alatt hetedik állomásként taglalja ezt az ünnepet:  
 > Mária mennybemenetele (augusztus 15.) Egyházi: neve: Nagyboldogasszony (Assumptio Beatae Maria Virgine) "A szent Szűz halálában nem volt kín és fájdalom. Lelke, Jézushoz, Fiához vágyó lelke, mint fehér galamb, készült elszállni, hogy egyesüljön Fiával és várja testének, az Úr első templomának, dicsőséges föltámadását. Az apostolok letérdeltek valamennyien ágya körül. Csudálattal nézték arca ragyogását, szemének égre sugárzó fényét, a boldogságot, mely elömlött rajta. A magasságok énekeltek, a szent Szűz éneke, a Magnificat, megcsendült az égben, mint távolról csengő harangszó. A szent Szűz lelke visszhangozta a győzelem és öröm énekét. Jött édesanyjáért a Fiú és magához vette a lelkét édesanyjának, Máriának."  
 > Boldogasszony népünk hitében: a Napbaöltözött Boldogasszony, vagy Nagyasszony ünnepe ismert. Az Érdy-kódex írja, hogy "Gellért tanácsának intéséből akkoron kele föl, hogy az Szűz Máriát ez Magyarországban Bódogasszonynak, avagy ez világnak nagyasszonyának hívnák. Szent István kerál es ez szegény országot Bódogasszony országának nevezé."  
 - Jankovics Marcell Jelkép-kalendárium című könyvének 226. oldalán bőséggel ír róla.
@@ -101,13 +101,13 @@ A telihold ünnepek matriarchális ünnepek voltak eredetileg, ez egyértelmű. 
 
 ![assets/Augusztustizenot_image2.jpeg|fix_dark fix_light|840](/img/user/A/assets/Augusztustizenot_image2.jpeg)  
 Végh Tibor korona-kutató Megszólalt a Szent Korona című az Ősi Gyökér 2018/1-2. sz. megjelent cikkében (is) említi a Korona u.n. "Boldogasszony-központúságát":
-> Ami a zománcképek névünnepi dátumaiból vett naptári időadatok alapján kialakuló évköri rendszerben augusztus 15-ére, Nagyboldogasszony napjára mutat. De **augusztus 15-e egyúttal a január 1.-jével kezdődő év aranymetszési pontja** is! (365 x 0,618034 = 225,6 és január 01. → augusztus 15. = 226 nap.) Márpedig az aranymetszés a műben – Einstein szerint is – elősegíti a jó létrejöttét és kizárja a rosszét. Lásd az 1. sz. ábrát.  
+> Ami a zománcképek névünnepi dátumaiból vett naptári időadatok alapján kialakuló évköri rendszerben augusztus 15-ére, Nagyboldogasszony napjára mutat. De **augusztus 15-e egyúttal a január 1-jével kezdődő év aranymetszési pontja** is! (365 x 0,618034 = 225,6 és január 1. → augusztus 15. = 226 nap.) Márpedig az aranymetszés a műben – Einstein szerint is – elősegíti a jó létrejöttét és kizárja a rosszét. Lásd az 1. sz. ábrát.  
 
 Kubínyi Tamás azt mondja, hogy Nagyboldogasszony napja a [[V/Vérszerződés\|vérszerződés]] előestéje volt. A Wiki erről írja:  
 > A Nagyboldogasszonyt követő időszakban van még egy lassan teljesen feledésbe merülő, ősi népünnepünk, amelyet régen "Boldogasszony másnapjának" neveztek. Ez augusztus 16-a, tartalma pedig a magyar őstörténetig vezethető vissza. Egyes történészeink szerint ezen a napon történt, hogy a hét törzs vezérei Álmost fővezérré választották, neki engedelmességet fogadtak, és ezt vérszerződéssel pecsételték meg. Egyesek szerint a vérszerződés a magyar nép születésnapja volt.  
 - Egyéb adatokat lásd még [itt](https://jelesnapok.oszk.hu/prod/unnep/nagyboldogasszony__szuz_maria_mennybevetele).
 
-2019\. augusztus 15.-i MTI közleményből:  
+2019\. augusztus 15-i MTI közleményből:  
 > A Magyar Katolikus Püspöki Konferencia sajtószolgálata MTI-hez eljuttatott közleményében azt írta: az ősegyházig visszanyúló hagyomány szerint Jézus Krisztus "röviddel halála után föltámasztotta és magához emelte a mennyei dicsőségbe" édesanyja, Mária holttestét.  
 > Jeruzsálemben az 5. században már megemlékeztek az ünnepről, amelyet Dormitio sanctae Mariaenek, azaz "a Szentséges Szűz elszenderülésének" neveztek. A 6. században egész Keleten elterjedt az ünnep. Róma a 7. században vette át, és a 8. századtól kezdve Assumptio beatae Mariaenek, azaz a Boldogságos Szűz mennybevételének nevezték.  
 > XII. Piusz pápa 1950. november 1-jén hirdette ki hittételként, hogy a "Boldogságos Szűz Mária földi életpályája befejezése után testével és lelkével együtt felvétetett a mennyei dicsőségbe" – írták.  
