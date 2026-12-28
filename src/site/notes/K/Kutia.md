@@ -1,11 +1,11 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kutia/","title":"Kutia","tags":["Englishtexttranslated","containstransclusions","containscallouts"],"created":"2023-11-11T11:23","updated":"2026-12-20T00:27"}
+{"dg-publish":true,"permalink":"/K/Kutia/","title":"Kutia","tags":["Englishtexttranslated","containstransclusions","containscallouts"],"created":"2023-11-11T11:23","updated":"2026-12-28T23:12"}
 ---
 
 
 # Kutia
 
-[[K/Kutya\|Kutya]] írásmódja is ismert ennek a már [[C/Cuccia\|cuccia]] címnél is említett Szicíliában is ismert (megdöbbentő, hogy ott is, de Magyarországon nem) karácsonyi (Szicíliában [[L/Luca\|Luca]]-napi volt, de tudjuk, hogy a régi Luca-nap december 21.-ére vonatkozott) pudding-hoz hasonlított desszertnek. (Az angolok Christmas pudding-ja más elven készül.)  
+[[K/Kutya\|Kutya]] írásmódja is ismert ennek a már [[C/Cuccia\|cuccia]] címnél is említett Szicíliában is ismert (megdöbbentő, hogy ott is, de Magyarországon nem) karácsonyi (Szicíliában [[L/Luca\|Luca]]-napi volt, de tudjuk, hogy a régi Luca-nap december 21-ére vonatkozott) pudding-hoz hasonlított desszertnek. (Az angolok Christmas pudding-ja más elven készül.)  
 [Ezen](https://www.everydayhealthyrecipes.com/polish-kutia-recipe-wheat-berry-pudding/) oldalon lehet olvasni róla.  
 ![Kutia_image20250921210705299.jpeg](/img/user/K/assets/Kutia_image20250921210705299.jpeg)
 *'Kutia' (vagy 'kutya') egy hagyományos Szentestén fogyasztott étel, nemcsak Lengyelországban, hanem Ukrajnában, Fehéroroszországban, Oroszországban és Litvániában is. Az étel lengyel változata Kelet-Lengyelországból származik, és a II. világháború után vált népszerűvé az egész országban.*  
