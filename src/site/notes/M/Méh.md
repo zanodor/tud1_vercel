@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Méh/","title":"Méh","tags":["Englishtexttranslated","containscallouts"],"created":"2023-11-11T10:46:00","updated":"2026-12-19T23:58"}
+{"dg-publish":true,"permalink":"/M/Méh/","title":"Méh","tags":["Englishtexttranslated","containscallouts"],"created":"2023-11-11T10:46:00","updated":"2026-12-28T23:01"}
 ---
 
 
@@ -56,7 +56,7 @@ Práczki István Szittya Biblia című könyvében mindenütt méhet és mézet 
 
 #### Tomory Zsuzsa Istenes magyar emlékeink III. rész...
 
-...című Ősi Gyökér 2005/3. sz. megjelent cikkében írja:  
+...című, az Ősi Gyökér 2005/3. sz. megjelent cikkében írja:  
 > Nyelvünk a raj szót leggyakrabban méhekkel hozza kapcsolatba, s éppen e vidéken "az Isten aranyos madárkái"-nak hívják. (Mágócsi gyűjtés). Egyiptomi ősnépeink szerint a meg nem születettek lelkei, mint méhek rajzották körül a napot, megtestesülésre várva.  
 
 #### Jankovics Marcell...
@@ -142,7 +142,7 @@ Jankovics Marcell ezen passzusa másutt, [[H/Hunor és Magor#Égi területek fö
 Nagy Károly A sakkjáték eredetének története című az Ősi Gyökér 2013/3. sz. megjelent cikkében mikor a [[N/Narmer-paletta\|Narmer-palettá]]n ábrázolt összecsavarodott hosszú nyakú szörnyekkel jelképezett ![assets/Méh_image4.jpeg|fix_dark fix_light right|360](/img/user/M/assets/M%C3%A9h_image4.jpeg)  Felső- és Alsó-Egyiptom egyesítésének említése után azt írja, hogy az egyiptomi nyelvben a SZEMA "egyesíteni" hieroglifa az ország egységére utal, akkor a [[S/Semi-\|semi-]] szó és a fél-egész téma ötlött fel rögtön, és aztán amikor azzal folytatja, hogy az óegyiptomi írásban **Felső-Egyiptomot a SÁS, míg *Alsó*-Egyiptomot a MÉH jelképezi**, akkor a sás indo-európai hatot (lásd [[S/Six\|six]]) jelentő szavainak lehetséges kapcsolatára gondoltam (a téridő 12-es rendszerének fele 6).  
 Írja még itt, hogy az egyiptomi nyelvben a szobrok mágikus funkciójával kapcsolatos megelevenítő szót SZANH-nak nevezik.  
 
-Borbola Jánostól nád jön elő sás helyett, de A Nílus-völgyi hitvilág című Ősi Gyökér 2005/4. sz. megjelent cikkében amikor említést tesz a nád népéről, pont fordítva, Alsó-Egyiptomot ír:  
+Borbola Jánostól nád jön elő sás helyett, de A Nílus-völgyi hitvilág című, az Ősi Gyökér 2005/4. sz. megjelent cikkében amikor említést tesz a nád népéről, pont fordítva, Alsó-Egyiptomot ír:  
 > Hunn Íjász a Nílus-delta nádban gazdag vidékének volt korlátlan ura. Számos település, és még több vízi út tarkította ezt a termékeny területet, a szakirodalom elnevezésében Alsó-Egyiptomot. Megítélésünk szerint a nád népe alatt az itt élő hunokat értették.  
 
 A nád népe elnevezés hivatalos egyiptológusoktól származhat, ugyanis Borbola János másutt írja, hogy az itt élők a nád neme nevet valószínűleg a Nílus-deltát uraló növényről, a papirusznádról kapták.  
