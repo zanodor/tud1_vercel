@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Aba/","title":"Aba","tags":["titleandheadingonedontmatch","multipleentries","stitched"],"created":"2023-10-12T07:13","updated":"2025-06-07T18:43"}
+{"dg-publish":true,"permalink":"/A/Aba/","title":"Aba","tags":["titleandheadingonedontmatch","multipleentries","stitched"],"created":"2023-10-12T07:13","updated":"2026-12-28T23:14"}
 ---
 
 
@@ -23,7 +23,7 @@
 
 #### Nagyné dr. Fülöp Krisztina Mária élete, édesanyák lelke...
 
-...című Ősi Gyökér 2006/1. sz. megjelent cikkében is (éppen csak az abba/aba = apa fogalmi társítást hagyja ki):  
+...című, az Ősi Gyökér 2006/1. sz. megjelent cikkében is (éppen csak az abba/aba = apa fogalmi társítást hagyja ki):  
 > Istent az Ő Szent Fia a Getsemáne-kertben "Abba-Atyám!" néven szólítja (Mk 14,36). Ez az arámi szó, amelyet magába foglal, mintegy fölmutat a Babba, rövid b-vel nyelvünkben is megtalálható. Az [[A/Aba#Aba 2)\|aba]] a Magyar Néprajzi Lexikonban ványolt gyapjúszövet jelentésű. Első magyar említése 1556-ból való ...Színe leggyakrabban fehér, néha szürke... A fehér az alapszínek összessége, a teremtő Atya színe. Az Árpád-házi Aba nemzetséget hajdani birtokukon, Gyöngyös környékén a nép emlékezete – szemben a hivatalos történelem szemlélettel – fényesnek(!) tartja.  
 
 Jézusról apás kontextusban lásd még [[B/Barabás\|Barabás]]. Mást pedig [[J/Jézus#Zsidó volt-e Jézus?\|zsidó volt-e Jézus?]] cím/alcímnél, ahol Jézus Mennyei Atyjáról is szó esik János evangéliuma kapcsán.  
