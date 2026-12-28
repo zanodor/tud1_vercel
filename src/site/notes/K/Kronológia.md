@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kronológia/","title":"Kronológia","tags":["Englishtexttranslated"],"created":"2025-09-28T20:20","updated":"2026-12-20T00:12"}
+{"dg-publish":true,"permalink":"/K/Kronológia/","title":"Kronológia","tags":["Englishtexttranslated"],"created":"2025-09-28T20:20","updated":"2026-12-28T23:07"}
 ---
 
 
@@ -36,7 +36,7 @@ Kesler az egyik sarokpontnak (mások adatai alapján) ezt az időt tartja, valam
 > A shift by 1,750-1,800 years is the total of the chiliastic shift and the fundamental ascending half period of Zhabinskiy's "sine curve" (the "Scaliger-Petavius" scale.)  
 > —  
 > Mindhárom Fomenko által felfedezett kronológiai eltolódás nem asztrológiai, ami megerősíti A.B. Verevkin következtetését arról, hogy az "asztrológiai" eltolódásoknak nincs valódi prototípusa. A (330)-360 évnyi eltolódás a "katasztrófa előtti technogenezis" valós folytatását tükrözi: a "900"-"1260" közötti éveket. Az 1000-(1050) évnyi eltolódás egy "chiliasztikus" \[ezer évre vonatkozó\] koncepció szüleménye, amelyet végül a "15." században fogadtak el (az "1439-es Unió").  
-> Az 1750-1800 éves eltolódás a chiliasztikus eltolódás és a Zhabinskiy-féle "szinuszgörbe" (a "Scaliger-Petavius" skála) alapvető emelkedő félperiódusának összege.  
+> Az 1750–1800 éves eltolódás a chiliasztikus eltolódás és a Zhabinskiy-féle "szinuszgörbe" (a "Scaliger-Petavius" skála) alapvető emelkedő félperiódusának összege.  
 
 Zhabinskiy adatát lásd [[I/Írástudás és írástörténet#^ufj944\|írástudás és írástörténet]]. Itt az oroszokról annyit el kell mondani, hogy nem veszik figyelembe a magyar krónikákat, magyar őstörténelmet és Tóth Gyula adatait.  
 
