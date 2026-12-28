@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Bukor/","title":"Bukor","created":"2024-04-21T13:26","updated":"2026-01-30T22:55"}
+{"dg-publish":true,"permalink":"/B/Bukor/","title":"Bukor","created":"2024-04-21T13:26","updated":"2026-12-28T23:13"}
 ---
 
 
@@ -43,7 +43,7 @@ A csuvas és más nyelvekben b-előhangosan vannak meg hasonló jelentésben a s
 - Ez utóbbi [[B/BOG\|BOG]] címhez is tehető lenne; [[B/Bow\|bow]] címnél pedig a török `bükmek` szó szerepelt.
 
 Ahogy [[K/Khamor\|Khamor]] és [[H/Hungár\|hungár]] címnél is megjegyeztem, ezen Czeglédi K. által bemutatott komi, mari és csagatáj szavak a "görbe emberre/(ember)alakra" utalóak, melyek tkp. Íjas Emberre (csillagképre) érthetők is lehetnek. Azaz megint csak csillagképekről van szó. Azaz a [[S/Sacchar-\|sacchar-]] címnél a Szag-Úr/Szek-Ér/stb. Nap-Úr értelmű kifejezésekhez hasonlóan a Bog-Úr/Buk-Or is olyan napnevek, melyek leginkább a Nap egyes fordulópontjaihoz (téli és nyári napforduló) és az azon helyeken található Íjazó/Nyilazó (Nyilas) csillagképek neveire utaló elnevezések lehetnek. Röviden: Bukor és Magor a téli, Khamor és társai a nyári napfordulós csillagképek nevei lennének, de Hunor és Magor arkadash-os íjazóira (és Osiris és Set-re és más ikeristenségekre) gondolva a nyilazó nevek Orionra is utalhatnak úgy, hogy Magor/Bogur/Bukor az egyik oldali, Hunor-Khamor a másik.  
-Úgy is lehetne gondolkodni, hogy a [[L/Lemniszkáta\|lemniszkáta]] domború bal oldala Magor/Bukor/Bog-Úr, jobb oldala [[K/Khamor\|Khamor]], homorú.  
+Úgy is lehetne gondolkodni, hogy az (ideálisnak vett) [[L/Lemniszkáta\|lemniszkáta]] domború bal oldala Magor/Bukor/Bog-Úr, jobb oldala [[K/Khamor\|Khamor]], homorú.  
 
 ## Lábjegyzetek
 
