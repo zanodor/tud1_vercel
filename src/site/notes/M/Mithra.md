@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Mithra/","title":"Mithra","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-11-07T05:29","updated":"2026-12-19T23:54"}
+{"dg-publish":true,"permalink":"/M/Mithra/","title":"Mithra","tags":["containstransclusions","Englishtexttranslated"],"created":"2023-11-07T05:29","updated":"2026-12-28T22:59"}
 ---
 
 
@@ -122,7 +122,7 @@ Nem győzöm azt sem hangsúlyozni, hogy egy 120 éves perzsa-angol szótárban 
 
 #### Karcagi Oláh Imre Külföldi és magyar írók a magyar mitológiáról...
 
-...című Ősi Gyökér 2005/2. sz. megjelent (valamint Ősi jelképiség c. az Ősi Gyökér 2011/4. sz. megjelent) cikkében írja:  
+...című, az Ősi Gyökér 2005/2. sz. megjelent (valamint Ősi jelképiség c. az Ősi Gyökér 2011/4. sz. megjelent) cikkében írja:  
 > Plutarkosz szerint: "Egyesek két istenről tudnak, amelyek örök harcban állnak egymással: az egyik szerintük a jó teremtője, a másik a rosszé (...) Zoroaszterész az egyik lényt Horomaszésznek nevezi, a másikat Arimaniosznak, s egyúttal azt állítja, hogy az első az érzékelhető dolgok közül leginkább a fényhez, a másik a sötétséghez és tudatlansághoz hasonló. Mithrász pedig a kettő közt a középen áll, ezért a perzsák Középsőnek (közvetítőnek) is nevezik."  
 
 Tipikus esete annak, amikor etimológiai alapon határozza meg lényegiségét; középen a Tejút van eredetileg.  
