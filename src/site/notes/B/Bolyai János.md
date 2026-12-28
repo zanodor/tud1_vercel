@@ -1,11 +1,11 @@
 ---
-{"dg-publish":true,"permalink":"/B/Bolyai János/","title":"Bolyai János","created":"2024-04-21T14:22","updated":"2026-12-20T00:21"}
+{"dg-publish":true,"permalink":"/B/Bolyai János/","title":"Bolyai János","created":"2024-04-21T14:22","updated":"2026-12-28T23:11"}
 ---
 
 
 # Bolyai János
 
-Bolyai János (1802-1860).  
+Bolyai János (1802–1860).  
 Már öt évvel ezelőtt [ezen](https://www.youtube.com/watch?v=nlIPoYkehyY) ÁKTV műsorban szó esik Bolyai Jánosról, Szöllősi Ildikó előadásában (betelefonálós műsor második felében).  
 Az [alábbi](https://youtu.be/OPgmXjJXlDI) Feltárulnak a titkok 10. című videóban Szöllősi 18:15-től szól arról, hogy Bolyai Farkas Gauss nevű "barátja" hogyan semmizte ki Bolyai Jánost és került Lobacsevszkijhez Bolyai elmélete.  
 [Ezen](https://www.youtube.com/watch?v=iOQZhKJHsqg) Feltárulnak a titkok 14. című műsorban Szöllősi további nagyon érdekes (és fontos) dolgokról számol be.  
