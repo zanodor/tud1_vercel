@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szanszkrit/","title":"Szanszkrit","tags":["nyelvészet","Englishtexttranslated"],"created":"2026-01-30T18:16","updated":"2026-12-20T00:32"}
+{"dg-publish":true,"permalink":"/S/Szanszkrit/","title":"Szanszkrit","tags":["nyelvészet","Englishtexttranslated"],"created":"2026-01-30T18:16","updated":"2026-12-28T23:13"}
 ---
 
 
@@ -32,7 +32,7 @@ Péterfai János írja, hogy az ősmagyar nyelv ragozás nélküli szótagnyelv 
 Kandra Kabos Magyar Mythologia című könyvének 257. oldalán a jegyzetekben szól arról, hogy a szanszkrittal szemben a [[T/Tamil\|tamil]] nyelv is kiállja a versenyt ősiség és fontosság tekintetében (sőt, a tamil sokkal régibb, mint a műnyelv szanszkrit, de erről nem szólhat).  
 Arról másutt, Tilak Orionja kapcsán is volt szó ([[J/Jehova-program\|Jehova-program]] vagy más címnél), hogy a héber mellett szent, isteni nyelvnek tartott szanszkrit egyáltalán nem régi papi műnyelv. A [[S/Sámán\|sámán]] szó és a hozzá kötött brahmanista értelmezés is erről árulkodik.  
 
-Én több helyen azt írtam, hogy a szanszkrit úgy 1500-2000 éves lehet.  
+Én több helyen azt írtam, hogy a szanszkrit úgy 1500–2000 éves lehet.  
 
 #### Péterfai János írja :  
 
