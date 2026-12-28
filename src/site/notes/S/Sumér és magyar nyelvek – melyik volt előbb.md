@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Sumér és magyar nyelvek – melyik volt előbb/","title":"Sumér és magyar nyelvek – melyik volt előbb","tags":["nyelvészet"],"created":"2023-10-14T06:47","updated":"2026-12-20T00:01"}
+{"dg-publish":true,"permalink":"/S/Sumér és magyar nyelvek – melyik volt előbb/","title":"Sumér és magyar nyelvek – melyik volt előbb","tags":["nyelvészet"],"created":"2023-10-14T06:47","updated":"2026-12-28T23:03"}
 ---
 
 
@@ -28,7 +28,7 @@ Az mondjuk igaz, hogy ezen új nyelvek is korábban magyarul beszélők nyelvei 
 
 #### Oláh Imre A magyar lélekhit keleti elemei...
 
-...című Ősi Gyökér 2004/3. számában megjelent cikkében is jól írja:  
+...című, az Ősi Gyökér 2004/3. számában megjelent cikkében is jól írja:  
 > Kutatóink előtt már régente ismert az a gondolat, hogy az igazi dolgok leghívebb őrzője a hagyomány. Azt is sejtették, hogy Mezopotámia kultikus, ábrázoló jellegű alkotásainak, vallásos eszmeiségének, hiedelemrendszerének nyoma maradt hagyományos népművészetünkben, képi világunkban. Huszka József a Századok (1892. év, 7. sz.) folyóiratban megjelent Adalékok a Magyarság őstörténetének ornamentikájához című tanulmányában veti fel először ezt a témát. Két évre rá, a nagy erdélyi régésznő, [[T/Torma Zsófia\|Torma Zsófia]], intuitív női megérzéssel megint utal arra, hogy ".... a sumér-akkád hitelvet feltüntető jelvények megvannak most majdnem hatezer év után is csodálatosan... népeink etnológiájában, életében és szokásaiban."  
 > Ám akkor nem gondoltak arra, hogy magok a sumér-akkádok csak kései örökösei voltak ennek az előttük már réges-rég letűnt egyetemes értékű kultúrának, amelynek gyökerei az időtlen múltba, az aranykorba nyúlnak vissza.  
 
@@ -175,25 +175,32 @@ Utóbbit az egyik legnyomósabb érvnek hoztam fel másutt is, ahogy azt is, hog
 
 ### 17.
 
-Novotny Elemér, Záhonyi András (a Rovásjeleink és a mezopotámiai jelkészlet – Novotny Elemér összehasonlító táblázatának újraértékelése című Ősi Gyökér 2005/1. sz. megjelent cikk szerzője), és nyilván mások szerint is a Labat által jelentésekkel ellátott ékjelek hasonlíthatók a [[S/Székely-magyar rovásírás\|székely-magyar rovásírás]] jeleihez. Csak ugye nem arról van szó, amit Záhonyi mond, miszerint a rovásírásunk közel-keleti eredetű lenne, hanem épp fordítva: erre bizonyíték lehet az is, hogy a **görbe vonalak az ékírásban egyenesekből állnak** (furcsa, hogy ezt Záhonyi nem észrevételezte).  
+Novotny Elemér, Záhonyi András (a Rovásjeleink és a mezopotámiai jelkészlet – Novotny Elemér összehasonlító táblázatának újraértékelése című, az Ősi Gyökér 2005/1. sz. megjelent cikk szerzője), és nyilván mások szerint is a Labat által jelentésekkel ellátott ékjelek hasonlíthatók a [[S/Székely-magyar rovásírás\|székely-magyar rovásírás]] jeleihez. Csak ugye nem arról van szó, amit Záhonyi mond, miszerint a rovásírásunk közel-keleti eredetű lenne, hanem épp fordítva: erre bizonyíték lehet az is, hogy a **görbe vonalak az ékírásban egyenesekből állnak** (furcsa, hogy ezt Záhonyi nem észrevételezte).  
 Azaz a természetes írásos formájú gondolatközlésben nem szab gátat a technika, a későbbi ipari, "nagyüzemi" jellegű írásban egyszerűsödik.  
 
 ### 18.
 
 Götz László Keleten kél a Nap című könyvének 965-967. oldalán taglalja a [[V/Verse\|vers]]elés sumér eredetét. Magyar párhuzamokat is bemutat és még van győződve a sumér eredetről. Viszont a költészet és [[Z/Zene\|zene]] az emberiség ősállapotába és nem 6000 évre tekint vissza. A magyar mesék ősisége minimum a legkésőbbi korok csillagmitológiai közegében keresendő.   
 
+### 19.
+
+Az [[O/Oromo\|oromo]] nyelv Magyar Adorján szerint **ma is közelebb áll a magyarhoz mint a török nyelv**. Folytatja:  
+> Ma a kamita nyelvek közé sorolják, amelyek tudvalevőleg nem afrikai eredetűek és [[R/Ragozó nyelvek\|utóvető]] (suffigáló) azaz ragozó szerkezetűek, vagyis tulajdonképen a turáni nyelvcsaládba tartoznak.  
+
+Na most, ha megnézzük az egyező szavak minőségét és egy térképet, azt látjuk, hogy éppen a sumér és egyiptomi nyelvek kerülnek a magyar és az oromo nyelvek közé. Adódik a logikus következtetés, hogy ha van kapcsolat hámita/kusita/bantu nyelvekkel (márpedig min. szókincs szintjén van), akkor hogy lehetett volna az óegyiptomi és sumér nyelvek területét átugrani?  
+
 [[L/Ludas Matyi\|Ludas Matyi]] címnél is szóba került sumér-magyar párhuzam.  
 
 ---
 
-A [[T/Tatárlakai napvárta-korong\|tatárlakai korongon]] talált írás régisége (a sumér ékírásos táblák idejével szemben sok kutató elsőként hozza fel a magyarság "ősibbsége" bizonyítékául) kapcsán itt most nem szólanék (lehet ugyanis, hogy nem is írás van rajtuk, továbbá Kubínyi Tamás és Götz László friss adatai szerint nem régebbi az).  
+A [[T/Tatárlakai napvárta-korong\|tatárlakai korongon]] talált írás régisége (a sumér ékírásos táblák idejével szemben sok kutató elsőként hozza fel a magyarság "ősibbsége" bizonyítékául) kapcsán itt most nem szólanék (lehet ugyanis, hogy nem is írás van rajtuk, továbbá Kubínyi Tamás és Götz László adatai szerint nem régebbi az).  
 
 ---
 
 Ha már a sumér és magyar nyelvek egyáltalán hasonlíthatók egymással! Honnan máshonnan kapnánk bagatellizáló véleményeket, mint héber oldalról.  
 Az [alábbi](http://www.hebraisztika.hu/attachments/00000353.pdf) oldalon még a nevetséges szó is elhangzik:  
 > A sumer nyelv a ma ismert nyelvek közül egyetlennel sem áll rokonságban, egy ún. szigetnyelv. Az ismert rokon nyelvek hiánya is magyarázza, hogy számtalan más nyelvvel próbálták rokonítani, köztük a magyarral is. Ezek a próbálkozások azonban kivétel nélkül nyelvészetileg megalapozatlanok; a sumer-magyar állítólagos rokonságához lásd [[K/Komoróczy Géza\|Komoróczy Géza]] igen szórakoztató munkáját (1976), és legutóbb \[a főleg [[T/Turanizmus\|turanizmus]] címnél ömlengést bemutató Hegedűs József mellett itt-ott idézett finnugrász\] Rédei Károly könyvének vonatkozó fejezetét (1998, 85-105).  
-- Lásd még Halevy fentebbi, Bakostól származó véleményét is. Vérlázító.
+- Lásd még Halevy fentebbi, Bakostól származó véleményét is.
 
 #### Bakos Attila A Duna Evangéliuma...  
 
