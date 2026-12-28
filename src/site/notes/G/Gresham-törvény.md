@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/Gresham-törvény/","title":"Gresham-törvény","created":"2023-10-21T10:50","updated":"2024-10-25T19:08"}
+{"dg-publish":true,"permalink":"/G/Gresham-törvény/","title":"Gresham-törvény","created":"2023-10-21T10:50","updated":"2026-12-28T23:13"}
 ---
 
 
@@ -15,7 +15,7 @@ A 2006. augusztus 7-11-ig tartott XI. Magyar Őskutatási Fórumról az Ősi Gy�
 
 #### Pap Gábor Hívogató...
 
-...című Ősi Gyökér 2005/3. sz. megjelent cikkében írja:  
+...című, az Ősi Gyökér 2005/3. sz. megjelent cikkében írja:  
 > A Gresham-törvény szerint "ha egy országban egyidejűleg kétféle pénznem van forgalomban, törvényszerű, hogy a rosszabb szorítja ki a jobbat".  
 > Belátható: itt a káini modell érvényesüléséről van szó a pénzvilágban. A tétel érvényessége azonban nem áll meg a pénzvilág határán, hanem minden olyan zárt rendszerre(!) érvényes, amelyben egyidejűleg kétféle értékrend van forgalomban. A "másság" ilyenformán közvetlenül érdekelt abban, hogy minden vitás kérdésben a rosszabbik (az erkölcsileg alacsonyabb rendű) megoldást válassza, mert csak így tud sikerre vergődni.  
 
