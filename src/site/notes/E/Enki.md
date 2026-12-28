@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/E/Enki/","title":"Enki","tags":["Englishtexttranslated","containstransclusions"],"created":"2023-10-26T05:26","updated":"2026-12-20T00:18"}
+{"dg-publish":true,"permalink":"/E/Enki/","title":"Enki","tags":["Englishtexttranslated","containstransclusions"],"created":"2023-10-26T05:26","updated":"2026-12-28T23:09"}
 ---
 
 
@@ -51,7 +51,7 @@ Bobula Ida The Great Stag című dolgozata a sumér Enkiről (akkád megfelelőj
 
 #### Karcagi Oláh Imre Külföldi és magyar írók a magyar mitológiáról...
 
-...című Ősi Gyökér 2005/2. sz. megjelent (és Oláh Imre Ősi jelképiség c. az Ősi Gyökér 2011/4. sz. megjelent) cikkében (tulajdonképpen a sumér Enki alakján keresztül az Isten és a [[S/Szarvas\|szarvas]] fogalmainak összetartozóságát hirdető) sorainak tartalma alapján Szarvas szavunk akár Szar-Apa-Ős felbontású/értelmű is lehet (de csak akkor, ha a szarvas szavunk – ahogy [[M/Mén\|mén]] címnél is hasonlóképpen fogalmaztunk – a Napvallások idején jött volna létre, amikor a nőiségi istenségekből hímségit gyártottak):  
+...című, az Ősi Gyökér 2005/2. sz. megjelent (és Oláh Imre Ősi jelképiség c. az Ősi Gyökér 2011/4. sz. megjelent) cikkében (tulajdonképpen a sumér Enki alakján keresztül az Isten és a [[S/Szarvas\|szarvas]] fogalmainak összetartozóságát hirdető) sorainak tartalma alapján Szarvas szavunk akár Szar-Apa-Ős felbontású/értelmű is lehet (de csak akkor, ha a szarvas szavunk – ahogy [[M/Mén\|mén]] címnél is hasonlóképpen fogalmaztunk – a Napvallások idején jött volna létre, amikor a nőiségi istenségekből hímségit gyártottak):  
 > Mikor a szkíta hitregéket tanulmányozzuk azt látjuk, hogy a mitikus szarvas alakja szoros kapcsolatban áll a lóéval (László Gyula, Rudenko S. I.). \[...\]  
 > Vajon ki ez az Legfőbb Lény, akihez "pogány" őseink fehér lovakat áldoztak, s amikor kenyérrel s borral elfogyasztották a húsát, ugye nem de ők is theophágók lettek? A sumér nemzeti mítoszból kibontakozó hiedelem alapján nézve, nem más mint maga az aranykor legelső szakrális "isten-királya". Egy olyan emberiesített szarvas-istenség, akinek tevékenységét, életét, úgy a sumér mint az egyiptomi mítoszok megjelenítik, személyét jelképesen magával a Kozmosszal, s a Nappal egylényegűnek tekintik. Ezt az ősi hitelvet vallották őseleink is \[szarvasfiú esetében csak később\]. Ezért, hogy ezt világosabban megértsük, a továbbiakban szükségszerű lesz a szakrális királyság hagyományos történelmi hátterének, s a "mágushit" vagy Napvallás jelképekben tömörült eszmeiségének rövid áttekintése.  
 
