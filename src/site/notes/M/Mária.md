@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Mária/","title":"Mária","tags":["Englishtexttranslated"],"created":"2023-11-12T01:16:00","updated":"2026-12-19T23:50"}
+{"dg-publish":true,"permalink":"/M/Mária/","title":"Mária","tags":["Englishtexttranslated"],"created":"2023-11-12T01:16:00","updated":"2026-12-28T22:57"}
 ---
 
 
@@ -12,7 +12,9 @@ A hivatalos bibliai fáma (a formai-irodalmi és közérthetőséget lebutított
 > —  
 > Argumentum 15. A napéjegyenlőség és a napforduló napján.  
 > Az a nap, amelyen az Úr Jézus Krisztus testet öltött Szűz Máriától Betlehemben, az a nap, amelyen a nap növekedni kezd. Az első napéjegyenlőség március 25-én van, amikor a nappal egyenlő az éjszakával. Gábriel ezen a napon hirdeti Szent Máriának, mondván:  
-> A Szentlélek leszáll reád, és a Magasságos ereje beárnyékol téged. Ezért azt is, aki tőled születik, Isten Fiának fogják nevezni. \[Lukács 1.35, King James jóvoltából\] Krisztus is ezen a napon szenvedett testben. A második napforduló június 24-én van, ettől a naptól kezd csökkenni a nap, és ekkor született Keresztelő Szent János is. A második napéjegyenlőség szeptember 24-én van, ezen a napon fogant Keresztelő János. És ettől kezdve egészen az Úr és Megváltó születéséig a nappal rövidebb lesz, mint az éjszaka. Március 25-től december 25-ig a napok száma 271. És ez a napok száma azután, hogy Krisztus Urunk március 25-én, vasárnap fogant, Krisztus Urunk december 20-án, kedden született. Azon a napon, amelyen elszenvedte halálát, 133 \[? 33\] év és 3 hónap telt el, ami 12 \[ezer\] 414 nap. És ennyi nappal azután, hogy születése kedden történt, pénteken szenvedett halált: december 25-én született és március 25-én szenvedett halált. Attól kezdve, hogy a mi Urunk Jézus Krisztus megkeresztelkedett, 2 év telt el, és a napok száma 90 volt, ami 820-at ad, szökőnapokkal együtt, és így január 6-án, csütörtökön keresztelkedett meg, és halálát, mint fentebb mondtam, március 25-én, pénteken szenvedte el. A szökőnapokkal együtt ez összesen 12 \[ezer\] 415 napot ad, és 90 napot (január 6-tól) március 25-ig.  
+> A Szentlélek leszáll reád, és a Magasságos ereje beárnyékol téged. Ezért azt is, aki tőled születik, Isten Fiának fogják nevezni. \[Lukács 1.35, King James jóvoltából\] Krisztus is ezen a napon szenvedett testben. A második napforduló június 24-én van, ettől a naptól kezd csökkenni a nap, és ekkor született Keresztelő Szent János is. A második napéjegyenlőség szeptember 24-én van, ezen a napon fogant Keresztelő János. És ettől kezdve egészen az Úr és Megváltó születéséig a nappal rövidebb lesz, mint az éjszaka. Március 25-től december 25-ig a napok száma 271. És ez a napok száma azután, hogy Krisztus Urunk március 25-én, vasárnap fogant, Krisztus Urunk december 20-án, kedden született. Azon a napon, amelyen elszenvedte halálát, 133 \[? 33\] év és 3 hónap telt el, ami 12 \[ezer\] 414 nap. És ennyi nappal azután, hogy születése kedden történt, pénteken szenvedett halált: december 25-én született és március 25-én szenvedett halált. Attól kezdve, hogy a mi Urunk Jézus Krisztus megkeresztelkedett, 2 év telt el, és a napok száma 90 volt, ami 820-at ad, szökőnapokkal együtt, és így január 6-án, csütörtökön keresztelkedett meg, és halálát, mint fentebb mondtam, március 25-én, pénteken szenvedte el. A szökőnapokkal együtt ez összesen 12 \[ezer\] 415 napot ad, és 90 napot (január 6-tól) március 25-ig.
+{ #v5zmee}
+
 
 #### Thomas Inman Ancient Pagan and Modern Christian Symbolism...
 
@@ -75,7 +77,7 @@ Furcsállom, hogy erre Graves-et nem láttam kitérni.
 
 #### Nagyné dr. Fülöp Krisztina Mária előképei a legősibb kultúrákban...
 
-...című Ősi Gyökér 2005/2. sz. megjelent cikkében írja:  
+...című, az Ősi Gyökér 2005/2. sz. megjelent cikkében írja:  
 > Az értelmező szótár szerint Mária neve: héber-görög-latin eredetű; jelentése: (ismeretlen). Nyelvészek biblikus szakemberek állítják: nem lehet pontosan meghatározni a Myriam (héber), Maryam (görög), Maria (latin) női név eredeti jelentését. A mintegy hatvanféle értelmezés (tengercsepp, úrnő, tengerek csillaga stb.) a századok áhítatos tiszteletét fejezi ki. Nevét ragyogó homály borítja, titok övezi. Misztérium.  
 - De [[A/Anahita\|Anahita]] nevét és ezernyi más nevet sem oldanak meg helyesen.
 
@@ -246,7 +248,7 @@ Badiny Jós Ferenc már megállapította, hogy Mária pártus eredetű volt.
 
 #### Nagyné dr. Fülöp Krisztina Mária előképei a legősibb kultúrákban...
 
-...című Ősi Gyökér 2005/2. sz. megjelent cikkében Zajti Ferenc Zsidó volt-e Jézus című könyvének adataival mutat rá, mennyire kényes volt a szemita zsidók számára mindenféle istennő és nő:  
+...című, az Ősi Gyökér 2005/2. sz. megjelent cikkében Zajti Ferenc Zsidó volt-e Jézus című könyvének adataival mutat rá, mennyire kényes volt a szemita zsidók számára mindenféle istennő és nő:  
 > Jeremias a "Handbuch der altorientalischen Geisteskultur" című munkájában hivatkozik éppen a kisázsiai skytha betelepülés idejére eső ekkor előtérbe jutott Madonna-kultuszra. "Egy új jámbor madonnakultusz bukkan fel, amely részéről az izraelita próféták bosszúságára hatást gyakorol az izraelita nép-vallásra." Ugyanerre az eseményre hivatkozik Graetz is:  
 > "Az aramäai-chaldaäi hullám egy különleges vallásos sajátosságot látszik magával hozni Anahyta személyében, a természetet odaadó szeretettel gondozó eme Istenanyát. Anahyta, vagy Anaitis néven templomot emeltek és áldozatot mutattak be az óriási birodalom három fővárosában: Babylonban, Susában és Egbatanában, továbbá Damaszkuszban és Szardeszben. A zsidóság gondolatvilágából hiányzik az Isten közelébe helyezett női ideál, aminőt Turán és Irán népe számára Anahyta és a **galileai skythaság**ból kinőtt keresztény lelkület számára Mária jelentett."  
 
@@ -273,12 +275,12 @@ Az [ezen](https://web.archive.org/web/20250707231432/https://sg.hu/forum/tema/11
 
 #### Nagyné dr. Fülöp Krisztina Mária előképei a legősibb kultúrákban...
 
-...című Ősi Gyökér 2005/2. sz. megjelent cikkében meglepő adatot ad (nyilván korai) muszlim felfogásról:  
+...című, az Ősi Gyökér 2005/2. sz. megjelent cikkében meglepő adatot ad (nyilván korai) muszlim felfogásról:  
 > Sokan Máriát a régebbi egyházi írók közül a maguk Isten Asszonyának nevezik, sőt Frater Salazar a Szent Háromság teljességének. Ezen az alapon gondolják a mohamedánok, amint róluk D'Herbelot megjegyzi, Szűz Máriát a Szent Háromság harmadik személyének.  
 
 ## Mária hónapja
 
-Nagyné dr. Fülöp Krisztina Mária élete, édesanyák lelke című Ősi Gyökér 2006/1. sz. megjelent cikkében a Boldogasszonyságról, az ősi hitvilágunk 7 Boldogasszonyáról, Mária életének hét állomásáról, evvel párhuzamban a 7 fő Mária ünnepről ír.  
+Nagyné dr. Fülöp Krisztina Mária élete, édesanyák lelke című, az Ősi Gyökér 2006/1. sz. megjelent cikkében a Boldogasszonyságról, az ősi hitvilágunk 7 Boldogasszonyáról, Mária életének hét állomásáról, evvel párhuzamban a 7 fő Mária ünnepről ír.  
 Azt írja, hogy új hónap kezdődik és új időszak május elsejével Magyarország és a magyarság életében. Május hónap Mária hónapja, Szűzanyáé, s a Boldogasszonyé.  
 Ez azért érdekes, mert a Mária – [[M/Maja\|Maia]]/[[M/Maja\|Maja]] nevek össze is passzolhatnak.  
 Cikkének harmadik fejezetében Mária életének 7 állomása, a hét Boldogasszony, hét fő Mária ünnep címnél sorra veszi a jeles ünnepeket de ide természetesen nem tehető be.  
@@ -301,7 +303,7 @@ Regnum Marianum kifejezését nem említi, de alant találkozunk még vele.
 
 ...című az Ősi Gyökér 2011/3. sz. megjelent cikkükben írják:  
 > Nazianszi Szent Gergely mondotta, hogy Mária az egész mindenség Királyának édesanyja, ezért nyíltan "Úrnő"-nek, "Úrasszony"-nak, "Királynő"-nek nevezték őt a legrégibb időktől fogva. Mária a Magyarok Nagyasszonya. A magyar Mária-tisztelet gyökerei visszanyúlnak az ősmagyarság hazájába, ahol fejlett anyaistennő kultusz virágzott. A magyarság történelme során, különös tiszteltettel vette körül Máriát, mely szerint Szűz Máriát, az anyaistennő-mítoszból eredő díszítő jelzőkkel és hasonlatokkal ékesítette fel. Bódog Anya = Boldog Anya, Bódog asszony = Boldogasszony stb. A Pálos-rend, legfőbb vonásai közé tartozik a Mária-tisztelet és a Boldogságos Szűz szerepének feltárása a kegyhelyek gondozása révén. A pálos kolostorok a Boldogságos Szűz tiszteletének központjaivá lettek, ami a rend egész apostoli munkájának legfőbb ismertetőjele.  
-> A magyar nemzet már a korai időktől felismerte a Mária tiszteletben rejlő őstörténeti hagyományait és az ebben rejlő lehetőséget, hogy számunkra fontos helyet foglalt el Európában a legkorábban a "Regnum Marianum" (Mária Országa) eszméje. Eszerint Magyarország = Mária országa, a magyar nemzet pedig Boldogasszony népe. Pázmány Péter Máriát történelmünk cselekvő személyeként emlegeti: ország sorsát maga Mária tartja a kezében. A magyar történelem számtalan eseményét értelmezi úgy, mint Mária csodás közbenjárásának bizonyítékát. Lipót császár is (1657-1705) a törökök fölött aratott győzelmét maradéktalanul Máriának tulajdonította \[na persze\].  
+> A magyar nemzet már a korai időktől felismerte a Mária tiszteletben rejlő őstörténeti hagyományait és az ebben rejlő lehetőséget, hogy számunkra fontos helyet foglalt el Európában a legkorábban a "Regnum Marianum" (Mária Országa) eszméje. Eszerint Magyarország = Mária országa, a magyar nemzet pedig Boldogasszony népe. Pázmány Péter Máriát történelmünk cselekvő személyeként emlegeti: ország sorsát maga Mária tartja a kezében. A magyar történelem számtalan eseményét értelmezi úgy, mint Mária csodás közbenjárásának bizonyítékát. Lipót császár is (1657–1705) a törökök fölött aratott győzelmét maradéktalanul Máriának tulajdonította \[na persze\].  
 
 ## Mária mint Szíriusz
 
@@ -352,7 +354,7 @@ Valahol már szerepelt arról adat, hogy Mária az Ős-Éva vagy efféle hasonl�
 
 #### Nagyné dr. Fülöp Krisztina Mária előképei a legősibb kultúrákban...
 
-...című Ősi Gyökér 2005/2. sz. megjelent cikkében szembeállításukról is esik szó:  
+...című, az Ősi Gyökér 2005/2. sz. megjelent cikkében szembeállításukról is esik szó:  
 > A második Évát, a Megváltó anyját az angyal így köszönti: Áve Mária!  
 > Az Egyház is hódol előtte az "Ave Maria stella" című énekkel, melyet Babits fordított, s mely így hangzik:  
 > Tengernek csillaga, Isten édesanyja, Üdvözlégy mindég szűz. Menny boldog kapuja. Te, kinek Gábriel Ajka mondott Ávét, Tégy közöttünk békét, Fordítsd Éva nevét.  
@@ -363,12 +365,12 @@ Valahol már szerepelt arról adat, hogy Mária az Ős-Éva vagy efféle hasonl�
 
 #### Nagyné dr. Fülöp Krisztina Mária élete, édesanyák lelke...
 
-...című Ősi Gyökér 2006/1. sz. megjelent cikkében Daczó Árpád atya szájába adva is említi a második Évát:  
+...című, az Ősi Gyökér 2006/1. sz. megjelent cikkében Daczó Árpád atya szájába adva is említi a második Évát:  
 > "De jó is volna, ha ő is így tudná meg népünk szerelmét Mária iránt, és Mária szerelmét az Ő népe iránt! És azt is, hogy ezt a szent szerelmet hogyan őrzi az a maroknyi székely nép még abban a mai inkulturációs valóságában is, mely visszavezet a kinyilatkoztatás előtti évezredekbe, egészen a proto-, vagyis az ősevangéliumig! Biztosan ez is sarkallaná a Szentatyát, hogy Csíksomlyóra jöjjön! Honnan tudta az ősmagyar, hogy azt a második Évát már kezdettől fogva Boldogasszonynak nevezze? Honnan tudta olyan biztosan azt, amit aztán maga Szűzanya pecsételt meg csodálatos hálahimnuszában, a Magnificatban, amikor egyenesen megjövendölte saját magáról: "Íme ezentúl boldognak hirdet engem minden nemzedék." (Lk 1,48) Amit a Szűzanya a jövőre mondott önmagáról, azt a magyar már évezredekkel azelőtt tudta! Honnan tudta? Hogy lehet ez? Mert hordozta a magyar az ősevangélium tudatát! És várta annak beteljesülését! Ezzel magyarázható, hogy a magyar aránylag könnyen és olyan hamar elfogadta a kereszténységet. Mert nem kényszerből lett a magyar [[K/Keresztény\|keresztény]]!  
 
 ## Mária és Johanna
 
-Tomory Zsuzsa Istenes ![assets/Mária_image4.png|fix_dark fix_light right|400](/img/user/M/assets/M%C3%A1ria_image4.png)  magyar emlékeink III. rész című Ősi Gyökér 2005/3. sz. megjelent cikkében hozza az alábbi mészkő csonttartó képét, melyre állítólag Mária és Joanna ([[J/Johanna\|Johanna]]) neveit vésték volna fel (biztosan hamisítvány: rámondás).  
+Tomory Zsuzsa Istenes ![assets/Mária_image4.png|fix_dark fix_light right|400](/img/user/M/assets/M%C3%A1ria_image4.png)  magyar emlékeink III. rész című, az Ősi Gyökér 2005/3. sz. megjelent cikkében hozza az alábbi mészkő csonttartó képét, melyre állítólag Mária és Joanna ([[J/Johanna\|Johanna]]) neveit vésték volna fel (biztosan hamisítvány: rámondás).  
 Felmerül a kérdés, hogy mi adja annak apropóját, hogy ezen két szereplő közösködjön? Nyilván a hivatalos fáma szerint Jézust, miután az meggyógyította, követte, szemtanúja volt Jézus feltámadásának, stb. Tehát ő is közel álló személy volt. Már a neve, Jó-Anya is sokatmondó, de az is, hogy férje a feltűnően [[K/Kutya\|kutya]] nevet viselni látszó, Heródes háztartását vezető(?) (Chuza.  
 Ez azért is érdekes, mert [[M/Miriam\|Miriam]] férje is kutya nevet visel: [[C/Caleb\|Caleb]].  
 
