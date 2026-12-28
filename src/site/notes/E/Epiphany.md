@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/E/Epiphany/","title":"Epiphany","tags":["Englishtexttranslated"],"created":"2023-11-11T11:13","updated":"2024-10-25T17:18"}
+{"dg-publish":true,"permalink":"/E/Epiphany/","title":"Epiphany","tags":["Englishtexttranslated"],"created":"2023-11-11T11:13","updated":"2026-12-28T23:14"}
 ---
 
 
@@ -16,7 +16,8 @@ A dolgok mibenléte felfedezésének pillanata.
 
 A helyzet az, hogy a szó semmiképpen sem jelent kiáradást. A görög `epiphainein` = kb. "ráfényel" jelentésű[^1]. Éppen a január 6-i dátum és az [[U/Újév\|újév]] az, mely felkelti érdeklődésünket a [[S/Szíriusz\|Szíriusz]] megjelenése kapcsán. Falvay Károly folytatásában szó is esik róla:  
 > Kerényi ismerte a borkészítés korábbi: mézsör erjesztési előzményét is, s az ezzel összefüggő egyiptomi történetet a "négy méztolvaj"-ról. E történet fényösszefüggéseinek kalendáriumi párhuzama után kutatva ismerte föl a korábbi egyiptomi mézsör és Kisázsiában, majd a görögöknél is a mézet felváltó borerjesztés kalendáriumi kapcsolatát. (A mézital készítés Egyiptomban eredetileg a [[S/Szíriusz\|Szíriusz]] csillag felkelésével volt összefüggésben.)  
-- Ott volt is egy ilyen adatom.  
+
+
 
 > "A kalendáriumok vallási figyelembe vétele miatt jegyezték fel, hogy az új mézital elkészítéséhez esővizet – aqua caelestis-t (égi vizet) kellett használni háromszor felfőzve azt, így az ital négy évig eltarthatóvá vált. Plinius – erről szóló leírásában[^2] – értelmezte az éjszakai éggel kapcsolatos párhuzamokat, a körbeforgó csillagok helyét, de különösebben nem vette figyelembe az "égi víz" jelentőségét. Csak gyakorlatiasságában írta le a folyamatot, mindenféle kultikus jelentőség nélkül. A különös aranyló méz-fény viszony kapcsolatáról, Egyiptomban a legnagyobb forróság idejéről, a "kánikuláról" (a kutyák tüzeléséről) – amikor ott az új év kezdete volt – nem volt megjegyzése.  
 
@@ -25,7 +26,7 @@ Lásd még [[V/Vízkereszt\|Vízkereszt]].
 ## Lábjegyzetek
 
 [^1]: Lábjegyzet:  
-Szó szerint lehetne "fényépítés," fényt derítés, ugyanis az ógörög, csángó επι- (épi-) prefix – Varga Csaba adata szerint – épít szavunkat takarná (de a szótár hivatalosan rá, fölé, fölötte jelentésekkel azonosítja), míg a `ϕαεινóς` (faeinósz) fényes jelentésű. A hivatalos levezetés a görög `epiphainein` igét adja meg eredetként, ami szó szerint így "ráfényel" jelentésű.  
+A hivatalos levezetés a görög `epiphainein` igét adja meg eredetként, ami szó szerint így "ráfényel" jelentésű.  
 Utótagját lásd még [[F/Fancy\|fancy]] és [[F/Fantasy\|fantasy]] szavakban; hasonló [[E/Euphemism\|euphemism]], [[P/Prophet\|prophet]] és [[B/Blasphemy\|blasphemy]] utótagjához is.  
   
 
