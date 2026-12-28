@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/N/Nyáj/","title":"Nyáj","created":"2026-02-06T20:17","updated":"2026-12-20T00:46"}
+{"dg-publish":true,"permalink":"/N/Nyáj/","title":"Nyáj","created":"2026-02-06T20:17","updated":"2026-12-28T23:15"}
 ---
 
 
@@ -17,7 +17,7 @@ A juhok és kecskék gyűjtőneve a nyáj, CzF adata szerint is. A [[G/Goat\|goa
 
 #### Gyárfás Ágnes Három óriás és az öreg király – a nyári égbolt híres férfi-csillagképei...  
 
-...című Ősi Gyökér 2006/2. sz. megjelent cikkének sorai:  
+...című, az Ősi Gyökér 2006/2. sz. megjelent cikkének sorai:  
 > A mezopotámiai kultúrában is találunk "nyájat" a Bojtár számára. A görögök a Kr. előtti századokban közvetlenül a káldeusoktól vették át a csillagászat tudományát. A Babilonban élő görög tudós [[B/Berossus\|Berossus]] írta, hogy a mezopotámiai csillagászok az Évkört, más szóval az Állatövet (Zodiákus) NYÁJ-nak nevezték. Ezt a nyájat terelgethette nyugodtan a Bojtár.  
 
 A [[J/Juh\|juh]] szóban szóvégi h nem véletlenül van ott. Ugyanis minden juh egyben egy [[L/Lyuk\|lyuk]] az égen és együtt alkotják a nyájat. A [[J/Juhász\|juhász]] pedig Orion, [[O/Orion#Orion foglalkozásai\|Orion foglalkozásai]] cím/alcímnél írottak szerint.  
