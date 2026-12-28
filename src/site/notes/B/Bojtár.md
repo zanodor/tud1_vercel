@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Bojtár/","title":"Bojtár","created":"2023-10-11T06:13","updated":"2025-06-07T19:50"}
+{"dg-publish":true,"permalink":"/B/Bojtár/","title":"Bojtár","created":"2023-10-11T06:13","updated":"2026-12-28T23:18"}
 ---
 
 
@@ -9,6 +9,6 @@ Varga Csaba adata szerint bojtár eredne a boly szóból, miből: bolyong, bojt�
 
 Sorairól a [[B/Betyár\|betyár]] címnél írottak jutnak eszembe. Szinte biztos, hogy csillag(kép)név, hiszen [[T/TÁR\|tár]] = csillag és [[B/BOJ\|BOJ]] = Nap. Bojtár lehet ugye bármily nyáj vagy csorda, ménes mellett segédként a fiatal legény. Erős a késztetés, hogy a [[P/Papszukkal\|Papszukkal]] címnél írottak jussanak eszembe. Mindenképp nyári csillagzat.  
 
-Bojtárt Gyárfás Ágnes Három óriás és az öreg király – a nyári égbolt híres férfi-csillagképei című Ősi Gyökér 2006/2. sz. megjelent cikkében az [[O/Ökörhajcsár csillagkép\|Ökörhajcsár csillagkép]]pel felelteti meg, mely véleményem szerint azon Orionnak a duplikációja, melyhez [[O/Orion#Orion foglalkozásai\|Orion foglalkozásai]] cím/alcímnél írottak szerint is több hozzá kapcsolható név (Kovács mellett mindenféle állattal foglalkozó ember) tartozik.  
+Bojtárt Gyárfás Ágnes Három óriás és az öreg király – a nyári égbolt híres férfi-csillagképei című, az Ősi Gyökér 2006/2. sz. megjelent cikkében az [[O/Ökörhajcsár csillagkép\|Ökörhajcsár csillagkép]]pel felelteti meg, mely véleményem szerint azon Orionnak a duplikációja, melyhez [[O/Orion#Orion foglalkozásai\|Orion foglalkozásai]] cím/alcímnél írottak szerint is több hozzá kapcsolható név (Kovács mellett mindenféle állattal foglalkozó ember) tartozik.  
 
 Bojtár alakú szó megvan a perzsa nyelvben, `baitár`-ként: ott lódoktort jelent, de hát a [[B/Baján\|baján]] szavunk jelentése is tkp. doktor. A ló (hímtagján és [[N/Nimrud\|Nimrud]] attribútumán/jelentésén keresztül) ismét kapcsolható Orionhoz, ménként, csődörként.  
