@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/Galga/","title":"Galga","created":"2023-10-23T03:07","updated":"2024-10-25T19:01"}
+{"dg-publish":true,"permalink":"/G/Galga/","title":"Galga","created":"2023-10-23T03:07","updated":"2026-12-28T23:18"}
 ---
 
 
@@ -9,7 +9,7 @@ Több magyar település (pl. Galgagyörk, Galgahévíz) nevében megvan ezen el
 
 #### Gyárfás Ágnes A kék emlékkő...
 
-...című Ősi Gyökér 2005/2. sz. megjelent cikkében írja:  
+...című, az Ősi Gyökér 2005/2. sz. megjelent cikkében írja:  
 > A GAL-GA szavunk is rendszeresen előfordul a későbbi pecséthengerek oszlopos szövegeiben. Ez a két gyök a hős GAL-GA-MÁS két első gyöke. Mivel a régi turáni nyelvemlékekben többször előfordul a galga szó, feltételezzük, hogy eleink Galgamásnak nevezték a nagy, erős, őstej sárkány lényegéből született hőst, a történeti korok Nimrudját, Isten legkisebb fiát, minden magyar mesebeli János ősképét, kinek nevét a későbbi nem agglutináló nyelvet beszélő írásmásolók torzították Gilgamessé.  
 
 Gyárfás Ágnes ugyebár (például [[G/GA\|GA]] címnél) az (Us-)Kal-Ga, Gal-Ga nevet mondja őstejnek, és mivel [Galga](https://hu.m.wikipedia.org/wiki/Galga) valóban folyó neve is, a Tejúttal való összefüggése nyilvánvaló. [[G/Ganga\|Ganga]] is Tejútfolyam.  
