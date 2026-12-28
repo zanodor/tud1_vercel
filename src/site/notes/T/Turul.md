@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Turul/","title":"Turul","tags":["containstransclusions","Englishtexttranslated","containscallouts"],"created":"2024-12-18T11:38","updated":"2026-12-19T23:48"}
+{"dg-publish":true,"permalink":"/T/Turul/","title":"Turul","tags":["containstransclusions","Englishtexttranslated","containscallouts"],"created":"2024-12-18T11:38","updated":"2026-12-28T22:54"}
 ---
 
 
@@ -74,7 +74,7 @@ Badiny Jós Ferenc és ő nyomán Vetráb József Kadocsa meglátása szerint (m
 ![assets/Turul_image6.png|fix_dark fix_light|840](/img/user/T/assets/Turul_image6.png)  
 Lásd a csatolt képet Badiny Jós Ferenc Káld-pártus hagyomány című könyvének 140. oldaláról és további szöveget lejjebb [[T/Turul#Turul és Ullu\|Turul és Ullu]] alcímnél.  
 
-Badiny Jós Ferenc Turul, Karácsony napmadara című Ősi Gyökér 2004/4. sz. megjelent cikkében Szöllősi Sándor költő intuíciós képességét méltatja, amikor az a Napisten képmását látja benne. Már fentebb is megállapítottuk, hogy a téli napfordulós Napistenről van szó ([[E/Emese\|Emese]] szülöttje, [[A/Álmos\|Álmos]] is így mitológiai értelemben akkor születik). Itt már csak az a dolgunk, hogy a Nap nevét megkeressük a névben.  
+Badiny Jós Ferenc Turul, Karácsony napmadara című, az Ősi Gyökér 2004/4. sz. megjelent cikkében Szöllősi Sándor költő intuíciós képességét méltatja, amikor az a Napisten képmását látja benne. Már fentebb is megállapítottuk, hogy a téli napfordulós Napistenről van szó ([[E/Emese\|Emese]] szülöttje, [[A/Álmos\|Álmos]] is így mitológiai értelemben akkor születik). Itt már csak az a dolgunk, hogy a Nap nevét megkeressük a névben.  
 A Nap [[T/TU\|TU]] nevét ismerjük, de itt a Tur-Ul tagolás tűnik célravezetőbbnek; ugyanakkor Tu-Rul, [[R/Roll\|roll]] címnél írottak alapján, szintén értelmes.  
 Legutóbb [[T/TUR\|TUR]]-nál írottak alapján biztosan Tur-Ul felbontása alapján értelmezhető.  
 
@@ -102,7 +102,7 @@ Mondtam volna még azt is, hogy nem kell mindenáron fordul jelentéshez napford
 ...című, az Ősi Gyökér 2010/1-2. sz. közölt cikkében is előveszi a Turul nevet. Úgy tűnik, Badiny téli napfordulós adatát nem ismeri. Ott álló adata szerint az UL "gyök" madarat és szentet \[és nem fiút?\] jelentene:  
 > Madárvoltunkat mi sem bizonyítja jobban, mint királyi családunk eredete. A Turul nevű szent madár lett az őse szent királyainknak. A [[T/TUR\|TUR]] ősi mezopotámiai szógyök fiú jelentésű. Az UL gyök madarat és szentet jelent. Innen ered a [[H/Holló\|holló]] szavunk és szent voltára Mátyás király emlékezett, amikor címerállatául fogadta, s neve elé tette: Hollós Mátyás király. Ő is turullu volt, fény-fiú, szent, tiszta.  
 
-Valójában Gyárfás Ágnes Badiny Jós Ferenc Turul, Karácsony napmadara című Ősi Gyökér 2004/4. sz. megjelent cikkének anyagát már ismerhette korábban, aki szintén a sumér `TUR` = fiú értelméből indul ki. [[T/Tura\|Tura]] címnél is volt szó fiúról.  
+Valójában Gyárfás Ágnes Badiny Jós Ferenc Turul, Karácsony napmadara című, az Ősi Gyökér 2004/4. sz. megjelent cikkének anyagát már ismerhette korábban, aki szintén a sumér `TUR` = fiú értelméből indul ki. [[T/Tura\|Tura]] címnél is volt szó fiúról.  
 Ahogy Badiny elővezeti ([[N/Nap#Nap fia\|nap fia]] cím/alcímnél is megvolt):  
 > Úgy véljük, mindenki ismeri az ázsiai hagyományokat, ahol a kínai császárok, a japán uralkodó, és a hun-királyok is királyi titulusként viselték a. "NAP FIA" címet. Az egyiptomi fáraók is hasonlóképpen. A magyarsághoz vonatkoztatható mezopotámiai kultúrkörökben ugyanezt találjuk és éppen LUGAL-ZAG-GI-SI nevű sumir király kultikus poharának a feliratában – mint király titulust: "NAPISTEN KUS-A".  
 
@@ -154,7 +154,7 @@ Az [[A/Árpád\|Árpád]] címnél említett Gerberga apátnőnek Gandersheimben
 
 #### Pintye Mihály A kölcsönadott magyar mitológia...
 
-...című Ősi Gyökér 2004/3. sz. megjelent cikkének alábbi passzusában azt kell észrevenni, ami jó:  
+...című, az Ősi Gyökér 2004/3. sz. megjelent cikkének alábbi passzusában azt kell észrevenni, ami jó:  
 > Turul-mondánk nem kizárólag az Árpádház eredet mondája, hanem a mindenkori magyar uralkodók származásának sok ezer éve megfogalmazott kozmonológiája. A magyar szakrális király (Tarján) őse a Nap (Teremtő, Öregisten), aki elküldi saját lelkét fehér sólyom (turul) képében és megtermékenyíti ősanyánkat, Emesét (másik nevén Enét), akinek ágyékából víz fakad. A Nap fia (Álmos) víz alakjában (esőisten) születik meg, mint Attila. A magyar kettős lélekhit szerint mindenkinek van lehelet lelke, ami a halállal megszűnik. Van vándorlelke, ami örök. Az atya vándorlelke által születik újjá saját fiában. Az atya, a fiú és a lélek ezért egylényegű (szentháromság). A király gyermektelenség esetén bármely más személyben is újjászülethet, aki teljes jogú utóda lesz.  
 
 Falvay Károly Nagyboldogasszony című könyvének 294. oldalától taglalja a turul-mondát. A mellékelt képek is onnan valók. A korongpáron nőstény-turul lenne, míg a zempléni leleten hím.  
@@ -502,7 +502,7 @@ Már csak annak az összefüggésnek a feltárása marad, hogy a négy név kapc
 
 #### Badiny Jós Ferenc Turul Karácsony napmadara...  
 
-...című Ősi Gyökér 2004/4. sz. megjelent cikkében ugyan a képet nem hozza de utal rá. A fentebb két helyen is megkezdett adatainak folytatását adom (kicsit későn sajnos mert ugye Fórika és mások adataival hamarabb találkoztam):  
+...című, az Ősi Gyökér 2004/4. sz. megjelent cikkében ugyan a képet nem hozza de utal rá. A fentebb két helyen is megkezdett adatainak folytatását adom (kicsit későn sajnos mert ugye Fórika és mások adataival hamarabb találkoztam):  
 > Természetesen ezeknek a karizmatikus fogalmaknak nemcsak "értelmi jelentésük" volt a hitvilági életben, hanem látható szimbólumaik is megmaradtak. Így a TURUL fogalom oroszlánfejű sassal van jelképezve, mely azért áll a két szarvas között, mert az "agancsos állat" a [[B/Bak csillagkép\|Bak csillagkép]]ének emlékeztetője. Azért van kettő, mert egyiktől megy el a gyenge erőből és a másikhoz tér vissza legyengülve.  
 >
 > De a mítoszban a NAPKIRÁLYFI jelképe mégis a szarvas lesz, hiszen ő viszi szarvai közt a Napot. A Csodaszarvasunk képére ismerünk, kinek neve ősi sumir nyelvünk szerint DAR-MAH és ha szarvai közt megjelenik a téli solsticio idején a nap – az emberek tudják, hogy vége van a sötétség idejének, és mindennap hosszabbodnak a napok. Új ciklus, ÚJ-ÉV kezdődik. (A sumir hitvilág "napévének" újesztendei ünnepe volt a téli napforduló a GURUSÚNY – KARÁCSONY.) A "két" szarvas, az oroszlánfejű hatalmas madár két oldalán, azt is megmagyarázza, hogy van "kisebbik" és "nagyobbik" is. Éppenúgy, mint Apa és Fia. A Nagy-Szarvas – DAR-MAH és a legyengült kicsi, amelynek az Új ciklus, lejártával "elgyengült az ereje" s egyben az elgyengült Napot is értelmezi a "SA-BA (CSABA), ... ahol SA ... "fény, napfény" (L 86) és Bakos Attila – (PA) "pásztor" L 295). Éppen úgy, mint a földön is a Nagykirály és a legkisebb fia – Csaba. \[A folytatást nem tenném ide, pedig egy aranylemez képét is közli, de nem tudom, hogy jót tettek-e be a cikkbe a szöveg mellé. Nem egyértelmű itt valami és Badiny értelmezései Labat alapján is igen kétségesek.\]  
@@ -531,7 +531,7 @@ Lásd alant.
 
 #### Tomory Zsuzsa Istenes magyar emlékeink 1. rész...
 
-...című Ősi Gyökér 2005/1. sz. megjelent cikkében írja:  
+...című, az Ősi Gyökér 2005/1. sz. megjelent cikkében írja:  
 > Nagyboldogasszonyunk napot hordozó, életközvetítő hírnöke, kerecsenmadara, turulja az örökké megújuló világosság jelképe, melynek, már meg nem értett másai jelennek meg ismét utódműveltségek szárnyas napkorong ábráiban, s keresztény templomok szárnyas oltáraiban.  
 
 ![assets/Turul_image37.jpeg|fix_dark fix_light](/img/user/T/assets/Turul_image37.jpeg)  
