@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/V/Vemhességi ciklus/","title":"Vemhességi ciklus","tags":["Englishtexttranslated"],"created":"2024-05-08T15:54","updated":"2024-10-26T00:47"}
+{"dg-publish":true,"permalink":"/V/Vemhességi ciklus/","title":"Vemhességi ciklus","tags":["Englishtexttranslated"],"created":"2024-05-08T15:54","updated":"2026-12-28T23:12"}
 ---
 
 
@@ -21,7 +21,7 @@ Az alábbi adatsor a Dionysius Exiguus féle XV. Argumentum-ból való (nála a 
 #### Magyar Adorján Csodaszarvas...  
 
 ...című könyvében a (vezérállat) szarvas nász- azaz párosodási szokásairól ír (lásd passzusát [[S/Sziget\|sziget]]). Ott említi:  
-> Meglepő egyezés az is, hogy úgy a szarvasünő, mint a nő, sőt a [[T/Tehén\|tehén]] viselési ideje is körülbelöl 9 hónap[^3]. Ha tehát a párosodás kora tavasszal, azaz a tavaszi napéjegyenlőség idejében történt, akkor úgy a szarvasoknál mint az embereknél is, a születés ideje, kilenc hónapra, vagyis épen a téli napfordulóra, azaz Karácsony ünnepére kellett essen, amely hiszen még ma is gyermekszületés örömünnepe, amely őseinknél a Napisten születése napja is volt, azaz az év végén elöregedett és meghaló, az emberektől búcsút vevő és éjfél után visszatérő, újjászülető Napisten szent éjszakája. Ez a mai december 21.-ről 22.-re virradó éjszaka, amelytől kezdve a téli hosszú éjszakák ismét rövidülni, a nappalok pedig hosszabbodni kezdenek, illetve a Nap égi pályáján ismét emelkedni kezd, míg a nyári napfordulókor eléri delelőjét (a zenitet), azaz teljes fénye és dicsősége ünnepét.  
+> Meglepő egyezés az is, hogy úgy a szarvasünő, mint a nő, sőt a [[T/Tehén\|tehén]] viselési ideje is körülbelöl 9 hónap[^3]. Ha tehát a párosodás kora tavasszal, azaz a tavaszi napéjegyenlőség idejében történt, akkor úgy a szarvasoknál mint az embereknél is, a születés ideje, kilenc hónapra, vagyis épen a téli napfordulóra, azaz Karácsony ünnepére kellett essen, amely hiszen még ma is gyermekszületés örömünnepe, amely őseinknél a Napisten születése napja is volt, azaz az év végén elöregedett és meghaló, az emberektől búcsút vevő és éjfél után visszatérő, újjászülető Napisten szent éjszakája. Ez a mai december 21-ről 22-re virradó éjszaka, amelytől kezdve a téli hosszú éjszakák ismét rövidülni, a nappalok pedig hosszabbodni kezdenek, illetve a Nap égi pályáján ismét emelkedni kezd, míg a nyári napfordulókor eléri delelőjét (a zenitet), azaz teljes fénye és dicsősége ünnepét.  
 
 A kecske vemhesség ideje 143-157 nap.  
 
