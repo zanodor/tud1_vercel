@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Megtévesztés/","title":"Megtévesztés","tags":["Englishtexttranslated"],"created":"2023-10-06T12:05","updated":"2026-12-19T23:48"}
+{"dg-publish":true,"permalink":"/M/Megtévesztés/","title":"Megtévesztés","tags":["Englishtexttranslated"],"created":"2023-10-06T12:05","updated":"2026-12-28T22:55"}
 ---
 
 
@@ -31,7 +31,7 @@ Ellentétesen is működik a dolog. A Zugtáltos Facebook oldalon bemutatnak 5-6
 
 #### Győriné Luca Ágnes Ősiség, tudatfosztás és a darwini származáselmélet...
 
-...című Ősi Gyökér 2004/3. sz. megjelent cikkében írja:  
+...című, az Ősi Gyökér 2004/3. sz. megjelent cikkében írja:  
 > Népmeseformában fennmaradt őstörténeteink mindegyikében csúnya a [[G/Gonosz\|gonosz]], és gonoszsága elkövetéséhez *szépnek kell álcáznia magát*.  
 - Ha csak elég lenne mindenkinek magyar népmeséket olvasni, milyen jól lenne...  
 A gonosz szót azért emeltem ki, mert Gyárfás Ágnes több jó gondolata ott szerepelt.  
@@ -106,7 +106,7 @@ De maradjunk még ennél a kérdésnél. Az Anne Wright Constellations oldalár�
 
 A megtévesztés tehát arra való, hogy az emberek tévedjenek; mindenféle ködösítés a helyes út megtalálásában akadályoz. Isten és a helyes szellemiség a helyes út. Mindezt, ha a Quorára fel szeretném írni, még kell említeni azt is, hogy nem a démonizált Nimród az emberiség ellensége (ahogy [[N/Nimrud#Nimrud és Jahve\|Nimrud és Jahve]] cím/alcímnél erre latin kifejezést is láttunk), hanem az a Jahve, aki a szemiták sátáni-ördögi istene. Az ő propagandájuk az emberiség kárára van.  
 
-A megtévesztés és a fals világnézet hatékony terjesztője a különböző "csatornákon" szállító televízió. Berényi László Géza Hogyan lett a Köristen tudatból zsidókeresztény hit? című Ősi Gyökér 2012/1. sz. megjelent cikkében írja ([[J/Judeo-kereszténység\|judeo-keresztény]] címnél álló hosszabb passzusa folytatása):  
+A megtévesztés és a fals világnézet hatékony terjesztője a különböző "csatornákon" szállító televízió. Berényi László Géza Hogyan lett a Köristen tudatból zsidókeresztény hit? című, az Ősi Gyökér 2012/1. sz. megjelent cikkében írja ([[J/Judeo-kereszténység\|judeo-keresztény]] címnél álló hosszabb passzusa folytatása):  
 A fraktalitás jegyében elmondható, hogy a Kozmosz minden pontja az "Élő Valóság" középpontja ("valóságforrása") is egyben. A Rádió és TV csatornákra igaz az, hogy minden csatorna egy külön "Fiktív Valóság" forrásnak tekinthető. Minden csatornán mást hazudnak tehát éjjel és nappal. A nézők igényszintje is alacsony. Hogy a "Való Világot" három helyett két dimenzióra váltva adják el nekik, már észre sem veszik. A híveket a bőség zavara elszédíti, nem törődnek azzal, hogy a képernyőn csak kétdimenziós képet szemlélhetnek, a többdimenziós valóság manipulált kivonatát.  
 [[T/Televízió\|Televízió]] címnél már szó volt káros hatásairól, de [[P/Politikai korrektség\|politikai korrektség]] címnél is szó esett a témáról és [[M/Media#Média manipuláció\|média manipuláció]] cím is felvételre került.  
 A [[L/Liberalizmus\|liberalizmus]] jegyében a szabad szerelmet népszerűsítik, de nem a természetes, hanem az LMBTQ(P) stb. formáit.  
@@ -246,7 +246,7 @@ Kubínyi Tamás számtalanszor elmondja (legutóbb Marosvásárhely magyar de Hi
 
 #### Antal István Tündéres, derengő...
 
-...című Ősi Gyökér 2005/4. sz. megjelent cikkében hasonlóan írja:  
+...című, az Ősi Gyökér 2005/4. sz. megjelent cikkében hasonlóan írja:  
 > A tündérmesékben gyakori, hogy a tóban fürdőző tündér madárruháját – általában hattyú képében jelenik meg, de a fekete tóban például kiskacsa fürdik – elrabolja a leselkedő legény, és a tündér itt ragad, emberi alakban. A későbbiekben emberi ruhát kap, és beilleszkedik a család életébe.  
 > Mint tudjuk, ember az, aki úgy néz ki, mint én – azaz aki a mi kisközösségünknek megfelelő ruházatot hord, a mi viselkedési szokásainknak megfelelően viselkedik, a mi dalainkat dalolja, a mi ételeinket főzi... Közibénk való. Egy-egy faluban nemrég még három generációra visszamenőleg meg tudták mondani, kik az odavalók, és kik a gyüttek. És ez nagyon fontos megkülönböztetés volt.  
 
@@ -388,7 +388,7 @@ Ez olyan, mint amikor valaki szégyenkezni kezd, mert lepogányozzák. Nem szég
 
 ## Újként beállítani a régit (jóként a sátánit)
 
-2019 augusztus 15.-i MTI közleményben elhangzik:  
+2019. augusztus 15-i MTI közleményben elhangzik:  
 > Nagyboldogasszony napja ([[A/Augusztus 15\|augusztus 15]].) kötelező ünnep, vagyis a katolikus hívőknek ezen a napon kötelező szentmisén részt venniük.  
 - Na persze, majd pont a katolikus egyház kényszerítése miatt fogunk ünnepelni[^4]. Látjuk mi történik? Feltalálunk valamit, majd annak a kiforgatott, szegényes változatát eredeti találmányként akarják ránkerőszakolni. Épp mint a szláv, latin, török, alán, stb. szavak ilyen eredetét.
 
