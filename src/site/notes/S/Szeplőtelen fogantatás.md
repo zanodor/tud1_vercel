@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szeplőtelen fogantatás/","title":"Szeplőtelen fogantatás","tags":["Englishtexttranslated","containstransclusions"],"created":"2023-11-13T01:57","updated":"2026-12-19T23:57"}
+{"dg-publish":true,"permalink":"/S/Szeplőtelen fogantatás/","title":"Szeplőtelen fogantatás","tags":["Englishtexttranslated","containstransclusions"],"created":"2023-11-13T01:57","updated":"2026-12-28T23:01"}
 ---
 
 
@@ -113,11 +113,12 @@ Persze nem Szent Albert volt az egyetlen, aki a [[S/Szűz csillagkép\|Szűz csi
 
 #### Falvay Károly Nagyboldogasszony...
 
-...című könyvének 382. oldalán is szól a Szűz csillagképről a [[S/Szeptember 8\|szeptember 8]].-i Kisasszony (Mária) ünnep (születés) és [[D/December 8\|december 8]]. (fogantatás) kapcsán (hisz az egyház a pogány keresztény csillagászati összefüggések mintájára kreálta meg Mária [[A/Anna\|Anná]]tól való szűzen fogantatását, azaz ahogy Jankovics Marcell Jelkép-kalendárium című könyvének 323. oldalán is olvassuk, nemcsak Jézus az, akit anyja szűzen szült). Falvay Károly azt írja, hogy a két időpont szorosan kapcsolódik a [[S/Szűz csillagkép\|Szűz csillagkép]] egykori felkeléséhez és decemberi deleléséhez.  
+...című könyvének 382. oldalán is szól a Szűz csillagképről a [[S/Szeptember 8\|szeptember 8]]-i Kisasszony (Mária) ünnep (születés) és [[D/December 8\|december 8]]. (fogantatás) kapcsán (hisz az egyház a pogány keresztény csillagászati összefüggések mintájára kreálta meg Mária [[A/Anna\|Anná]]tól való szűzen fogantatását, azaz ahogy Jankovics Marcell Jelkép-kalendárium című könyvének 323. oldalán is olvassuk, nemcsak Jézus az, akit anyja szűzen szült). Falvay Károly azt írja, hogy a két időpont szorosan kapcsolódik a [[S/Szűz csillagkép\|Szűz csillagkép]] egykori felkeléséhez és decemberi deleléséhez.  
 Falvay könyvében a több helyen taglalt nőiség által képviselt örökkévalóság (a végtelen jelére is kitér a könyvének 251. oldalán) kerül megformálásra. Fantasztikus analógiás módon gondolkodott a magyar. Amit ír (az első fele másutt is megvolt):  
 > A Nagy Istennő, [[M/Magna Mater\|Magna Mater]], a \[Szent [[A/Anna\|Anná]]val azonosuló\] magyar Nagyboldogasszony december 8-án fogant és a következő év [[S/Szeptember 8\|szeptember 8]]-án szülte meg leányát a Kisasszonyt \[ki így [[M/Mária\|Mária]] lenne\]. Mind a két időszak az év sötét időszaka, amelyből az új élet kél föl.  
-> Ennek felel meg az évkör Állatövében is a Szűz időszak, kezdet fogalmunkkal együtt. A magyar nyelv ennek megfelelően nevezte el Szűz Máriának Jézus anyját, ami sajátos, magyar nyelvi eredetű kifejezés \[Santa Maria azaz Szent Mária szerepel más népeknél\].  
-- De ez nem magyarázza meg elégségesen a szeplőtelen fogantatás fogalmát.  
+> Ennek felel meg az évkör Állatövében is a Szűz időszak, kezdet fogalmunkkal együtt. A magyar nyelv ennek megfelelően nevezte el Szűz Máriának Jézus anyját, ami sajátos, magyar nyelvi eredetű kifejezés. Nem véletlen, hogy az ortodoxia a liturgikus évet is szeptember 1-ével kezdi, vagy a zsidó Újév a Szűz időszakban megjelenő őszi napéjegyenlőséget követő Újholddal kezdődik és ennek megfelelően változó nap.  
+- Santa Maria azaz Szent Mária szerepel más népeknél.
+
 
 Gesztesi Albert csillagász több helyen idézett A világ négy sarka című cikkében képekkel mutatja be, hogy a Szűz csillagképnek milyen jelentősége van.   
 
@@ -175,7 +176,7 @@ Gyanítható, hogy egy későbbi képzetről és afféle tudálékoskodásról, 
 ...című az Ősi Gyökér 2008/3-4. sz. megjelent cikkében írottak [[K/Kezdet és vég\|kezdet és vég]] címnél is szerepeltek:  
 > A női féltekés érzelmek önmagukba visszatérő öntermészete miatt, ezen oldalunk, a körkörösen ismétlődő folyamatok által megújuló Világmindenség képét látja teljesebb leírásnak. Az önmagából eredő megújulásáról tanítva, az öröklét jelképe az önmaga farkába harapó kígyó lett, és ezt fejezték ki még, a Szűzen-szülés, azaz önmagából eredés költői hasonlatával. A jelképi ábrázolásokkal nehezen boldoguló, racionális útra tért görögök és szellemi utódaik, a hivatalos apa nélkül szülő nő allegóriájában, a régi Nőistenek szajhaságát látták. Így kaptak egyes népek BASTARD, azaz FATTYÚ jelzőt. Ezért tartják a zsidók Szűz Máriát is [[S/Szajha\|szajhá]]nak.  
 
-Nagyné Fülöp Krisztina Istenanyáról című Ősi Gyökér 2004/4. sz. megjelent cikkében alapos munkát végzett mindenféle források bemutatásával arra nézve, hogy Szűz Mária szűzen fogant és szült, de sajnos számomra igazán használható adatát nem tudtam hová felvenni.   
+Nagyné Fülöp Krisztina Istenanyáról című, az Ősi Gyökér 2004/4. sz. megjelent cikkében alapos munkát végzett mindenféle források bemutatásával arra nézve, hogy Szűz Mária szűzen fogant és szült, de sajnos számomra igazán használható adatát nem tudtam hová felvenni.   
 
 ## Természettudományos értelmezése a szeplőtelen fogantatásnak
 
@@ -188,7 +189,7 @@ Még ami itt érdekes, az az, amit...
 
 #### Karcagi Oláh Imre Külföldi és magyar írók a magyar mitológiáról...
 
-...című Ősi Gyökér 2005/2. sz. megjelent cikkében ír:  
+...című, az Ősi Gyökér 2005/2. sz. megjelent cikkében ír:  
 > Eliad: Zalmoxis: al-Biruni írja, hogy Trónralépés előtt a pártosok királya egy sziklaüregbe vonult, és amikor alattvalói elébe járultak úgy tőnek tiszteletet néki, mint azon egyszülöttnek, aki **szeplőtelen fogantatás** révén született volt. (v.ö: India.) Következetesen az új király, újraszületvén, Mithrás lesz... (Widengren: Les religions de l'Iran. (Paris, 1968) S. Hartman: Gayomart, Étude sur le syncrétisme dans l'ancien Iran. (Upsala, 1953)  
 
 ## Szűznemzésre képes állatok
@@ -211,7 +212,7 @@ Az ókorban makacsul tartotta magát az a hit, hogy az isteni származású hős
 —  
 Falvay Károly Nagyboldogasszony című könyvének 389. oldalán idéz még híres szűzen születettekről: Szargonról és Dzsingisz Kánról. Meg is lehet nézni, ezek mit képviseltek; inkább ördög/boszorkánytól valók voltak.  
 —  
-Gyárfás Ágnes A Szondi-féle négy ösztöntengely és a magyar népmese című Ősi Gyökér 2006/3. sz. megjelent cikkében írja, hogy Bors vitéz a Szép Júlia... című mesében szűzen fogant.  
+Gyárfás Ágnes A Szondi-féle négy ösztöntengely és a magyar népmese című, az Ősi Gyökér 2006/3. sz. megjelent cikkében írja, hogy Bors vitéz a Szép Júlia... című mesében szűzen fogant.  
 
 [^2]: Lábjegyzet:  
 Ha már a híres szűztől születettekről van szó, Jankovics Marcell A Nap könyvében írja:  
