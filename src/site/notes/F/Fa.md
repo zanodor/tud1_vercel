@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Fa/","title":"Fa","tags":["Englishtexttranslated"],"created":"2024-12-18T08:00","updated":"2026-12-19T23:49"}
+{"dg-publish":true,"permalink":"/F/Fa/","title":"Fa","tags":["Englishtexttranslated"],"created":"2024-12-18T08:00","updated":"2026-12-28T22:56"}
 ---
 
 
@@ -201,9 +201,9 @@ A kemény, szikár (vékony) hímségi, míg a puha (kövér) nőiségi fogalmak
 > De talán helyesebb ha cser helyett meggyfát írunk, mivel a meggy volt a magyar törzs legszentebb fája és [[M/Magor\|Magor]] Napisten egyik legfőbb jelképe is.  
 - Kíváncsi vagyok Magyar Adorján mit mondott volna a [[K/Kutyafa\|kutyafá]]t elnézve.
 
-Molnár V. József Bak – Karácsony hava, Boldogasszony hava című Ősi Gyökér 2006/4. sz. megjelenő cikkében írja, hogy a régi hit szerint Szent Sebestyén napján (január 20.) kezd az életnedv a fában ismét megindulni, most "kezdődik" (jelét adja!) a tavaszi megújulás.  
+Molnár V. József Bak – Karácsony hava, Boldogasszony hava című, az Ősi Gyökér 2006/4. sz. megjelenő cikkében írja, hogy a régi hit szerint Szent Sebestyén napján (január 20.) kezd az életnedv a fában ismét megindulni, most "kezdődik" (jelét adja!) a tavaszi megújulás.  
 
-Berényi László Géza Holisztikus világszemlélet 7000 éve a Kárpát-medencében (a KöR-iS-TeN fraktál) című Ősi Gyökér 2007/1. sz. megjelent cikkének fraktálfáját lásd [[F/Fraktál\|fraktál]].  
+Berényi László Géza Holisztikus világszemlélet 7000 éve a Kárpát-medencében (a KöR-iS-TeN fraktál) című, az Ősi Gyökér 2007/1. sz. megjelent cikkének fraktálfáját lásd [[F/Fraktál\|fraktál]].  
 
 ## Fa – örökzöld fa
 
@@ -235,7 +235,7 @@ Itt még csak annyit, mely nyelvekben használják ugyanazon szóalakot az élő
 ## Fa mint Tejútfa
 
 [Ezen](https://youtu.be/LdC6IeVPshY) Ne Legyen Áldozatos Vízöntő paradoxon 2. rész című műsorban 17:10-nél szól a Pengő királyfi mesehőséről, aki találkozik Éjféllel is kiköti egy fához, amiről (a fáról) Pap Gábor jól mondja, hogy ha egyéb értelmezést nem kap, akkor mindig a Tejútrendszerünket jelenti. Itt persze a [[V/Vízöntő paradoxon\|Vízöntő paradoxon]] vizsgálatából indult ki. Ahogy mondja, a feladat érdekében az "idővel lehet szót érteni." A Tejútrendszer az, ami az időt meghatározza (ahogy erről [[I/Idő\|idő]] címnél is volt szó).  
-[Ezen](https://www.youtube.com/watch?v=kj00fWcqHCs) műsorban Pap Gábor elmondta, hogy Keleten nem a Nap-Föld viszonyhoz, hanem az eggyel nagyobb minőséghez, a Tejútnak a rendszeréhez viszonyítottak: a [[N/Nyilas-Ikrek tengely\|Nyilas-Ikrek tengely]] adja meg az egész időrendszer tengelyét[^7].  
+[Ezen](https://www.youtube.com/watch?v=kj00fWcqHCs) műsorban Pap Gábor elmondta, hogy Keleten nem a Nap-Föld viszonyhoz, hanem az eggyel nagyobb minőséghez, a Tejút rendszeréhez viszonyítottak: a [[N/Nyilas-Ikrek tengely\|Nyilas-Ikrek tengely]] adja meg az egész időrendszer tengelyét[^7].  
 (A téma ott, [[I/Idő#Idő megállítása\|idő megállítása]] cím/alcímnél is szerepelt.)  
 
 Surinya Mónika A tűz- és a napmotívum vizsgálata a Benedek Elek mesékben című dolgozatában említi [[A/A fekete havas mese\|A fekete havas mesé]]t (lásd teljességében ott):  
