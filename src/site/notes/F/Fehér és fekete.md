@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Fehér és fekete/","title":"Fehér és fekete","tags":["containstransclusions","Englishtexttranslated","kutya","containscallouts"],"created":"2023-11-17T03:47","updated":"2026-12-19T23:50"}
+{"dg-publish":true,"permalink":"/F/Fehér és fekete/","title":"Fehér és fekete","tags":["containstransclusions","Englishtexttranslated","kutya","containscallouts"],"created":"2023-11-17T03:47","updated":"2026-12-28T22:56"}
 ---
 
 
@@ -76,7 +76,7 @@ Várkonyi Nándor Sziriat oszlopai című könyvében írja, hogy a türk népek
 
 #### Pintye Mihály Avarok, egy kitalált nép...
 
-...című Ősi Gyökér 2004/4. sz. megjelent cikkében hivatkozik egy korábbi cikkére:  
+...című, az Ősi Gyökér 2004/4. sz. megjelent cikkében hivatkozik egy korábbi cikkére:  
 > Más munkámban elvégeztem a szakrális kettős királyság tematikus feldolgozását. Bemutattam, csak a magyarnál van kozmikus vonatkozása, ezért magyar eredetű intézmény. A Tarján a Naptól származtatta magát, ezért néprészével együtt a kelő-nyugvó Nap irányába tájolták sírjaikat. A Gyula a Holdtól származtatta magát, néprészével a "rossz oldal" sötétség kultikus Ny-K irányba tájoltak. Elvileg ennek felel meg az É-D is. Bizonyítottnak tekinthető, hogy a kettős királyságból eredő kétféle temetkezés különbözősége várhun-székely és Árpád népe (besenyő) között nem etnikai másságot jelent. László Gyula észrevette Árpádék temetkezésében, hogy a tárgyak ellenkező oldalon, tükörképszerűen lettek elhelyezve, mint életükben használták. Magyarázata szerint azért, mert az alvilágot (halál) a fenti világ (élet) fordítottjának tartották. Magyarázata nem kielégítő. Szerintem a Holdat (Gyula) a Nap (Tarján) tükörképének (ikrek) tartották, ezért a két király és népe egymáshoz képest tükörképszerűen temetkezett. A részleges ló\[vas [[T/Temetkezés\|temetkezés]] Árpád népét tekintve\] K-Ny tükörképe egész ló Ny-K.  
 - A szöveg második része több helyre bekerült.
 
@@ -133,7 +133,7 @@ Fáy Elektől és másoktól már láttunk olyan papneveket, amelyek a fehér é
 Amit legutóbb ott járva gondoltam, hogy a sötét oldal papjai mögött nem kell fekete mágiára gondolni, hanem arra, amiről a pálosok/Hunyadiak kapcsán a [[H/Holló\|holló]]ról szólva [[F/Fény és anyag\|fény és anyag]] címnél is taglaltunk: a [[S/Széth\|Széth]] nevével is jelzett [[S/Szűz\|szűz]]-kiindulóállapot keresendő a feketében, nemcsak a "butaság," gonoszság.  
 (Ezen adatsor első fele más adatokkal együtt [[H/Hunor és Magor\|Hunor és Magor]] címnél is szerepelt.)  
 
-Tomory Zsuzsa Istenes magyar emlékeink III. rész című Ősi Gyökér 2005/3. sz. megjelent cikkében írja, hogy a későbbi korok egyik papi méltósága a [[G/Gyula\|Gyula]], jelvénye a vessző köteg. Gyula témában volt szó sok mindenről fentebb.  
+Tomory Zsuzsa Istenes magyar emlékeink III. rész című, az Ősi Gyökér 2005/3. sz. megjelent cikkében írja, hogy a későbbi korok egyik papi méltósága a [[G/Gyula\|Gyula]], jelvénye a vessző köteg. Gyula témában volt szó sok mindenről fentebb.  
 
 ### Fehér és fekete sámánok
 
@@ -321,7 +321,7 @@ A szarvas, ahogy [[T/Turul#Turul és Csudaszarvas\|Turul és Csudaszarvas]] cím
 ## Fehér és fekete helyett látó és vak, valamint látható és nem látható (homály) fogalmak megjelenése
 
 Kezdeném utóbbival. Valamikor nem konkrétan fehér és fekete, hanem világos és sötét vagy akár homályos jelentésű szavak mutatnak rá a kis éves elválásra.  
-Antal István Tündéres, derengő című Ősi Gyökér 2005/4. sz. megjelent cikkében is írja, hogy nem a világ két térfelű, homályos meg világos, csak a szemem nyílik fokozatosan \[meg csukódik\].  
+Antal István Tündéres, derengő című, az Ősi Gyökér 2005/4. sz. megjelent cikkében is írja, hogy nem a világ két térfelű, homályos meg világos, csak a szemem nyílik fokozatosan \[meg csukódik\].  
 Ez a [[H/Homály\|homály]] szó például a [[G/Gomoly\|gomoly]], [[K/Komoly\|komoly]], [[K/Komor\|komor]] szavakon keresztül a [[K/Khamor\|Khamor]]-[[H/Hunor\|Hunor]] névhez vezetnek el.  
 [[K/Khamor\|Khamor]] és [[S/Sacchar-\|sacchar-]] címnél vizsgáltuk az utóbbi időben a nyári napfordulós féléveket elvágó téridőbeli helyre utaló szavakat.  
 A [[C/Crab\|crab]] és [[G/Garbhóg\|Garbhóg]] címnél talált nevek és információk, és a [[V/VAK\|vak]] és [[C/Cyclops\|cyclops]] címnél írottak alapján haladunk tovább.  
@@ -334,7 +334,7 @@ Annyi kiegésztést a fentiekhez hadd tegyek, hogy a [[S/Scarabeus\|scarabeus]] 
 ## Szláv adatok – mindig hasznosak
 
 Több címnél szerepeltek az alábbiak:  
-Amikor [ezen](http://members.chello.at/heinz.pohl/Ortsnamen_E.pdf) szláv toponimákat német nyelvűre cserélést taglaló tanulmányban megláttam egy szlovén folyónevet németre fordítva...  
+Amikor [ezen](https://web.archive.org/web/20240528001556/http://members.chello.at/heinz.pohl/Ortsnamen_E.pdf) szláv toponimákat német nyelvűre cserélést taglaló tanulmányban megláttam egy szlovén folyónevet németre fordítva...  
 - Slovenian Bela – German Vellach (Velach 'white river')
 
 ...akkor ötlött fel (annak figyelembevételével, hogy vajon hogy került a -ch végződés oda a német szóba?), hogy a magyarosított [[O/Oláh\|oláh]] [[O/O\|o]] hangja a v hang előtt valóban eredetileg B/P lehetett, ahol a kiinduló [[B/Balog\|Balog]]-**Orion mivel az évet ketté osztó ponton van**, lehet fehér és fekete értelemmel társított.  
