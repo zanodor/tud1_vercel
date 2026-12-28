@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Magyar nyelv Isten nyelve – magyar nyelv a világűrben/","title":"Magyar nyelv Isten nyelve – magyar nyelv a világűrben","created":"2024-05-10T03:31","updated":"2025-03-21T22:08"}
+{"dg-publish":true,"permalink":"/M/Magyar nyelv Isten nyelve – magyar nyelv a világűrben/","title":"Magyar nyelv Isten nyelve – magyar nyelv a világűrben","created":"2024-05-10T03:31","updated":"2026-12-28T23:05"}
 ---
 
 
@@ -31,7 +31,7 @@ Bakos Attila [ezen](https://youtu.be/XX0dWYTHC1c) a Duna evangéliuma című kö
 
 #### Oláh Imre A magyar lélekhit keleti elemei...
 
-...című Ősi Gyökér 2004/3. számában megjelent cikkében tulajdonképpen a fentiek egyenes folytatásaként nagyszerűen írja:  
+...című, az Ősi Gyökér 2004/3. számában megjelent cikkében tulajdonképpen a fentiek egyenes folytatásaként nagyszerűen írja:  
 > A mezopotámiai kapcsolatokat már azóta több jeles kutató vizsgálta. Újabban például Gyárfás Ágnes a református templomokban látható festészetről szólván jut arra a meggyőződésre, hogy voltaképp azokból népünk őshitének archaikus elemei tárulnak elénk. Sőt, ennél is tovább ment, mivel úgy érzi, hogy ezek az ősi szimbólumok, képek, velejükben "dokumentatív értékűek. Olvasatuk fényt áraszt a magyarság világképére, hitéletére, nemzeti karakterére. Talán még a kozmikus eredet titkába is beavat". Ez valóban így van! De mondjuk ki bátran hisz itt van az ideje –, hogy azok képszerű módon egy kozmikus léptékű tudásba, ősi és, alapvető titkokba, a világ igazán nagy dolgaiba avatnak be bennünket. Mert hát még abból az időkből származnak, mikor az ember még egynek tudta és érezte magát- a Világegyetemmel, és emberi rendeltetésében, céljában azonosította magát a kozmikus valósággal. Minden mítosz, eredetmonda, hagyomány, mese szintén erre a teljes valóságképre épült! Mikor is ősünk az istenek társaságában, egy valószerű kozmikus élményben élt, s az istenes ősökkel egy nyelvet beszélt.  
 > Ez az ősi nyelv a nagy természet iskolájában született. Így hát amint a megfelelőség általános törvényéből következik, az a kezdeti nyelv a lehetőségek legvégső határáig olyan kottára szedődött, ami összhangban van a hangokra felépült Világegyetem életével. Hogy az a titokzatos világépítő, teremtő energia végsőleg valamiképpen csakugyan a hanghoz vezet, azt nem éppen csak a hagyománynak leginkább a Bibliából ismert nagy törvénye mondja (kimondott szó, Fiat, ige), hanem újabban már vallja a tudomány is. Nem volna tehát következetes a magyar szavak fényének, szikrájának kutatása sem, nyelvünk ősi szavait nem vetnék egybe azzal, ami a világból hozzáillik?  
 - Folytatást lásd [[A/Ang\|ang]], ahol Tomory Zsuzsa anyaga szintén szerepelt.
