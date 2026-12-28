@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/V/Világtengely/","title":"Világtengely","created":"2025-09-24T16:59","updated":"2025-09-24T17:00"}
+{"dg-publish":true,"permalink":"/V/Világtengely/","title":"Világtengely","created":"2025-09-24T16:59","updated":"2026-12-28T23:16"}
 ---
 
 
@@ -13,7 +13,7 @@ A Föld 24 óra alatt egyszer megfordul a saját tengelye körül. Mint ahogy a 
 
 #### Berényi László Géza Hogyan lett a Köristen tudatból zsidókeresztény hit?...  
 
-...című Ősi Gyökér 2012/1. sz. megjelent munkájában írja ([[S/Szentháromság\|Szentháromság]] címnél bővebben képpel szerepelt):  
+...című, az Ősi Gyökér 2012/1. sz. megjelent munkájában írja ([[S/Szentháromság\|Szentháromság]] címnél bővebben képpel szerepelt):  
 > HeRmész TriszMeGiSztosz (A "háromszor magasztos", (MaG-osztós!) Smaragd Tábláján olvasható a kinyilatkoztatás, ami segítségünkre lehet: "Ami fent van Az, mint ami lent van és ami lent van Az mint ami fent van, hogy beteljesítse az egy csodáját!" Más szóval az Ég és a Föld közös [[T/Tengely\|tengely]]re fűzhető (**Világtengely**, "Axis Mundi"), összetartozik, egymástól el nem választhatóan [[E/Egy\|EGy]]!  
 
 #### Berényi László Géza Kaptok majd jeleket tőlem (Jézus anyanyelve magyar volt?)...  
