@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Toldi Miklós/","title":"Toldi Miklós","tags":["containstransclusions"],"created":"2023-11-02T11:01","updated":"2026-12-20T00:54"}
+{"dg-publish":true,"permalink":"/T/Toldi Miklós/","title":"Toldi Miklós","tags":["containstransclusions"],"created":"2023-11-02T11:01","updated":"2026-12-28T23:16"}
 ---
 
 
@@ -33,7 +33,7 @@ Volt már róla szó [[T/Toll#Toll 2)\|toll]] és [[T/Tölgy\|tölgy]] címnél.
 Bakos Attila A Duna Evangéliuma című könyvének 103. oldalán is írja, hogy Toldi Miklós népmítoszi inspirálója Magyar Miklós napisteni regealak.  
 Bakos könyvének 248. oldalán olyat tud, hogy Arany János ezt a Magdát idegen névnek tartva lecserélte Piroskára.  
 
-Magyar Adorján fenti sorainak ellentmondóan [ezen](https://qr.ae/pGSZkI) Quora válaszban az áll, hogy mint élő személy (Kubínyi Tamás is így szólt róla) kb. 1320-1390 között élt és várnagyként és főispánként is ténykedett volna.  
+Magyar Adorján fenti sorainak ellentmondóan [ezen](https://qr.ae/pGSZkI) Quora válaszban az áll, hogy mint élő személy (Kubínyi Tamás is így szólt róla) kb. 1320–1390 között élt és várnagyként és főispánként is ténykedett volna.  
 
 ## Lábjegyzetek
 
