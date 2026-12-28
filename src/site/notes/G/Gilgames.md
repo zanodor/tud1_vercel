@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/Gilgames/","title":"Gilgames","tags":["containscallouts"],"created":"2024-10-25T19:00","updated":"2026-12-20T00:04"}
+{"dg-publish":true,"permalink":"/G/Gilgames/","title":"Gilgames","tags":["containscallouts"],"created":"2024-10-25T19:00","updated":"2026-12-28T23:05"}
 ---
 
 
@@ -89,7 +89,7 @@ Ezen MES egyezőnek látszik a török `meşe` = [[T/Tölgy\|tölgy]] szóval é
 [[G/Galga\|Galgamácsa]] településünk neve vajon milyen eredetű? Nem bizonyíték arra nézve, hogy a [[G/Galgamás\|Galgamás]] a helyes név? ([[G/Galga\|Galga]] előrészű településnév még több is van.)  
 
 ![assets/Gilgames_image2.png|fix_dark fix_light right|96](/img/user/G/assets/Gilgames_image2.png)  
-Dr. Gyárfás Ágnes A kék emlékkő című Ősi Gyökér 2005/2. sz. megjelent cikkében és a Fordulat – Hitvilág, mítoszok, legendák című PDF 53. oldalától szereplő Lugal Geme nagy Urasszony ki Mada című írásában, valamint [[G/GA\|GA]] és [[M/Milk\|milk]] címnél szó esett a GA tej jelentéséről.  
+Dr. Gyárfás Ágnes A kék emlékkő című, az Ősi Gyökér 2005/2. sz. megjelent cikkében és a Fordulat – Hitvilág, mítoszok, legendák című PDF 53. oldalától szereplő Lugal Geme nagy Urasszony ki Mada című írásában, valamint [[G/GA\|GA]] és [[M/Milk\|milk]] címnél szó esett a GA tej jelentéséről.  
 Gyárfás Ágnes A kék emlékkő című cikkében Galgamás nevében is keresi a GA szót.  
 Lehet-e Gal-Ga-Más a Tejút Hőse, a Nagy(ok) Házának Mása/Hőse/Ifjúja értelmű?  
 Gyárfás Ágnes írja még itt:  
@@ -97,7 +97,7 @@ Gyárfás Ágnes írja még itt:
 
 ## Gilgames csillagkép megfelelője
 
-Gyárfás Ágnes Három óriás és az öreg király – a nyári égbolt híres férfi-csillagképei című Ősi Gyökér 2006/2. sz. megjelent cikkében írja, hogy Gilgamest Héraklész előképének tartják – akit az égbolton a [[H/Herkules csillagkép\|Herkules csillagkép]]ben látunk viszont.  
+Gyárfás Ágnes Három óriás és az öreg király – a nyári égbolt híres férfi-csillagképei című, az Ősi Gyökér 2006/2. sz. megjelent cikkében írja, hogy Gilgamest Héraklész előképének tartják – akit az égbolton a [[H/Herkules csillagkép\|Herkules csillagkép]]ben látunk viszont.  
 
 Jankovics Marcell A Nap könyve című könyvében Héraklész hőstetteiről, ún. "munkáiról", azok értelmezési nehézségeiről szólva írja ([[T/Tizenhármas szám rejtélye\|tizenhármas szám rejtélye]] címnél és másutt is szerepelt):  
 > Olyan nagyságok, mint Hésziodosz vagy Homérosz, nem beszéltek 12 munkáról. Héraklész ősalakjának a Zodiákusa nyilván eltért az általunk ismerttől.  
