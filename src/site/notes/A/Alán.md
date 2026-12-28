@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Alán/","title":"Alán","created":"2025-09-24T16:40","updated":"2025-09-24T16:41"}
+{"dg-publish":true,"permalink":"/A/Alán/","title":"Alán","created":"2025-09-24T16:40","updated":"2026-12-28T23:13"}
 ---
 
 
@@ -12,7 +12,7 @@
 
 #### Antal István Tündéres, derengő...
 
-...című Ősi Gyökér 2005/4. sz. megjelent cikkében hasonlóképpen írja:  
+...című, az Ősi Gyökér 2005/4. sz. megjelent cikkében hasonlóképpen írja:  
 > A magyar, mint férfi-nép női párja talán az alán nép (a Hunor és Magor által elragadott tündérlányok, az **alánok, Ilona, Tündér Ilona népe** volt – Magyar Adorján felvetése A Csodaszarvas című könyvében), s ha igen, érdekes lenne ebből a szemszögből megvizsgálni a hun és a magyar nép testvérségét – hisz nemcsak a magyarok, a hunok is alán leányokat szereztek maguknak. Lehet, hogy e testvérség azt – is – jelenti: nőágon rokon?  
 
 Ezek szerint Péterfai János A-Lán olvasatával szemben Magyar Adorján korábban az Ilon/[[I/Ilona\|Ilona]] név változatának vette volna Alánt.  
