@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/C/Chador/","title":"Chador","created":"2024-01-30T06:49","updated":"2026-12-20T00:40"}
+{"dg-publish":true,"permalink":"/C/Chador/","title":"Chador","created":"2024-01-30T06:49","updated":"2026-12-28T23:15"}
 ---
 
 
@@ -32,7 +32,7 @@ Az eltakarásról csak annyit, hogy épp ellentétes reakciót is kiválthat. Ne
 > A fejnek lepellel, illetőleg halottas lepedővel való beborítása nem csupán zsidó, hanem általában sémita szokás. Így került ez a mozlimokhoz is, akik a maguk halottas leplét, hogy állandóan kezük ügyében legyen (mivelhogy soha senki sem tudhatja, mikor kerül a másvilágra), a fejükre csavarták. Ebből lett a [[T/Turban\|turbán]]viselet. A turbánt pedig, ezt az egyszerű halottas leplet, aztán nyomban újra bekapcsolta az ember a maga hatalmi ideológiájába: karó tetejére húzta, hogy így fejezze ki az iszlám Gessler-kalapját.  
 
 Itt még jó alkalma lett volna elmondani, hogy a fekete burka és más nevű viselet a halál szimbóluma mellett az ég sötétjére is utal a nők esetében és [[F/Fekete istennő\|fekete istennő]] címnél írottak alapján vizsgálható.  
-Ahogy (a más Supka Géza féle adattal is ellátott) [[F/Fátyol\|fátyol]] címnél is írja Molnár V. József Bak – Karácsony hava, Boldogasszony hava című Ősi Gyökér 2006/4. sz. megjelenő cikkében Árpád-házi [[S/Szent Margit\|Szent Margit]]ról (1242-1271). Ikonográfiájának jellemzője, hogy fekete fátylát és köpenyét csillagok díszítik \[helyben vagyunk\], kezében liliomot, olykor könyvet is tart.  
+Ahogy (a más Supka Géza féle adattal is ellátott) [[F/Fátyol\|fátyol]] címnél is írja Molnár V. József Bak – Karácsony hava, Boldogasszony hava című, az Ősi Gyökér 2006/4. sz. megjelenő cikkében Árpád-házi [[S/Szent Margit\|Szent Margit]]ról (1242–1271). Ikonográfiájának jellemzője, hogy fekete fátylát és köpenyét csillagok díszítik \[helyben vagyunk\], kezében liliomot, olykor könyvet is tart.  
 
 Supka Géza könyvében ugye a hatalmi szimbolika kapcsán taglalja a dolgokat:  
 > A hatalomszomj persze a fátyolt is belevonta a maga szimbolikája körébe. A legnagyobb, mert örök osztályharcnak, a férfi és a nő között folyó örökös hatalmi háborúságnak mindenkori áldozata, a nő, kénytelen volt a férfi hatalmi akarata következtében fátyolt ölteni, mert még az arca is a férfi magántulajdona, elrejtheti idegen szemek elől. Így lett a "fátyolöltés" az apácarendek jelképévé is. Az azután már csak a modern nő önkéntes megalázkodási vágyából fakad, hogy ezt a keleti fátyoldivatot átvette. Igaz, hogy az "arcbőrvédelem" szépítő címét adta ennek a divatnak, amely azonban voltaképpen inkább árt a bőrnek, mintsem használna.  
