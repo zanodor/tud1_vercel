@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/L/Lélek/","title":"Lélek","tags":["Englishtexttranslated","containscallouts"],"created":"2023-10-15T09:46","updated":"2026-12-19T23:47"}
+{"dg-publish":true,"permalink":"/L/Lélek/","title":"Lélek","tags":["Englishtexttranslated","containscallouts"],"created":"2023-10-15T09:46","updated":"2026-12-28T22:53"}
 ---
 
 
@@ -122,7 +122,7 @@ Több lélekről szólunk [[L/LEB\|LEB]] és [[K/Kutya és szív\|kutya és szí
 
 > A szabadlélek vagy árnylélek a testi lét ideje alatt el tudott szakadni az eleven embertől. Erre jó példa, amikor a lélekvesztéses betegségekkor a táltosok vissza tudják hozni az elkóborolt szabadlelket. A táltos napokra képes volt életműködését is leállítani, hogy "utazása" \[álomutazás; vesd össze francia `rêve` = álom és [[R/Rave\|rave]] és repülés; lásd még [[L/Lélek#Lélekutazás – a sámán csillagutazása a világfán\|lélekutazás]]\] során megkereshesse az árnyéklelkeket, vagy kapcsolatba kerüljön az égiekkel. Ilyenkor tilos volt idő előtti zavarása, mert az az életébe kerülhetett. Az árnylélek normál esetben, az ember koponyájában lakik. Az árnylélek az egyén halálakor túléli a halált, az ember szabadlelke, mint testetlen, anyagtalan lény bolyong tovább és képviseli az eltávozottat. Hívásra vagy kéretlenül bármikor meg tud jelenni az övéinél. A "hálni jár belé a lélek" mondásunk is ezt, a testtől elválni képes lelket jelenti. A halott árnylelke képes félelmetes és veszélyes szellemként hazajárni; ezért volt fontos a halott méltó búcsúztatása, minden haragosának megbocsátása. Csakis ez az árnyéklélek félés késztethette 954-ben Bulcsút Cambriában arra, hogy testvérének dárdahegyre tőzött fejéért cserébe minden addigi zsákmányát odaígérje. (Ajánlatát nem fogadták el.) Ezért érthető meg a nagyszentmiklósi aranykincsen levágott fejet cipelő győztes hős ábrázolása. (Ezt felismerve 955-ben Augsburgnál, Lél és Sur tetemének bitófán kellett száradnia. Ezért készíttetett 971-ben a besenyők vezére, Kurja a megölt Szvjatoszláv kijevi fejedelem koponyájából ivócsanakot.) Meséinkben is gyakran előjön ez a motívum, amikor a másvilágról megszerzett koponyával, vagy az élet vizével a halott még feltámasztható.  
 
-Pintye Mihály A kölcsönadott magyar mitológia című Ősi Gyökér 2004/3. sz. megjelent cikkében azt írja, hogy a magyar kettős lélekhit szerint mindenkinek van lehelet lelke, ami a halállal megszűnik. Van vándorlelke, ami örök. Az atya vándorlelke által születik újjá saját fiában. Az atya, a fiú és a lélek ezért egylényegű ([[S/Szentháromság\|Szentháromság]]). **A szívben lakik a vándorlélek, a lehelet lélek a fejben**.  
+Pintye Mihály A kölcsönadott magyar mitológia című, az Ősi Gyökér 2004/3. sz. megjelent cikkében azt írja, hogy a magyar kettős lélekhit szerint mindenkinek van lehelet lelke, ami a halállal megszűnik. Van vándorlelke, ami örök. Az atya vándorlelke által születik újjá saját fiában. Az atya, a fiú és a lélek ezért egylényegű ([[S/Szentháromság\|Szentháromság]]). **A szívben lakik a vándorlélek, a lehelet lélek a fejben**.  
 [[L/Lélek#Lélekszékhely\|Lélekszékhely]] alcímnél még visszatérünk erre.  
 
 #### Jankovics Marcell Ahol a madár se jár...
@@ -389,7 +389,7 @@ Varsa Mátyás A legrégibb magyar mítosz című tanulmányában írja, hogy a 
 
 #### Pintye Mihály A kölcsönadott magyar mitológia...
 
-...című Ősi Gyökér 2004/3. sz. megjelent cikkében talált adat ezzel viszont ellentétes:  
+...című, az Ősi Gyökér 2004/3. sz. megjelent cikkében talált adat ezzel viszont ellentétes:  
 > A magyar kettős lélekhit szerint mindenkinek van lehelet lelke, ami a halállal megszűnik. Van vándorlelke, ami örök. Az atya vándorlelke által születik újjá saját fiában. Az atya, a fiú és a lélek ezért egylényegű ([[S/Szentháromság\|Szentháromság]]). **A szívben lakik a vándorlélek, a lehelet lélek a fejben**.  
 
 Fentebb, Rostás László cikkében meg azt olvastuk, hogy Árpádék idejében a magyarok szabadlélek tisztelete oly erős, hogy bármit odaadnának fogságban kivégzett vezetőjük fejéért, mely a szabadlélek helye.  
