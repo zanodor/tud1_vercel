@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tükör/","title":"Tükör","created":"2024-05-01T14:30","updated":"2026-12-20T00:11"}
+{"dg-publish":true,"permalink":"/T/Tükör/","title":"Tükör","created":"2024-05-01T14:30","updated":"2026-12-28T23:06"}
 ---
 
 
@@ -13,7 +13,7 @@
 
 #### Antal István Tündéres, derengő...
 
-...című Ősi Gyökér 2006/1. sz. megjelent cikkében a maga érdekes stílusában írja:  
+...című, az Ősi Gyökér 2006/1. sz. megjelent cikkében a maga érdekes stílusában írja:  
 > "Tükröm, tükröm, mondd meg nékem..." Lehet az a tükör víztükör is. A kút tükre, a tó tükre, de akár egy tál víz tükröző felülete is. Jósok tudják, a jövőbelátáshoz nem szükséges kristálygömb: egy tál víz is elég.  
 
 #### Jankovics Marcell A Nap könyve...
