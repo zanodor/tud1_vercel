@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Mássalhangzók felcserélődése/"}
+{"dg-publish":true,"permalink":"/M/Mássalhangzók felcserélődése/","title":"Mássalhangzók felcserélődése","tags":["nyelvészet","Götz","Englishtexttranslated","containstransclusions","containscallouts"],"created":"2025-04-20T14:27","updated":"2026-12-28T22:59"}
 ---
 
 
@@ -131,7 +131,7 @@ Felvetődött pl. a lengyel `droga` = út kapcsán, hogy az ógörög `δρόμ�
 <!--section: 10.1-->
 Az R-L váltás teljesen ismert jelenség. R>L váltásról több helyen volt szó. Az R hang nem megfelelő pergetéses kiejtése miatt az adott hangzó írásbani/betűveli rögzítése változott. Kínai példát filmekből ismerünk, valamint polinéz példa a Nap Rá nevéből Lá-vá alakulása.  
 Szó volt arról is, hogy ami a palóc nyelvjárásban L-es ([[B/Bál\|Bál]]), az az avar-hunban [[B/BAR\|Bar]].  
-Fordított L>R változásról Borbola János A Nílus-völgyi hitvilág című Ősi Gyökér 2005/4. sz. megjelent cikkében ír. Véleménye szerint a rú-ként hangzósított fekvő oroszlán hieroglifa eredetileg lú (ló) lett volna. Másutt is láttunk fordított esetet (mintha Péterfai János is egyiptomi példát adott volna meg).  
+Fordított L>R változásról Borbola János A Nílus-völgyi hitvilág című, az Ősi Gyökér 2005/4. sz. megjelent cikkében ír. Véleménye szerint a rú-ként hangzósított fekvő oroszlán hieroglifa eredetileg lú (ló) lett volna. Másutt is láttunk fordított esetet (mintha Péterfai János is egyiptomi példát adott volna meg).  
 - Azóta kiderült, hogy ugyanaz az egyiptomi hieroglif jel volt használatos R és L hangokra (vagy ezt a következtetést vonták le).
 
 #### Götz László Keleten kél a Nap...  
@@ -418,7 +418,7 @@ Götz László Keleten kél a Nap című könyvének 152. oldalán polarizáció
 Az Ausonok neve An-Fiai jelentést is tartalmazhat magyarul. Az U és V az N betűvel gyakran keveredhetett. [[P/Práczki István\|Práczki István]] is gyakran tesz hasonló megjegyzéseket és magam is találkoztam gyanús esetekkel: például [[A/AN, ÁN\|AN, ÁN]] címnél írtam, hogy a latin `anas` = kacsa és `anser` = lúd szavak alapján eredetileg An-alakú kellett legyen a latin `avis` = madár szó is.  
 - Itt jegyezzük meg, hogy az 'au' diftongus könnyen alakul an-ra, azaz a kiinduló lehet egy hosszú magánhangzó, pl. ó is.
 
-[[D/Dana\|Dana]] és [[I/Isten\|Isten]] címnél is szerepelt Tomory Zsuzsa Istenes magyar emlékeink III. rész című Ősi Gyökér 2005/3. sz. megjelent cikkének passzusa:  
+[[D/Dana\|Dana]] és [[I/Isten\|Isten]] címnél is szerepelt Tomory Zsuzsa Istenes magyar emlékeink III. rész című, az Ősi Gyökér 2005/3. sz. megjelent cikkének passzusa:  
 > A `tevő` szó `tenő` alakban a Bécsi Kódexben jelenik meg "gonosz-tenoc", tehát gonosztevők értelemmel (V.3:206). Ezek ismeretében Isten azonos az Ős-ten, Ős-tenő, ősi cselekvő kifejezésekkel, Teremtőnk tulajdonságait híven fejezve ki.
 
 <!--section: 26-->
@@ -432,5 +432,5 @@ Az Ausonok neve An-Fiai jelentést is tartalmazhat magyarul. Az U és V az N bet
 ## Lábjegyzetek
 
 [^1]: Lábjegyzet:  
-Illetve van. A Grimm féle indo-germán hangfejlődési törvényeket (később így hívták: tendenciákat) átvevő finnugor nyelvészek is kimondják, hogy a proto- nyelv P hangjából lesz F. Borbola János Az uráli tilalomfák című Ősi Gyökér 2006/3. sz. megjelent cikkének idevonatkozó cáfolatát lásd [[F/Fúj\|fúj]].  
+Illetve van. A Grimm féle indo-germán hangfejlődési törvényeket (később így hívták: tendenciákat) átvevő finnugor nyelvészek is kimondják, hogy a proto- nyelv P hangjából lesz F. Borbola János Az uráli tilalomfák című, az Ősi Gyökér 2006/3. sz. megjelent cikkének idevonatkozó cáfolatát lásd [[F/Fúj\|fúj]].  
 Említi itt még a Grimm-Verner féle bh → b → p → f "indogermán körforgás" elvetett törvényét.
