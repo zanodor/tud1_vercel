@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szakáll/","title":"Szakáll","created":"2024-04-21T14:31","updated":"2026-03-05T01:38"}
+{"dg-publish":true,"permalink":"/S/Szakáll/","title":"Szakáll","created":"2024-04-21T14:31","updated":"2026-12-28T23:09"}
 ---
 
 
@@ -56,7 +56,7 @@ Lényegi részét tekintve úgy az angol [[B/Beard\|beard]], ahogy a magyar (tov
 
 #### Gyárfás Ágnes Három óriás és az öreg király – a nyári égbolt híres férfi-csillagképei...
 
-...című Ősi Gyökér 2006/2. sz. megjelent cikkében írja:  
+...című, az Ősi Gyökér 2006/2. sz. megjelent cikkében írja:  
 > Végvári Lajos[^1] írt egy érdekes tanulmányt a szakrális álszakáll és a karakter kapcsolatáról. Szerinte, s gondolatait elfogadjuk, a szakáll fejezi ki a királyi státusz igazi lényegét. A király enzi, pateszi vagy isten helyettese, isten megjelenítője volt. A fiatal arcnak az álszakáll adta meg az isteni karaktert, amely leplezett és tipizált, az isteni típuson belül a turáni AN-ANNA istenség karakterét idézte. A Táncoló király című pecséthengeren a királyoknak két oldalt hosszú hajuk van, a legfiatalabb, aki táncol álszakállt visel. A Keresztelő című pecséthengeren a legifjabb király még csecsemő és fiú, s mégis álszakállal mintázták meg alakját. A királyok bevonulása, sőt mint láttuk gyakran táncolva történő bevonulása a turáni nép lelkületéből előbukkanó őskép, mely uralkodó királyi és pásztorkirályi emlékekben öltött testet.  
 > A női szereplők szakállviseletének oka összefüggést vethet fel a precesszióval is. Amidőn az őskor végeztével a női princípium alámerült és a férfiak vették át a vezető szerepet, a hitéletben ez a váltás nehezen történt meg, vagy talán soha meg sem történt. A vallásos, egyszerű emberek ragaszkodtak az Istenanyához. Krisztus előtt hétezerben sugárzó háromszöggel szimbolizálták a világszülő Boldogasszonyt a Kökénydombi Vénuszt és az alacskai templom-festő 1761-ben ugyanezzel a jelképpel festette fel az Istenanyát a templom királynő kazettájára egy református templomban.  
 
