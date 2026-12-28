@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/V/Víz/","title":"Víz","created":"2024-11-23T05:38","updated":"2026-12-20T00:14"}
+{"dg-publish":true,"permalink":"/V/Víz/","title":"Víz","created":"2024-11-23T05:38","updated":"2026-12-28T23:08"}
 ---
 
 
@@ -118,7 +118,7 @@ Hasonlóan írja Péterfai János:
 
 #### Győriné Luca Ágnes Az őskutatás értelme és célja...
 
-...című Ősi Gyökér 2006/3. sz. megjelent cikkében írja (tekinthető [[V/VID\|VID]] címnél álló sorai folytatásának):  
+...című, az Ősi Gyökér 2006/3. sz. megjelent cikkében írja (tekinthető [[V/VID\|VID]] címnél álló sorai folytatásának):  
 > Tudjuk, hogy víz nélkül nincs élet, tehát a fény-információ-energia a víz által tud megnyilvánulni.  
 > Leonardo da Vinci jól tudta, hogy: "A víz a természet fuvarosa".  
 > Emoto Masaru japán kutató vízkristály fényképei egyértelműen megerősítik azt a tényt, hogy a víz információfelvevő képessége a legnagyobb, és halmazállapotváltozásai miatt információtovábbító képessége is a legnagyobb. Ha energiaszintje alacsony, a víz megfagy, "meghal", ha energiaszintje emelkedik, megolvad, ha energiaszintje a legmagasabb, légneművé válik, és mindenhová elér. Mivel testünk többsége víz, mi is a vízhez hasonlatosan viselkedünk, vagyis alacsony energiaszint esetén lehangoltak, levertek, lesújtottak vagyunk, lehúz a föld bennünket, amint azonban energiánk megnő, "megtáltosodunk", könnyűnek érezzük magunkat, "szárnyalni" vagyunk képesek.  
