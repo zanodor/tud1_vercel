@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tejútanya állatalakjai/","title":"Tejútanya állatalakjai","tags":["Englishtexttranslated"],"created":"2023-11-13T02:19","updated":"2026-12-20T00:02"}
+{"dg-publish":true,"permalink":"/T/Tejútanya állatalakjai/","title":"Tejútanya állatalakjai","tags":["Englishtexttranslated"],"created":"2023-11-13T02:19","updated":"2026-12-28T23:03"}
 ---
 
 
@@ -101,7 +101,7 @@ A kutya [[S/Szuka\|szuka]] azért is lehet a Tejútanya állatalakja, mert az í
 A Farkas tehát nem közönséges állat, hanem önmaga a Forgó Tejút jelképe. \[Péterfai János; ilyen alapon a [[R/Róka\|róka]] = rokka.\]  
 
 [^4]: Lábjegyzet:  
-Tomory Zsuzsa Istenes magyar emlékeink II. rész című Ősi Gyökér 2005/2. sz. megjelent cikkében írja:  
+Tomory Zsuzsa Istenes magyar emlékeink II. rész című, az Ősi Gyökér 2005/2. sz. megjelent cikkében írja:  
 Jászaink jelképes állata pedig a Tejutat megszemélyesítő tokhal \[vagy viza\] Jizéter néven. Lásd Magyar Adorján írását [[I/Istár\|Istár]].  
 
 [^5]: Lábjegyzet:  
