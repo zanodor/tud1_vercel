@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Abroncs/","title":"Abroncs","created":"2023-10-21T04:36","updated":"2026-12-20T00:16"}
+{"dg-publish":true,"permalink":"/A/Abroncs/","title":"Abroncs","created":"2023-10-21T04:36","updated":"2026-12-28T23:09"}
 ---
 
 
@@ -22,7 +22,7 @@ Ennek képi bizonyítékát Berényi László Gézától lásd [[S/Szakrális ge
 #### Jankovics Marcell A Nap könyve...
 
 ...című könyvében írja:  
-> A Szent Iván-i tüzet "négyszögre rakálták" (rakták) egy másik Szent Iván-i ének tanúsága szerint. E négyszög bizony az ekliptikának, vagy ahogy Bod Péter (1712-1769) nevezi, a Nap "abrontsának" a négy sarkát jelképezi.  
+> A Szent Iván-i tüzet "négyszögre rakálták" (rakták) egy másik Szent Iván-i ének tanúsága szerint. E négyszög bizony az ekliptikának, vagy ahogy Bod Péter (1712–1769) nevezi, a Nap "abrontsának" a négy sarkát jelképezi.  
 
 #### Falvay Károly Nagyboldogasszony...  
 
@@ -37,7 +37,7 @@ Ennek képi bizonyítékát Berényi László Gézától lásd [[S/Szakrális ge
 
 #### Tomory Zsuzsa Istenes magyar emlékeink 1. rész...
 
-...című Ősi Gyökér 2005/1. sz. megjelent cikkében vogul adatokat/párhuzamokat mutat fel:  
+...című, az Ősi Gyökér 2005/1. sz. megjelent cikkében vogul adatokat/párhuzamokat mutat fel:  
 > Vogul rokonaink körében fennmaradt imádság hasonló képeket vetít elénk: "Hét sas röptényi magas Ég atyácskánk hajlította abroncskerék módra forgó karikós föld hét tája fölött..." "Kelő napos arany fürtödet abroncskerék módra menő kerek földre sugározd ki." Őseink ismerték tehát az [[E/Erőny\|erőny]] (energia) pozitív és negatív előjelű összetevőit, de jól tudták azt is, hogy kerek a föld.  
 
 #### Jankovics Marcell Jelkép-kalendárium...
