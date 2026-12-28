@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tejútanya/","title":"Tejútanya","tags":["Englishtexttranslated"],"created":"2025-10-30T16:48","updated":"2026-03-05T01:38"}
+{"dg-publish":true,"permalink":"/T/Tejútanya/","title":"Tejútanya","tags":["Englishtexttranslated"],"created":"2025-10-30T16:48","updated":"2026-12-28T23:08"}
 ---
 
 
@@ -47,7 +47,7 @@ Falvay Károly folytatja:
 > **Az anyai sötétséget a fiúk, a tűz és a szellemi fény termékenyítik meg, amelyből ők születtek.** Fáklya és fény: termékenyítő szellemi szimbólumok. A katolikus pap mondja az anyai működő elv, a forrás megszentelésének rítusában, amikor a keresztelésnél az égő gyertya belecseppen a vízbe: "A szeplőtelen (anyai) méh forrásából újjászületett teremtmény égi ivadékként merül föl."  
 > A hyeros-gamoson \[szent nász: férfi és nő egyesülésének megszentelt aktusa[^2]\] keresztül a felső és az alsó női elvek fénnyel és tűzzel meggyulladtak és Mária még "igne sacro inflammata" (szent tűzben ége). Fölül és ismét fölül a női elv sötétsége meggyulladt, és tűztől és fénytől megtermékenyült, és éppen akkor, amikor a ragyogó ölelés jelenti a halál házasságát az asszony számára. Ez olyan halál, ami új születésre változik át. A folyamat misztikus nézete, hogy az asszony mindig felismeri a termékenyítő fényt magán belül, mint égi fiút, amit ő szül, és az anya-fiú "[[I/Incest\|vérfertőzés]]e" alakítja a szellemi tapasztalat titkos hátterét. Krisztus szintén Mária vőlegénye – az anyaszentegyház vőlegénye –, akinek az anyja anyaszentegyház marad. A ragyogó fiú születésének ősi anyajogú misztériuma ezért él e szavakban is: "A Szűz szült; a fény nő."  
 
-Jankovics Marcell Jelkép-kalendárium című könyvének 323. oldalán Mária (nem Jézus) szeplőtelen fogantatásáról és ünnepéről (december 8, majd Kisasszony napján születik [[S/Szeptember 8\|szeptember 8]].-án).  
+Jankovics Marcell Jelkép-kalendárium című könyvének 323. oldalán Mária (nem Jézus) szeplőtelen fogantatásáról és ünnepéről (december 8, majd Kisasszony napján születik [[S/Szeptember 8\|szeptember 8]]-án).  
 Ott szerepel egy bibliai idézet, melyet viszont már nem anyjának (Annának), hanem Máriának terhességére vonatkoztatnak, és ha jól tudom, ez a János Jelenéseiből való idézet szolgál a teológusok számára is mint jel, hogy Jézus, a Messiás eljövend:  
 > "És láttaték nagy jel az égben: egy asszony, a ki a napba vala felöltözve és lába alatt vala a hold és az ő fejében tizenkét csillagból korona; A ki terhes vala... és íme vala egy nagy veres sárkány, ... és álla az a sárkány a szülő asszony elé, hogy mikor szül, annak fiát megegye." (Jel 12,1-4).  
 
