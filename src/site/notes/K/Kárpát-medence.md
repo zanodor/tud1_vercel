@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kárpát-medence/","title":"Kárpát-medence","created":"2024-04-28T20:56","updated":"2026-12-19T23:48"}
+{"dg-publish":true,"permalink":"/K/Kárpát-medence/","title":"Kárpát-medence","created":"2024-04-28T20:56","updated":"2026-12-28T22:55"}
 ---
 
 
@@ -36,7 +36,7 @@ Graham Hancock "Fingerprint of the Gods"-ában említi [[C/Charles Hapgood\|Char
 
 #### Berényi László Géza Holisztikus világszemlélet 7000 éve a Kárpát-medencében (a KöR-iS-TeN fraktál)...
 
-...című Ősi Gyökér 2007/1. sz. megjelent cikkében kissé önkényesen gondolja, hogy a [[K/Köristen\|Köristen]] elvnek megfelelően a [[K/Kör\|kör]] a Kárpát névben keresendő (míg Is a Tisza névben és Ten a Duna névben). De amit utána ír, annak nagyon is van szakralitását tekintve értelme:  
+...című, az Ősi Gyökér 2007/1. sz. megjelent cikkében kissé önkényesen gondolja, hogy a [[K/Köristen\|Köristen]] elvnek megfelelően a [[K/Kör\|kör]] a Kárpát névben keresendő (míg Is a Tisza névben és Ten a Duna névben). De amit utána ír, annak nagyon is van szakralitását tekintve értelme:  
 > A Kárpát-medence az elképzelt világgömb alsó fele, míg a Szent [[K/Korona\|Korona]] a felső felének feleltethető meg. Mint látható a kettő összeillik, mi több – ha közös tengelyre fűzzük és eltekintünk a léptékváltástól – kiderül, hogy a kettő egymástól el nem választhatóan EGY!  
 
 ## Kárpát-medence, a földi paradicsom
@@ -55,7 +55,7 @@ Fentebb már volt szó Édenről. Itt most a földi Paradicsomról lesz szó.
 
 Az [alábbi](https://youtu.be/s_gRbDnUPsA) A mindenséggel mérd magad 16/1. című Szántai Lajos előadásban 58:10-nél idézi Freisingi Ottó freisingi püspököt, a német-római császár testvérét (tehát megint csak magyargyűlölő) (1147): "Ez a tartomány ugyanis, amit a régiek Pannóniának neveztek, tudvalevőleg bensejében nagy kiterjedésű síkság van, amelyet jeles folyók és vizek öntöznek. Erdőben fölötte gazdag, telve mindenféle vadakkal, s szépségében éppoly bájos, mint amilyen dús a föld termékenysége. Hogy mintegy az isten paradicsomának, avagy a pompás Egyiptomnak látszik lenni."  
 
-[Ezen](http://www.szer-etet111.hu/index.php/mag-y-arsagom/karpat-medence) oldalon írottakat is lásd. Itt is szerepel Johannes Cuspinianus (1473-1529) Habsburg szolgálatban álló humanista diplomata Magyarország gazdagságáról szóló tudósítása, amely a velencei követ Vincenzo Guidoto-jéhoz hasonló; lásd azt a szöveget [[M/Magyar népről, országról idegenek\|magyar népről, országról idegenek]] címnél.  
+[Ezen](http://www.szer-etet111.hu/index.php/mag-y-arsagom/karpat-medence) oldalon írottakat is lásd. Itt is szerepel Johannes Cuspinianus (1473–1529) Habsburg szolgálatban álló humanista diplomata Magyarország gazdagságáról szóló tudósítása, amely a velencei követ Vincenzo Guidoto-jéhoz hasonló; lásd azt a szöveget [[M/Magyar népről, országról idegenek\|magyar népről, országról idegenek]] címnél.  
 
 ## Kárpát-medence a Talmudban
 
@@ -105,7 +105,7 @@ Akkor vegyük Költő László adatait sorjában. Vázlatosan a kárpát-medence
 > 15\. Kora népvándorlás kori markomann, quad kultúra.  
 > 16\. Kora középkor-népvándorlás kori hun, gót, gepida, longobárd, avar, magyar kultúra.  
 > 17\. A népvándorlás kort záró magyar államalapító kultúra.  
-> 18\. 1000-1303, Árpád-kori, Árpád-házi királyok kori bevándorló kun, román kultúra.  
+> 18\. 1000–1303, Árpád-kori, Árpád-házi királyok kori bevándorló kun, román kultúra.  
 > 19\. Középkor-későközépkori-koraújkori török kultúra
 
 Ide a második és harmadik pont közé tehetőek az alábbiak:  
@@ -237,7 +237,7 @@ Folytatja:
 - A [[T/Tatárlakai napvárta-korong\|tatárlaki lelet]] kormeghatározásával kapcsolatos cáfolatot azóta lásd Götz László írásával ott, a John Dayton féle felfogással szemben támasztott kritikát [[F/Fémművesség\|fémművesség]] címnél. Azaz **vigyázni kell a magyarnak tetsző feltárásokkal, véleményekkel**.   
 
 > H. Würm bizonyította, hogy a Kárpát-medencében a gabonafélék kinemesítése az őscirokból i.e. 6-5000 években már befejeződött. Állítását igazolják a gabona termesztéséhez szükséges szerszámokat előállító kőipartelepek feltárása és kormeghatározása a már említett Tarcal, Tokaj és Csitár határában. A gabona tehát már akkor is tömeg élelmezési termék volt.  
-> A technikai civilizációt forradalmasította a [[K/Kerék\|kerék]] feltalálása. A kerék felhasználásával készült [[K/Kocsi\|kocsi]] is a Kárpát-medencéből származik. A [[S/Szekér\|szekér]] modellek lelőhelyei: Budakalász, Szamosújvár, Novaj, Gyulavarsánd és Herpály. Megjelenési idejük i.e. 2000-1600 között.  
+> A technikai civilizációt forradalmasította a [[K/Kerék\|kerék]] feltalálása. A kerék felhasználásával készült [[K/Kocsi\|kocsi]] is a Kárpát-medencéből származik. A [[S/Szekér\|szekér]] modellek lelőhelyei: Budakalász, Szamosújvár, Novaj, Gyulavarsánd és Herpály. Megjelenési idejük i.e. 2000–1600 között.  
 > A tudomány mindmáig adós a [[C/Csörsz-árok\|Csörsz-árok]] nevű kb. 1600 km hosszú árokrendszer keletkezési idejének és rendeltetésének meghatározásával. A karbantartó munkák elvégzéséhez szabályos távközökben és azonos méretű vermekben elhelyezett bronz anyagú szerszámok a bronzkorból és egy nagy létszámú és jelentős társadalmi szervezettségben élő népről tanúskodnak.  
 > Itt korábban említés történt arról, hogy tankönyveink szerint a Római Légió által birtokba vett [[P/Pannónia\|Pannónia]] területén sztyeppei állapotok uralkodtak. Ezzel szemben Rómának feltehetően Pannónia gabonája és főként bora kellett. A birtokbavétel időtartama is erre enged következtetni, mert Ammianus Marcellinus, valamint Edward Gibbon történészek egybehangzóan azt közölték, hogy a világ akkori legnagyobb hadserege a Római Légió (i.e. 35-től i.sz. 9-ig) összesen 44 évi harc árán tudta csak birtokba venni Pannóniát. Felmerül a kérdés, hogy milyen származású, milyen szervezettségű és milyen létszámú nép tudott ellenállni olyan óriási haderőnek 44 évig? Jelentős kérdés az is, hogyha a halban, vadban gazdag kitűnő katonai védelmet nyújtó Kárpát-medence annyira üres volt, akkor az Európában helyet kereső indogermán népek miért elégedtek meg a jóval szerényebb életlehetőséget és kevesebb védelmet nyújtó északibb területekkel?
 { #260418}
@@ -311,7 +311,7 @@ Erre az időszakra vonatkozóan ...
 > 895-903. között: A Kárpát-medencébe vonuló "keleti és meotisi kárpátiak" (fekete ugorok, ouggorok, türkök, kabarok, madzsarok) egyesülnek a "helyi-kárpáti" népességgel (hun és avar maradványok, vengerek, fehér ugorok, székelyek, nándor és tót töredékek). Birtokukba veszik a Kárpát-medencét, törzsi településeket hozva létre. Csatlakozók egy részét a törzsek közé telepítik.  
 > 903-980. között: A Kárpát-medencében határvédő gyepűrendszert építenek ki. Ezek védelmét a kabarok, a hun időből itt maradt székelyek, a szarmatáknak tartott rutének és más csatlakozó népek látják el. A stratégiai helyeket a kárpátiak vezető törzse uralja, megbízható-zsoldos népességgel. Kárpát-medence uralma megosztottá válik, helyi urak hatalma erősödik, bizánci keresztény segítséggel.  
 > 980-1000. között: A vezérlő türk réteg ereje megrendül. Az irányítás fokozatosan a "helyi-kárpáti" népeket uraló törzs kezébe kerül. A kívül rekedt "északi-kárpáti" csoportok környezetében a bizánci, szláv és bolgár hatás erősödik. "Keleti-kárpáti" népek rusz és besenyő közelségben élnek. "Meotisi-kárpáti" népesség kazár-alán környezetben reked. Ezek egy része északra-keletre vándorol.  
-> 1000-1030. között: A "türkök, kazárok és "fekete ugorok" befolyásának letörésével fokozatosan kialakul a magyar királyság. A Kárpát-medencén kívül rekedt maradvány "északi-kárpáti" népek (vengerek) egy része szláv uralom alá kerül, egy részük (keleti ugor, jugor) a volgai bolgárok és az Urál felé húzódik. A Don-Donyec környéken maradt "keleti-kárpáti" (ugor, mozsar, mescser) népesség megreked kazár és szláv környezetben. A maradvány "meotisi-kárpáti" népesség (déli ugor, madzsar) beszorul a Kubán és Kaukázus környékére, kisebb részük később (a külső támadások elől) Dél-Urál és a Turáni-alföld felé költözik (Urál környékére, és Szibéria irányába: Torgaj-kapu és \[a [[M/Magyar\|magyar]] címhez is betett\] Mugodzsar-hegység irányába).  
+> 1000–1030. között: A "türkök, kazárok és "fekete ugorok" befolyásának letörésével fokozatosan kialakul a magyar királyság. A Kárpát-medencén kívül rekedt maradvány "északi-kárpáti" népek (vengerek) egy része szláv uralom alá kerül, egy részük (keleti ugor, jugor) a volgai bolgárok és az Urál felé húzódik. A Don-Donyec környéken maradt "keleti-kárpáti" (ugor, mozsar, mescser) népesség megreked kazár és szláv környezetben. A maradvány "meotisi-kárpáti" népesség (déli ugor, madzsar) beszorul a Kubán és Kaukázus környékére, kisebb részük később (a külső támadások elől) Dél-Urál és a Turáni-alföld felé költözik (Urál környékére, és Szibéria irányába: Torgaj-kapu és \[a [[M/Magyar\|magyar]] címhez is betett\] Mugodzsar-hegység irányába).  
 >
 > *A Kárpát-medence őslakossága*
 >
@@ -412,7 +412,7 @@ Ilyen alcímmel [[Z/Zsidó#A zsidó igény a Kárpát-medencére\|zsidó]] címn
 
 Drábik János és Kubínyi Tamás szájából is elhangzott, hogy a zsidó származású Zbigniew Brzezinski és Henry Kissinger is megfogalmazta, hogy akié a Kárpát-medence, az a világ ura.  
 Van egy harmadik személy is, akit az [alábbi](https://youtu.be/kCjynxBzEKY) ÁKTV műsorban Kubínyi Tamás megnevez ilyen kontextusban. Miután 1:31:40-nél a zsidó Brzezinskit említi, 1:52:20-nál Sir Moses Montefiore kapcsán hozza fel, hogy a zsidóknak a Kárpát-medence megszerzése milyen fontosságú. ([[Z/Zsidó#Zsidó igény a Kárpát-medencére\|Zsidó igény a Kárpát-medencére]] cím/alcímnél lásd többet.)  
-[Ezen](http://www.magtudin.org/Ahogyan_Vilag_Velekedik_a_Magyarokrol1.pdf) oldalon mástól is elhangzik. II. MURAD szultán (1404-1451) kijelentette:  
+[Ezen](http://www.magtudin.org/Ahogyan_Vilag_Velekedik_a_Magyarokrol1.pdf) oldalon mástól is elhangzik. II. MURAD szultán (1404–1451) kijelentette:  
 > "Aki elfoglalja Magyarországot, az ura az egész világnak."  
 
 [Ezen](https://web.archive.org/web/20200114064938/http://magyarmegmaradasert.hu/kiletunk/harcaink/item/2608-k%C3%A1rp%C3%A1t-medence-f%C3%B6ldi-paradicsomkert-1-v%C3%A1ltozat) oldalról érdemes tájékozódni, mi is az, ami a Kárpát-medencét földi paradicsommá teszi és ami miatt kell a zsidóknak.   
@@ -420,7 +420,7 @@ Az [alábbi](https://www.youtube.com/watch?v=cz77fr0ewdM) Ne Legyen Áldozatos b
 "Így siettetve lesz a jövendő, hogy a magyar föld idegen országok technika provinciájává váljék. Pedig nekünk erre törekednünk kell. Csak így leend az, hogy a folytonos szegényülésben, mi és utódaink bővebb és könnyebb alkalmat nyerünk excellentiátok megtört és fogyott fajában nemzetietlen pénzaristokratiát alapítani meg. \[...\] Nekünk törni, nyomni, eltapodni kell minden csirázó versenyt és vetélyt, elzárni, betemetni minden felfakadó forrást, mely a pénzt, hatalmunk eszközeit, a nemességhez szivárogtatná s új uralgást adna kezébe."  
 15:12-nél Pap Gábor még elmondja, hogy a 16. század második feléből is tudott volna idézni, Bornemissza Péter Ördögi kísértetekjéből vagy Postillákjából (prédikációs gyűjtemények): ugyanezek a jelenségek jönnek elő.  
 [[Z/Zsidó\|Zsidó]] címnél Kubínyi Tamás más hasonló adatait lásd még.  
-Joó Dénes Magyarország helye és szerepe az új Európában című Ősi Gyökér 2005/2. sz. megjelent, de még 2001-ben írott cikkében is olyan geopolitikai tényezőkről beszél, amely arról szól, hogy \[az általa el sem képzelhető izraeli-zsidó vezetésű\] Kárpát-medence lesz/lenne az új globális világ központja. Egyrészt szól arról, hogy a K-m. négy vallási-etnikai régió találkozási pontján helyezkedik el (1. az észak-nyugati protestáns, germán eredetű, 2. a dél-nyugati katolikus, latin eredetű, 3. az észak-keleti ortodox, szláv eredetű, valamint 4. a dél-keleti muszlim, arab-török eredetű népek között helyezkedik el). Tehát nem egy ütközőpont, hanem inkább egy "tárgyalóasztal" szerepét kellene betöltenie a Kárpát-medencének. Amit innentől ír, érdektelen. Azt hittem, váteszi képességeket csillant meg (akár Csurka István írásaiból merítve), de nem.  
+Joó Dénes Magyarország helye és szerepe az új Európában című, az Ősi Gyökér 2005/2. sz. megjelent, de még 2001-ben írott cikkében is olyan geopolitikai tényezőkről beszél, amely arról szól, hogy \[az általa el sem képzelhető izraeli-zsidó vezetésű\] Kárpát-medence lesz/lenne az új globális világ központja. Egyrészt szól arról, hogy a K-m. négy vallási-etnikai régió találkozási pontján helyezkedik el (1. az észak-nyugati protestáns, germán eredetű, 2. a dél-nyugati katolikus, latin eredetű, 3. az észak-keleti ortodox, szláv eredetű, valamint 4. a dél-keleti muszlim, arab-török eredetű népek között helyezkedik el). Tehát nem egy ütközőpont, hanem inkább egy "tárgyalóasztal" szerepét kellene betöltenie a Kárpát-medencének. Amit innentől ír, érdektelen. Azt hittem, váteszi képességeket csillant meg (akár Csurka István írásaiból merítve), de nem.  
 
 ## Kárpát-medence és a csillagos ég párhuzamai
 
@@ -438,7 +438,7 @@ Hasonló (nem tudom mire vélhető) adatot találunk ...
 #### Simon Endre Mu és egyéb elsüllyedt földrészek...
 
 ...című az Ősi Gyökér 2009/1. sz. megjelent cikkében:  
-> Az ausztráliai Sydney-ben működő Dr. Alphons Tchetchin asztrofizikus és asszisztense Dr. Jokenak sikerült egy modern elektronmikroszkóp segítségével a "Kos" csillagképben levő "Lirpa" ködben – mely ködkép tudvalevőleg higany gőzökből áll –, a "Föld" tükörképét megtalálniuk. Ezekről több fényképfelvételt készítettek és azokat pontosan kiértékelték 1940-1950 között. Mivel a Lipra köd a Földtől 80 millió fényévnyire van, így a Tchetchin által felvett képek a Föld 160 millió év előtti képét mutatták. Ezen fényképekről, bennünket érdeklő két adat olvasható le:  
+> Az ausztráliai Sydney-ben működő Dr. Alphons Tchetchin asztrofizikus és asszisztense Dr. Jokenak sikerült egy modern elektronmikroszkóp segítségével a "Kos" csillagképben levő "Lirpa" ködben – mely ködkép tudvalevőleg higany gőzökből áll –, a "Föld" tükörképét megtalálniuk. Ezekről több fényképfelvételt készítettek és azokat pontosan kiértékelték 1940–1950 között. Mivel a Lipra köd a Földtől 80 millió fényévnyire van, így a Tchetchin által felvett képek a Föld 160 millió év előtti képét mutatták. Ezen fényképekről, bennünket érdeklő két adat olvasható le:  
 > a.) A képen pontosan megtalálható a Föld, rajta a kontinensek és szigetek körvonalai, különösen pedig Atlantis két nagy szigete.  
 > b.) De pontosan megállapítható az is, hogy a Földnek ekkor még két Holdja volt.  
 
