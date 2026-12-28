@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kalpa/","title":"Kalpa","tags":["Englishtexttranslated"],"created":"2023-10-19T02:45","updated":"2026-12-20T00:49"}
+{"dg-publish":true,"permalink":"/K/Kalpa/","title":"Kalpa","tags":["Englishtexttranslated"],"created":"2023-10-19T02:45","updated":"2026-12-28T23:16"}
 ---
 
 
@@ -19,7 +19,7 @@ Felbontható Kal-Pa tagokra, ahogy [[S/Scalp\|scalp]] szónál is megtettük. A 
 
 #### Győriné Luca Ágnes Az őskutatás értelme és célja...
 
-...című Ősi Gyökér 2006/3. sz. megjelent cikkében szóba hozza e témát:  
+...című, az Ősi Gyökér 2006/3. sz. megjelent cikkében szóba hozza e témát:  
 > Megvizsgálva VÍZ szavunkat, mond nekünk valami nagyon lényegeset: VÍZ=VISZ=SZÍV, a víz viszi az információt, és hozza, szívja, ahogyan a szív pumpálja a vért, kilöki és magába szívja a szervezet kétharmadát alkotó vizét, mint ahogyan az Univerzum kitágul és összehúzódik, születik és elmúlik a FÉNY-ből, a GYÚJTÓPONT-ból IDŐvel megnyilvánul, majd a GYŰJTŐPONT-ba IDŐvel visszahúzódik a FÉNY-be.  
 
 Joscelyn Godwin Arktos The Polar Myth című könyvének 150. és 156. oldalán szerepeltek idevonatkozó írások.  
