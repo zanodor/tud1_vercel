@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/O/Ökörhajcsár csillagkép/","title":"Ökörhajcsár csillagkép","created":"2023-10-13T12:48","updated":"2026-03-05T01:50"}
+{"dg-publish":true,"permalink":"/O/Ökörhajcsár csillagkép/","title":"Ökörhajcsár csillagkép","created":"2023-10-13T12:48","updated":"2026-12-28T23:15"}
 ---
 
 
@@ -13,7 +13,7 @@ A Huszárik László Denderai csillagképek, hónapok és mítoszok című a Zü
 
 #### Gyárfás Ágnes Három óriás és az öreg király – a nyári égbolt híres férfi-csillagképei...  
 
-...című Ősi Gyökér 2006/2. sz. megjelent cikkében a Bootes-t Bojtárnak mondja. [[M/Molnár Ferkó mese\|Molnár Ferkó mese]] címnél és [[O/Orion övcsillagai\|Orion övcsillagai]] címnél írottak után térünk ide. (Onnan való a mellékelt kép is.)  
+...című, az Ősi Gyökér 2006/2. sz. megjelent cikkében a Bootes-t Bojtárnak mondja. [[M/Molnár Ferkó mese\|Molnár Ferkó mese]] címnél és [[O/Orion övcsillagai\|Orion övcsillagai]] címnél írottak után térünk ide. (Onnan való a mellékelt kép is.)  
 ![assets/Ökörhajcsárcsillagkep_image1.png|fix_dark fix_light|840](/img/user/O/assets/%C3%96k%C3%B6rhajcs%C3%A1rcsillagkep_image1.png)  
 Gyárfás Ágnes sorai:  
 > Cornelius (i.m. 27. old.) nyári égtérképén július 1-től – aug. 15-ig szemlélhetjük a nyári ég tarka abroszát. A Zodiákussal körülvett szép kerek udvaron három táncoló férfi csillagkép tűnik a szemünkbe: a Bojtár (Boötes), a Herkó-páter (Herkules) és a Kígyógyító (a Kígyóemelő Ophiuchus). A korábbi időszak egén e három csillagkép bevonulóban van (május 1-től – július 1-ig), éppen úgy, mint ahogy a tükrös képe feltünteti. Táncolva közelednek.  
