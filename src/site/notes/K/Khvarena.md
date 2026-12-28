@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Khvarena/","title":"Khvarena","tags":["containscallouts"],"created":"2023-10-26T05:30","updated":"2026-12-20T00:40"}
+{"dg-publish":true,"permalink":"/K/Khvarena/","title":"Khvarena","tags":["containscallouts"],"created":"2023-10-26T05:30","updated":"2026-12-28T23:14"}
 ---
 
 
@@ -9,7 +9,7 @@ A [[Z/Zend Aveszta\|Zend Aveszta]] és [[S/Shahnameh\|Shahnameh]] "Szent Koroná
 
 Komlóssy Zsuzsanna Nyitva látom mennyország ajtaját című az Ősi Gyökér 2019-20/1-4. sz. megjelent cikkében szól arról, hogy a királyság és nálunk a Szent korona (eszméje és tárgya) égi/angyali közvetítéssel szállt le közénk. Teljesen hasonló az itt taglalt témákhoz. Lásd [[E/Etana-eposz\|Etana-eposz]] és [[K/Korona\|korona]] címnél, külön alcímnél.  
 [[M/Madár#Madaras koronák\|Madaras koronák]] cím/alcímnél is volt szó arról, hogy az isteni eredetű királyság az égből szállt alá.  
-Karcagi Oláh Imre Külföldi és magyar írók a magyar mitológiáról című Ősi Gyökér 2005/2. sz. megjelent (és Oláh Imre Ősi jelképiség c. az Ősi Gyökér 2011/4. sz. megjelent) cikkében bőven jellemzi a khvarenát. Más adatát lásd [[K/Király#Napkirály, szakrális király\|Napkirály, szakrális király]] cím/alcímnél.  
+Karcagi Oláh Imre Külföldi és magyar írók a magyar mitológiáról című, az Ősi Gyökér 2005/2. sz. megjelent (és Oláh Imre Ősi jelképiség c. az Ősi Gyökér 2011/4. sz. megjelent) cikkében bőven jellemzi a khvarenát. Más adatát lásd [[K/Király#Napkirály, szakrális király\|Napkirály, szakrális király]] cím/alcímnél.  
 
 #### Jankovics Marcell A Nap könyve...
 
