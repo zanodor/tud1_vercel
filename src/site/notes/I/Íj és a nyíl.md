@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/I/Íj és a nyíl/","title":"Íj és a nyíl","tags":["Englishtexttranslated","containstransclusions"],"created":"2023-10-30T08:39","updated":"2026-12-19T23:47"}
+{"dg-publish":true,"permalink":"/I/Íj és a nyíl/","title":"Íj és a nyíl","tags":["Englishtexttranslated","containstransclusions"],"created":"2023-10-30T08:39","updated":"2026-12-28T22:54"}
 ---
 
 
@@ -324,7 +324,7 @@ A Szimbólumtár adata:
 > • A Bibliában az Úr haragját, bosszúját jelzi: "Kilövöm rájuk minden nyilam. Éhséggel rakott csűr lesz majd az íj" (MTörv 32,23-24). A "nappal repülő nyilak" az égető sugarak (Zsolt 91,5). A profetálás erejére utal Izajásnál: "Mint a hegyes nyíl, olyanná tett" (Iz 49,2). Az Apokalipszis első lovasának kezében a pusztulást jelenti (Jel 6,2) (Apokalipszis lovasai). Pál apostol a gonosz tüzes nyilát említi, amelyet a hit pajzsával lehet elhárítani (Ef 6,16).  
 > • Dante Isteni Színjátékában a világegyetem rendjének középpontja Isten: "a jelzett Rendnek célja s orma", s mindenfelé "áramlik: az Ij erejével röpítve, melynek / minden vesszője megpihen a Jelben" (Paradicsom, I. 125-126).  
 > • A keresztény ikonográfiában a nyíllal megkínzott, kivégzett mártírok attribútuma, például Szt. Orsolya, Szt. Sebestyén (Hans Memling: Szent Orsolya vértanúsága, Szent Orsolya ereklyetartó szekrény egyik táblája, 1489, Brugge, Sint Jans-hospitaal; Mantegna: Szent Sebestyén, 1480, Párizs, Louvre), valamint a vadászat során véletlenül eltalált Szt. Egyed ábrázolásain látható.  
-> A nagy középkori járványok idején a gyorsan terjedő betegségek, elsősorban a pestis jelképévé vált, ezért Szt. Sebestyénhez, majd a XVII. sz.-tól Szt. Rókushoz és Borromei Szt. Károlyhoz imádkoztak gyógyulásért. Az antik 'szerelem' jelentéssel összefüggésben az Isten iránti szeretet szimbólumaként a nyíllal átlőtt lángoló szív Szt. Ágoston és Avilai Szt. Teréz attribútuma (Bernini: Szent Teréz extázisa, 1647-1652, Róma, Sta Maria della Vittoria).  
+> A nagy középkori járványok idején a gyorsan terjedő betegségek, elsősorban a pestis jelképévé vált, ezért Szt. Sebestyénhez, majd a XVII. sz.-tól Szt. Rókushoz és Borromei Szt. Károlyhoz imádkoztak gyógyulásért. Az antik 'szerelem' jelentéssel összefüggésben az Isten iránti szeretet szimbólumaként a nyíllal átlőtt lángoló szív Szt. Ágoston és Avilai Szt. Teréz attribútuma (Bernini: Szent Teréz extázisa, 1647–1652, Róma, Sta Maria della Vittoria).  
 > • Az európai mitologikus tárgyú művészetben Artemiszt, a vadászat istennőjét gyakran ábrázolják íjjal és nyílvesszőkkel (Fontainebleau-i iskola: Diana vadászaton, 1550 k., Párizs, Louvre). Erósz/Amor íja és nyílvesszői a szerelem sebet ejtő és mindent legyőző hatalmát jelképezik, ennek megfelelően a szerelmi költészet gyakori toposza: "áldottak \[...\] az íj s a nyíl, melyektől sebet szereztem" (Petrarca: Áldott a nap); "Vagy te egészséges, én peniglen sebes / szerelem nyila miát" (Balassi: Altera inventio: Az fülemülének szól). Erósz ábrázolásain jellegzetes attribútum az íj és a nyílvessző (Botticelli: Tavasz \[Primavera\], 1485 k., Firenze, Uffizi; Caravaggio: A diadalmas Amor, 1603, Berlin, Staatliche Museen).  
 > • A korai középkorban a rablóhadjáratot szervező nomád népek – köztük a honfoglalás kori, majd a X. sz.-i kalandozó magyarok – lovas-nyilazó harcmodora a kegyetlen pusztítást jelentette, amelyet a nyíl és íj biblikus példái révén Isten büntetéseként is értelmeztek. A tatárjárásra utalva ebben az értelemben szerepel Kölcsey Hymnusában is: *"Most rabló mongol nyilát / Zúgattad felettünk."* A magyar hagyományban Hunor és Magyar fegyvere, a Csodaszarvas-monda ábrázolásain jellegzetes attribútumuk.  
 
@@ -427,7 +427,7 @@ A fentebb már egy adattal jelentkező Morris Silver Talking Ancient Mythology c
 
 #### Molnár V. József Bak – Karácsony hava, Boldogasszony hava...
 
-...című Ősi Gyökér 2006/4. sz. megjelenő cikkében az egyik leghíresebb ókeresztény vértanú, Sebestyén kapcsán írja:  
+...című, az Ősi Gyökér 2006/4. sz. megjelenő cikkében az egyik leghíresebb ókeresztény vértanú, Sebestyén kapcsán írja:  
 > Császári testőrparancsnok volt, akit elszánt keresztény hitvallása miatt lenyilaztak, majd miután sebeiből felépült és szolgálatra jelentkezett, halálra botozták. A betegséget és a halált az archaikus hitvilág mind a görögöknél, mind az ószövetségi zsidóságnál a nyíl művének \[v.ö. [[I/Íz\|íz]] > szanszkrit `ishu`\] tulajdonította. A pestis nyila ellen már a VII. században Sebestyén oltalmát kérik a hívek.  
 
 ## Ainu témák
