@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Balog/","title":"Balog","tags":["Englishtexttranslated","containstransclusions"],"created":"2024-10-23T20:07","updated":"2026-12-19T23:57"}
+{"dg-publish":true,"permalink":"/B/Balog/","title":"Balog","tags":["Englishtexttranslated","containstransclusions"],"created":"2024-10-23T20:07","updated":"2026-12-28T23:01"}
 ---
 
 
@@ -28,7 +28,7 @@ Aztán eszembe jutott, nem-e a Balog név kereshető black és a vlach ([[O/Olá
 Balog Zoltán Árpád nevű cikkíró az [alábbi](https://web.archive.org/web/20181125193004/http://www.matrozvar.hu/Balogeredete.pdf) oldalon arra a következésre jutott, hogy ha a hátterében nem a balkezesség van, akkor a jellemzett személy járására vonatkozott és azt jelentette, hogy az illető a bal lábára sántít, biceg.  
 Ha csak ennyit írt volna, már akkor is arra gondoltam volna, hogy igen: **a bal oldal a vak, fekete, fene oldala az életkörnek** és ezzel legalább a [[B/Black\|black]] etimológiáját ki tudtam volna pipálni. De hogy a blak/vallach/vlach/oláh (és olasz, valamint walesi) népek is efféle ominózus-fekete jelzőt viselnének népük neveként? Aligha. Azaz a válasz a kérdésünkre kissé összetettebb.  
 
-[Ezen](http://members.chello.at/heinz.pohl/Ortsnamen_E.pdf) szláv toponimákat német nyelvűre cserélést taglaló tanulmányban amikor megláttam egy szlovén folyónevet németre fordítva...  
+Amikor [ezen](https://web.archive.org/web/20240528001556/http://members.chello.at/heinz.pohl/Ortsnamen_E.pdf) szláv toponimákat német nyelvűre cserélést taglaló tanulmányban megláttam egy szlovén folyónevet németre fordítva...  
 - Slovenian Bela – German Vellach (Velach 'white river')
 
 ...akkor ötlött fel (annak figyelembevételével, hogy vajon hogy került a -ch végződés oda a német szóba?), hogy a magyarosított [[O/Oláh\|oláh]] [[O/O\|o]] hangja valóban eredetileg B/P lehetett, ahol a kiinduló [[B/Balog\|Balog]]-**Orion** mivel **az évet ketté osztó ponton van**, lehet fehér és fekete értelemmel társított.  
