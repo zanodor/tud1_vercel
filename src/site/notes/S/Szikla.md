@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szikla/","title":"Szikla","tags":["Englishtexttranslated"],"created":"2023-10-29T05:00","updated":"2026-03-05T01:41"}
+{"dg-publish":true,"permalink":"/S/Szikla/","title":"Szikla","tags":["Englishtexttranslated"],"created":"2023-10-29T05:00","updated":"2026-12-28T23:10"}
 ---
 
 
@@ -10,7 +10,7 @@ Szik-La a Nap Helye. Azért neveztetett így, mert eleink az egyes kijelölt szi
 #### Várkonyi Nándor Sziriat oszlopai...
 
 ...című könyvében írja, hogy az eszkimók és az indiánok is használták, de még a görögök is:  
-> Ilyen természetes [[M/Menhir\|menhir]]eket használtak a görögök még műveltségük fénykorában is, mind a csillagászok, mind a nép. Ernst Curtius ír erről: "Az ión természetbölcselk az Archipelagosz szigetein felhasználták a földfelület alakulásait csillagászati megfigyeléseikre; elssorban a Nap útjának tanulmányozására. Leszbosz szigetén Methümnaia lakóinak a magas Lepetümnosz szolgált erre a célra, Tenedosz lakóinak pedig az Ida hegység; az előbbi helyen Kleosztratosz, az utóbbin Matiszkétasz végzett így csillagászati megfigyeléseket. Athénban különösen jó szolgálatokat tett a meredek Lükabettosz; ugyanis nyári napfordulókor a Nap éppen abból a szögletből emelkedett fel, melyet a Lükabettosz éles pereme alkot a Brilesszosz alatta fekv hegyvonulatával. Az attikai tájnak ez a különlegessége vonzotta Athénba Phaeinoszt, hogy Kisázsiában kezdett megfigyeléseit a napforduló pontos meghatározásával kapcsolatban a Lükabettosz segítségével tökéletesítse." (Griechische Geschichte, 1-3. Bd., 1887-1888.)  
+> Ilyen természetes [[M/Menhir\|menhir]]eket használtak a görögök még műveltségük fénykorában is, mind a csillagászok, mind a nép. Ernst Curtius ír erről: "Az ión természetbölcselk az Archipelagosz szigetein felhasználták a földfelület alakulásait csillagászati megfigyeléseikre; elssorban a Nap útjának tanulmányozására. Leszbosz szigetén Methümnaia lakóinak a magas Lepetümnosz szolgált erre a célra, Tenedosz lakóinak pedig az Ida hegység; az előbbi helyen Kleosztratosz, az utóbbin Matiszkétasz végzett így csillagászati megfigyeléseket. Athénban különösen jó szolgálatokat tett a meredek Lükabettosz; ugyanis nyári napfordulókor a Nap éppen abból a szögletből emelkedett fel, melyet a Lükabettosz éles pereme alkot a Brilesszosz alatta fekv hegyvonulatával. Az attikai tájnak ez a különlegessége vonzotta Athénba Phaeinoszt, hogy Kisázsiában kezdett megfigyeléseit a napforduló pontos meghatározásával kapcsolatban a Lükabettosz segítségével tökéletesítse." (Griechische Geschichte, 1-3. Bd., 1887–1888.)  
 
 A [[K/Kufu\|Kufu]] piramis is lényegében egy ilyen szikla, csak sokkal "többet tud."  
 
