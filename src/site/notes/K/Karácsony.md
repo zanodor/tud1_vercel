@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Karácsony/","title":"Karácsony","tags":["Englishtexttranslated"],"created":"2024-12-18T07:41","updated":"2026-12-19T23:49"}
+{"dg-publish":true,"permalink":"/K/Karácsony/","title":"Karácsony","tags":["Englishtexttranslated"],"created":"2024-12-18T07:41","updated":"2026-12-28T22:55"}
 ---
 
 
@@ -28,7 +28,7 @@ Kar-Á-Csony felbontásban A Magasságos Nap Köre vagy hasonló értelmű lehet
 
 Viszont a [[P/Pogány\|pogány]] címnél és másutt írottak alapján is a szóvégi An és lágyított változatai mindig eget, azazhogy (Falvay könyvében írottak szerint) az éji eget, mennyet jelentik, így Kar-Ács-Ony kell hogy a helyes felbontás legyen. [[K/Kalács\|Kalács]] és [[K/Kalász\|kalász]] címnél írottakat figyelembe véve Kar-Ász-Ony Kör-Isten-Anya/Éganya nevét adná vissza, semmi egyebet.  
 Legutóbb [[A/Asszony\|asszony]] címnél (miután megállapítottuk helyes értelmezését) pedig azt is kimondtuk, hogy mivel [[N/Nagyboldogasszony\|Nagyboldogasszony]]ra utal, a Nap szülőjére (akár Boldogasszony státuszában), ezért Karácsony egy másik olvasata lehet Kar-Asszony, Kor-Asszony, Kör-Asszony.  
-Tomory Zsuzsa Istenes magyar emlékeink 1. rész című Ősi Gyökér 2005/1. sz. megjelent cikkében maga is használja a **Korasszony** kifejezést[^2]. (A lábjegyzetes szövegben más is érdekes.)  
+Tomory Zsuzsa Istenes magyar emlékeink 1. rész című, az Ősi Gyökér 2005/1. sz. megjelent cikkében maga is használja a **Korasszony** kifejezést[^2]. (A lábjegyzetes szövegben más is érdekes.)  
 De persze egy ilyen fontos névben több értelmezés is adódik; a magyar szóalkotó észjárás ezt diktálja (szándékosan több értelmet építettek bele (lásd [[K/Khors\|Khors]] címet arról, hogy a Tejútanya és a téli napfordulón általa szült Napfiú neve is lehet azonos).  
 Az is lehetséges, hogy a [[K/Kérész\|kérész]] címnél írottak alapján a név Kár/Kér-Asszony, azaz Tündér-Asszony (Szépasszony?) értelmű, viszont az nem a Nap szülésével foglalatoskodik, hanem még a halálán "ügyködik."  
 
@@ -148,7 +148,7 @@ Hasonlókról szól [[G/Grandpierre Atilla\|Grandpierre Atilla]] Karácsonyról 
 Írja másutt, hogy a bolgárban (is) létezik egy, a magyar "karácsony" szóval rokon "**kracsún**" szó, amely egyes vidékeken június 21-re, másokon a téli napfordulóra esik \[azaz itt már ők a napforduló jelentéssel számoltak csak\].  
 A románok `kracsun` szavukat viszont nem a szlávból, hanem a latinból, a `creatio` szóból eredeztetik. Az ott, [[C/Create\|create]] címnél írottak alapján felvetődik egyrészt, hogy a görög `kriein` = felken igét [[K/Keresztel\|keresztel]] szavunkhoz kell kötni, míg az is, hogy okunk lehet a [[K/Keresztény\|keresztény]] és karácsony szavakat egymás hangalaki hasonlósága alapján is vizsgálni. Aztán közben más is bekerült oda:  
 Az [alábbi](https://www.youtube.com/watch?v=l8HXhN1N9YE) Atilla akták 3. rész című ÁKA előadásban Kubínyi Tamás 1:23:48-nál szól arról, hogy nem egyértelmű, hogy az általa itt tévesen latinnak mondott creation (a latin csak creatio -n nélkül) vagy a karácsony szó volt előbb illetve az átadó. Nos, a helyzet az, hogy a latin egy magyarra (is) épülő műnyelv. Ami pedig a karácsony szavunkat illeti, okoskodó románok a Quora oldalon természetesen a latinból (a fentebb is említett román úton!) kölcsönzöttnek vélik és azzal érvelnek (arra a magyar ember által feltett kérdésre, hogy a teremtés nem a karácsonyi ünnepkörre vonatkozik), hogy Jézus teremtése akkor történt. Nos, valóban, Jézus, csillagászati értelemben akkor születik, de arra a latin szava `nasci`. A teremtő folyamat a nemzés folyamata, tehát ha úgy gondolkodott a latin, mint a románok, akkor mellélőttek. Az már csak bónusz, hogy a román `kracsun` a bolgár azonos szó átvétele, de ezeknek a keleti múlt nem kell, mert Erdélyt a nyugattól kapták, oda kell csaholni.  
-Az igen furcsa, hogy a CzF szótár csak annyit tudott mondani, hogy a latin `incarnatio`, `carnatio` = megtestesülés szóból képezettnek látszik karácsony szavunk. [[C/Create\|Create]] címnél is szerepelt Tomory Zsuzsa Istenes magyar emlékeink II. rész című Ősi Gyökér 2005/2. sz. megjelent cikkének passzusa:  
+Az igen furcsa, hogy a CzF szótár csak annyit tudott mondani, hogy a latin `incarnatio`, `carnatio` = megtestesülés szóból képezettnek látszik karácsony szavunk. [[C/Create\|Create]] címnél is szerepelt Tomory Zsuzsa Istenes magyar emlékeink II. rész című, az Ősi Gyökér 2005/2. sz. megjelent cikkének passzusa:  
 > A táltost a későbbi korok sámánjától hatalmas, teremtő tudása különbözteti meg. Hanyatló századainkban az ő áldozatos, meg nem alkuvó munkájuk és bölcsességük őrizte meg számunkra ősi hitünk ősi Karácsonyát, a csillagokban megírt Élet megújuló csodáját, s e tudás nyelvünk, s a teremtés szerves része.  
 
 A teremt és a karácsony fogalmának összefüggése magyarázható mondanivalójával.  
@@ -226,7 +226,7 @@ https://hu.m.wikipedia.org/wiki/Kharaton
 
 #### Tomory Zsuzsa Istenes magyar emlékeink 1. rész...
 
-...című Ősi Gyökér 2005/1. sz. megjelent cikkében írja:  
+...című, az Ősi Gyökér 2005/1. sz. megjelent cikkében írja:  
 > Karácsony szavunk régen, a keresztény korszak előtt is létezett már. A teremtés mába vezető ívén két évszámot hangsúlyoz népi emlékezetünk. Ősi népi imádságainkban megőrzött "...Ötezer telt, ötezer múlt..." időrögzítés a sumír pantheonban feldarabolt [[E/Egy\|egy]] Isten nyelvi és eszmei hanyatlásának idejét idézi, s az ezzel bekövetkező nyelvi egység romlását is.  
 > \[...\]  
 > Kodály Zoltán szerint napjainkban a legmagyarabb vidék Erdély, s a Magyarországon csak töredékeiben feltalálható karácsonyi néphagyományok – gyűjtései idején – még teljes egészükben éltek Erdélyben. Néprajzosaink bár betlehemezéseinket a nyugati bábjátékok folytatásának tartják, mégis csodálkozva állapítják meg, hogy minél jobban távolodunk a nyugati országhatártól, annál inkább terebélyesedik a karácsonyi hagyománykör, s mélyül az eszmei tatalom. Ennek dacára nem jutottak el azon felismeréshez, hogy hagyományaink nyugativá korcsosult maradványai a nyugati keresztény egyházak körül fellelhető bábjátékok éppen úgy, mint Csodaszarvas hagyományunk értelemvesztett töredéke a nyugati, mélyebb értelem nélküli karácsonyfa ünnepelés, vagy Hubertus monda. Az ősi Karácsony – napszületés – az új élet – új év valamikori egy voltát bizonyítják népszokásaink, imáink.  
@@ -257,7 +257,7 @@ Magyar Adorján Csodaszarvasában írja, hogy Karácsony, vagyis a Gyermekszüle
 A szarvas és kerecsen, más nevén turul témáját lásd Kubínyi Tamás által is boncolgatva [[T/Turul#Turul és Csudaszarvas\|Turul és Csudaszarvas]] cím/alcímnél.  
 
 A Szittyakürt folyóirat 2005. november-decemberi számában Kindler László Mit ünneplünk Karácsonykor című cikkecskéje is ide tehető lett volna.  
-Molnár V. József Bak – Karácsony hava, Boldogasszony hava című Ősi Gyökér 2006/4. sz. megjelenő cikkében sok néprajzi adatot oszt meg karácsonyról.  
+Molnár V. József Bak – Karácsony hava, Boldogasszony hava című, az Ősi Gyökér 2006/4. sz. megjelenő cikkében sok néprajzi adatot oszt meg karácsonyról.  
 
 Karácsonyi étel Lengyelországban a kutya, más nevén [[K/Kutia\|kutia]].  
 Ahogy a lengyel-ukrán [[K/Kutia\|kutia]] (és meglepő módon az ezzel nevében is azonos szicíliai [[C/Cuccia\|cuccia]]) név is a [[K/Kutya\|kutya]] névre vezethető vissza, úgy az ezen karácsonyi ünnepi étel (görög eredetre visszavezetett) bolgár `koleva` és román `coliva` nevei is a (Nagy) Kutyát jelentő Kal-Eb ([[K/Kalb\|kalb]]) vázra vihetők vissza. Megdöbbentő, hogy a Szíriusz (mindkét) Kutya neve így fennmaradt. Minden továbbit, [[L/Luca\|Luca]] nap kapcsán is lásd [[K/Kutia\|kutia]], ahol az angol Quorára írt cikk(re utalás) is szerepelt.  
@@ -373,7 +373,7 @@ Richard H. Allen könyvéből kiderül, hogy az akkádban `hid` = folyó (a Teju
 [http://grandpierre.hu/site/2013/11/karacsony-es-vonzas-torvenye-oshagyomanyunk-teljesebb-megvilagitasban/](https://web.archive.org/web/20241107160002/http://grandpierre.hu/site/2013/11/karacsony-es-vonzas-torvenye-oshagyomanyunk-teljesebb-megvilagitasban/)  
 
 [^18]: Lábjegyzet:  
-Gyárfás Ágnes a Fordulat – Hitvilág, mítoszok, legendák című PDF 53. oldalától szereplő Lugal Geme nagy Urasszony ki Mada című írásában is kitér arra, miért fontos a január 1.-i dátum:  
+Gyárfás Ágnes a Fordulat – Hitvilág, mítoszok, legendák című PDF 53. oldalától szereplő Lugal Geme nagy Urasszony ki Mada című írásában is kitér arra, miért fontos a január 1-i dátum:  
 A másik nyilas, az Orion, a fiatal király a téridő reprezentánsa. Erdei tündér felesége a legszebb csillag, a Szíriusz, sorsszerűen együtt él vele, később vonul fel mellé az égboltozat közepére 10 nappal, január elsején. \[Itt lenne jó tudni azt is, hogy az északi sarkon hol van ilyenkor Szíriusz.\]  
 
 [^19]: Lábjegyzet:  
