@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/God/","title":"God","tags":["containstransclusions","Englishtexttranslated","containscallouts"],"created":"2026-03-23T23:27","updated":"2026-12-19T23:49"}
+{"dg-publish":true,"permalink":"/G/God/","title":"God","tags":["containstransclusions","Englishtexttranslated","containscallouts"],"created":"2026-03-23T23:27","updated":"2026-12-28T22:55"}
 ---
 
 
@@ -407,7 +407,7 @@ Ez a had a [[H/Ház\|ház]]/[[H/HAS\|has]] szavak párja, melyekről volt már s
 Vegyük észre, mennyi hasonló szó van:  
 A sumér `kud` = klán, `gud` = ház, család szavak is tökéletesen ide illenek. (Lásd még [[N/Nép#Nép és más rokon jelentésű idegen szavak\|nép]] címnél.)  
 
-Antal István Tündéres, derengő című Ősi Gyökér 2005/4. sz. megjelent cikkében említi a hadat és Hattyú csillagképet és tündéreket [[N/Nép#Nép és nemzet\|nép és nemzet]] cím/alcímnél.  
+Antal István Tündéres, derengő című, az Ősi Gyökér 2005/4. sz. megjelent cikkében említi a hadat és Hattyú csillagképet és tündéreket [[N/Nép#Nép és nemzet\|nép és nemzet]] cím/alcímnél.  
 
 ###### 2
 
