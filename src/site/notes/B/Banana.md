@@ -1,12 +1,12 @@
 ---
-{"dg-publish":true,"permalink":"/B/Banana/","title":"Banana","tags":["Englishtexttranslated"],"created":"2023-10-31T02:55","updated":"2025-10-10T21:56"}
+{"dg-publish":true,"permalink":"/B/Banana/","title":"Banana","tags":["Englishtexttranslated"],"created":"2023-10-31T02:55","updated":"2026-12-28T23:15"}
 ---
 
 
 # Banana
 
 Banán. A nagy tömegtáplálékok közül legérdekesebb a banán. Talán az összes közt ez tartja el a legtöbb embert a Föld kerekén; nemcsak kenyeret és számtalan változatban készíthető ételt ad, hanem erjesztett italt is, levelét, ágait, rostját, belét utolsó morzsáig feldolgozzák, hasznosítják. Élelmet, italt, ruhát, szerszámot, építőanyagot ad a fa, mindent, ami az élet fenntartásához szükséges: meg lehet élni belőle.  
-Garcilaso de la Vega, az inka herceg (1530-1598) az indiánok régi néptáplálékai közt említi, s leírja főbb fajtáit; azóta pedig feljegyezték eredeti indián neveit (a tamanacoknál `páruru`, a maypuróknál `arata`, a tupiknál `pacoba` vagy `bacoba`).  
+Garcilaso de la Vega, az inka herceg (1530–1598) az indiánok régi néptáplálékai közt említi, s leírja főbb fajtáit; azóta pedig feljegyezték eredeti indián neveit (a tamanacoknál `páruru`, a maypuróknál `arata`, a tupiknál `pacoba` vagy `bacoba`).  
 
 A nyelvészet szerint a portugálok vagy a spanyolok hozták be Mande nyelvterületről. Péterfai János nem elemzi a nevet. Bán-Ana formában magyarítható: Ég/Anya Fősége, Fő Tápláléka.  
 
