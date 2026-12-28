@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/N/Negyven/","title":"Negyven","tags":["Englishtexttranslated","containstransclusions"],"created":"2025-03-05T23:20","updated":"2026-12-19T23:58"}
+{"dg-publish":true,"permalink":"/N/Negyven/","title":"Negyven","tags":["Englishtexttranslated","containstransclusions"],"created":"2025-03-05T23:20","updated":"2026-12-28T23:01"}
 ---
 
 
@@ -19,7 +19,7 @@
 >
 > Izsák, vagyis Iszák, negyvenévesen vette el Rebekkát. A Bírák működésének ideje 2x40 év. Illés útja a Hórebig 40 napig tart.  
 
-Péterfai János a Bibliából írhatta volna, a bibliai vízözön negyven nap és éjszaka, Jézus böjtje és a Nagyböjt 40 napig tart(ott), és hogy feltámadása után 40 nappal történt Jézus mennybemenetele. Vagy hogy [[D/Deborah\|Deborah]] prófétanő 40 évig (ie. 1107-1067) tanította a zsidókat. (Az eredeti zsidókat.) Vagy hogy Salamon 40 évig volt Jeruzsálem királya. (Ennyi 40 évezés alapján kiderülhetett volna, hogy ezek kitalált számok, kitalált szereplőkkel!)  
+Péterfai János a Bibliából írhatta volna, a bibliai vízözön negyven nap és éjszaka, Jézus böjtje és a Nagyböjt 40 napig tart(ott), és hogy feltámadása után 40 nappal történt Jézus mennybemenetele. Vagy hogy [[D/Deborah\|Deborah]] prófétanő 40 évig (ie. 1107–1067) tanította a zsidókat. (Az eredeti zsidókat.) Vagy hogy Salamon 40 évig volt Jeruzsálem királya. (Ennyi 40 évezés alapján kiderülhetett volna, hogy ezek kitalált számok, kitalált szereplőkkel!)  
 
 #### Jankovics Marcell írja:
 
@@ -56,7 +56,7 @@ A burjátok fontos hagyománya, hogy az újszülött gyereknek 40 nappal a szül
 A fentebb Péterfai János által írottakhoz kapcsolódik, hogy a püthagoreus tan szerint a [[L/Lélek\|lélek]] 40 napig időzik – mintegy báb-állapotban – a babban, amely azt követően levegővé válik, s a lélek megújultan csatlakozik társaihoz az égben. (Közbevetőleg: a jósláshoz a nép 41 babszemet használt!)  
 
 Ha Sarlós Boldogasszony napján ([[J/Július 2\|július 2]].) esik az eső – mondták –, utána 40 napig fog esni.  
-Medárd napja június 8.-ra esik, s azt tartja a közvélemény róla, hogy ha ezen nap eső esik, utána 40 napig rendesen esős vagy borus idő következik.  
+Medárd napja június 8-ra esik, s azt tartja a közvélemény róla, hogy ha ezen nap eső esik, utána 40 napig rendesen esős vagy borus idő következik.  
 
 #### Jankovics Marcell írja:
 
