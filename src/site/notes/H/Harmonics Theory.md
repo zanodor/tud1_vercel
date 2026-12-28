@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Harmonics Theory/","title":"Harmonics Theory","tags":["Englishtexttranslated"],"created":"2024-04-22T12:54","updated":"2026-03-05T01:43"}
+{"dg-publish":true,"permalink":"/H/Harmonics Theory/","title":"Harmonics Theory","tags":["Englishtexttranslated"],"created":"2024-04-22T12:54","updated":"2026-12-28T23:11"}
 ---
 
 
@@ -11,7 +11,7 @@ Az univerzum elemei egy [[P/Pythagorasz\|Pythagorasz]]nak (lásd ott) tulajdoní
 
 #### Oláh Imre A magyar lélekhit keleti elemei...
 
-...című Ősi Gyökér 2004/3. számában megjelent cikkében írja (több helyen szerepelt):  
+...című, az Ősi Gyökér 2004/3. számában megjelent cikkében írja (több helyen szerepelt):  
 > S hogy nyelvünk nem egy akármilyen szedett-vedett mozaiknyelv, arról maga a híres angol költő Sir John Bowring tanúskodik legszebben: "...Aki megfejti, az az isteni titkot fogja boncolni, annak is az első tételét: Kezdetben vala az Ige, és az Ige vala az istennél és az Isten vala az Ige." (The Poetry of the Magyars.)  
 > Ennek az "Ige" szónak, (nem nyelvtani fogalmak, hanem belső tartalom szerint) többféle értelme van. Egyfelől a Genezis szerint, például a hangra (a kínai Nagy Hang a Kung megszólalására) indult meg a teremtés a Nagy mélység vizében.  
 - [[H/Hang\|Hang]], `kong` magyar szavainkkal azonos.
