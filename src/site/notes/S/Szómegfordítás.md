@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szómegfordítás/","title":"Szómegfordítás","tags":["containstransclusions","titleandheadingonedontmatch","containscallouts"],"created":"2026-02-09T17:32","updated":"2026-12-19T23:57"}
+{"dg-publish":true,"permalink":"/S/Szómegfordítás/","title":"Szómegfordítás","tags":["containstransclusions","titleandheadingonedontmatch","containscallouts"],"created":"2026-02-09T17:32","updated":"2026-12-28T23:01"}
 ---
 
 
@@ -92,7 +92,7 @@ Amely `ív` szó kapcsán pedig több helyen szóltunk úgy, hogy az `ég` szóv
 
 ### Ég és Föld jelentésű kétbetűs szavak megfordítása
 
-Amikor legutóbb [[K/Kör#Két kör\|két kör]] cím/alcímnél Borbola János A Nílus-völgyi hitvilág című Ősi Gyökér 2005/4. sz. megjelent cikkének adatai kapcsán arról volt szó, hogy a [[H/Hungár\|hungár]] név utótagjába a Kör szavunkat látja bele, akkor gondoltam, hogy ezzel lehet kezdeni valamit.  
+Amikor legutóbb [[K/Kör#Két kör\|két kör]] cím/alcímnél Borbola János A Nílus-völgyi hitvilág című, az Ősi Gyökér 2005/4. sz. megjelent cikkének adatai kapcsán arról volt szó, hogy a [[H/Hungár\|hungár]] név utótagjába a Kör szavunkat látja bele, akkor gondoltam, hogy ezzel lehet kezdeni valamit.  
 Így Ma-Kar \[Föld köre?\] lenne az egyik kör, An/Hun-Kar \[Ég köre?\] lenne a másik.  
 Utána ötlött fel, hogy a `MA` (lásd [[M/MA\|MA]]) = Föld(anya) az `AN` (lásd [[A/AN, ÁN\|AN, ÁN]]) = Ég olyan megfordítása, mint amilyet Péterfai János [[E/Ég\|Ég]] > [[G/GE\|Gé]] (Ég>Föld) fejlődése kapcsán nagyon helyesen feltételezett. Elmélet szintjén nagyon is jó, így megtartjuk.  
 
