@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Aton/","title":"Aton","tags":["Englishtexttranslated"],"created":"2023-10-03T11:47","updated":"2025-07-12T00:30"}
+{"dg-publish":true,"permalink":"/A/Aton/","title":"Aton","tags":["Englishtexttranslated"],"created":"2023-10-03T11:47","updated":"2026-12-28T23:16"}
 ---
 
 
@@ -16,7 +16,7 @@ Péterfai János azt nem írja, hogy Aton és [[A/Atum\|Atum]] nevei illetve ala
 
 #### Somplákné Karaffa Katalin Közeleg a haza-tér-és-idő?...
 
-...című Ősi Gyökér 2005/3. sz. megjelent cikkében szintén felkapja a témát:  
+...című, az Ősi Gyökér 2005/3. sz. megjelent cikkében szintén felkapja a témát:  
 > Nemrég már azt is tudjuk, hogy az Ahmed Osman Ószövetségben szereplő teljes mózesi történet fikció! Ugyanis [[M/Mózes\|Mózes]] azonos volt Ekhnatonnal, a lázadó fáraóval. Mózes istene is Aton volt, amit az önkiválasztott nép ki nem ejtett a száján. Helyette az Adonáj-t használták. Azonkívül egyetlen egyiptomi forrásban sincs nyoma az ott tartózkodásuknak, se a fáraó halálának, se a tíz csapásnak.  
 
 #### Greg Rigby The God Secret...
