@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Sziget/","title":"Sziget","tags":["Englishtexttranslated","containscallouts"],"created":"2023-10-04T01:59","updated":"2026-12-19T23:56"}
+{"dg-publish":true,"permalink":"/S/Sziget/","title":"Sziget","tags":["Englishtexttranslated","containscallouts"],"created":"2023-10-04T01:59","updated":"2026-12-28T23:01"}
 ---
 
 
@@ -180,7 +180,7 @@ Pedig én bugyi emlékeztem, hogy itt sziget címnél is tárgyaltuk korábban e
 #### Antal István Tündéres, derengő...
 
 <!--section: 15.1-->
-...című Ősi Gyökér 2006/1. számában megjelent dolgozatából:  
+...című, az Ősi Gyökér 2006/1. számában megjelent dolgozatából:  
 > Valamelyik délkelet-ázsiai tündérmesében repülő tündérszigetről esik szó, mely a levegőben közlekedik, ködbe, felhőbe burkolózik, tulajdonképpen repülő hegy, tele barlangokkal, minden barlangjában egy-egy tündér lakik.  
 
 Lásd még a legutóbb [[M/Mithra\|Mithra]] címnél írottakat mindenképpen arról, hogy más nyelveken milyen elnevezései vannak ezen területnek illetve részeinek és hogy szótani összefüggések alapján, megalapozottan, kimondható, hogy ami egyszer az eget tartó [[A/Ágas\|ágas]]oknak volt elképzelve, az máskor áldozati fának, kínzóeszköznek. Már csak azt lenne jó tudni, [[T/Tejút\|Tejút]] címnél írottak alapján, hogy [[F/Fanyűvő\|Fanyűvő]] milyen munkát végez az év során: azaz mikor áll és dől a [[F/Fa\|fa]].  
