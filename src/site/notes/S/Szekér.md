@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szekér/","title":"Szekér","tags":["containscallouts"],"created":"2025-02-24T18:12","updated":"2026-12-20T00:10"}
+{"dg-publish":true,"permalink":"/S/Szekér/","title":"Szekér","tags":["containscallouts"],"created":"2025-02-24T18:12","updated":"2026-12-28T23:06"}
 ---
 
 
@@ -144,7 +144,7 @@ Az [[I/Indogermán nyelvészet\|indogermán nyelvészet]] képviselői által ha
 
 
 
-Bárczy Zoltán Töprengések a hazáról I. című az Ősi Gyökér 2008/2. sz. megjelent cikkében írja, hogy a szekér modellek lelőhelyei: Budakalász, Szamosújvár, Novaj, Gyulavarsánd és Herpály. Megjelenési idejük i.e. 2000-1600 között.  
+Bárczy Zoltán Töprengések a hazáról I. című az Ősi Gyökér 2008/2. sz. megjelent cikkében írja, hogy a szekér modellek lelőhelyei: Budakalász, Szamosújvár, Novaj, Gyulavarsánd és Herpály. Megjelenési idejük i.e. 2000–1600 között.  
 
 [[G/Gigász\|Gigász]] címnél volt szó kétkerekű kocsikról.  
 
