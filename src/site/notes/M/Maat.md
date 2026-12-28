@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Maat/","title":"Maat","tags":["Englishtexttranslated"],"created":"2025-10-30T16:41","updated":"2026-03-05T01:41"}
+{"dg-publish":true,"permalink":"/M/Maat/","title":"Maat","tags":["Englishtexttranslated"],"created":"2025-10-30T16:41","updated":"2026-12-28T23:11"}
 ---
 
 
@@ -15,7 +15,7 @@ A könyv 276. oldalán [[I/Ízisz\|Ízisz]]t Maát istennővel azonosulva alvil�
 
 #### Borbola János A Nílus-völgyi hitvilág...
 
-...című Ősi Gyökér 2005/4. sz. megjelent cikkében (keresztút téma miatt [[K/Kereszt\|kereszt]] címnél – bővebben – szerepelt) ([[M/Magyar\|magyar]] címnél pedig bőven taglaljuk):  
+...című, az Ősi Gyökér 2005/4. sz. megjelent cikkében (keresztút téma miatt [[K/Kereszt\|kereszt]] címnél – bővebben – szerepelt) ([[M/Magyar\|magyar]] címnél pedig bőven taglaljuk):  
 > Az egyiptomiak a teremtőt [[A/AN, ÁN\|An]]-nak nevezték, akihez az utat meg kellett találni. Ez volt a keresztút, az élők útja. Az ősi hittételek számunkra legmeglepőbb eleme az Élő Keresztút volt. A Fohászok ([[U/Unas\|Unas]] fáraó szakkarai piramisában) olvasata alapján fel kell tételezzük, hogy a Nílus partján elhunytak az örök élet eléréséhez a keresztutat keresték.  
 > A halál végleges, utána már nincs feltámadás. Mindez a megméretéskor dőlt el. Ha a jó tettek túlsúlyba kerültek, akkor a nagy útra (olvasatainkban keresztútra) készülőt felavatták **matar**nak, a szakirodalom szerint igazmondónak, de ha valaki a megméretéskor könnyűnek találtatott, a reliefek, falfestmények tanúsága szerint nem sokat teketóriáztak vele, mint azt már bemutattuk, egy krokodilpofájú szörny azonnal felfalta.  
 - Borbola említett cikkében képet is közöl a megméretésről (a Wallis Budge által közzétett Papyrus Ani-ból). Lásd csatolva.
