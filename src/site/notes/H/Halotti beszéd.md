@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Halotti beszéd/","title":"Halotti beszéd","created":"2024-12-20T06:52","updated":"2026-03-05T01:45"}
+{"dg-publish":true,"permalink":"/H/Halotti beszéd/","title":"Halotti beszéd","created":"2024-12-20T06:52","updated":"2026-12-28T23:12"}
 ---
 
 
@@ -26,7 +26,7 @@ Látjátuk feleim szümtükhel, mik vogymuk: isȧ, por ës homou vogymuk. Mënyi
 Rőczei György sorait [[L/Lélek#Isa, por és hamu\|isa, por és hamu]] cím/alcímnél folytatjuk, ahol Gyárfás Ágnes két Ősi Gyökeres cikkének adatai is szerepeltek.  
 Mint kiderül, cikkében Szinnyei József adatait követi (Nyelvtudományi közlemények 44. kötet (1917)). Bárczi Géza a Nyelvtudományi közlemények 87. kötetében (1985) is foglalkozik a Halotti Beszéddel.   
 
-[[E/EL\|EL]] címnél pedig arról volt szó, hogy Pintye Mihály A kölcsönadott magyar mitológia című Ősi Gyökér 2004/3. sz. megjelent cikkében foglaltak szerint a szövegből kimaradhatott Isten szavunk.  
+[[E/EL\|EL]] címnél pedig arról volt szó, hogy Pintye Mihály A kölcsönadott magyar mitológia című, az Ősi Gyökér 2004/3. sz. megjelent cikkében foglaltak szerint a szövegből kimaradhatott Isten szavunk.  
 Somos Zsuzsanna Az archaikus magyar nyelv bizonyítéka a Halotti Beszéd c. az Ősi Gyökér 2008/1. sz. megjelent cikkében elemzi az írásemlék körülményeit és szövegét. Az [[E/Eleve\|eleve]] témájában írott sorait lásd szintén [[E/EL\|EL]].  
 
 [[M/Magyar nyelv – magyar archaikus nyelv\|Magyar nyelv – magyar archaikus nyelv]] címnél már szóltunk arról, hogy a Halotti beszéd szövegezése nem tűnik magyar közegből valónak, illetve a latin betűkre való átállás is okolható. Erről a HB Wiki oldalán is szól a szerkesztő egyébként.  
