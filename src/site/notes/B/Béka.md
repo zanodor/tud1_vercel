@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Béka/","title":"Béka","tags":["containscallouts"],"created":"2024-04-21T14:29","updated":"2026-12-20T00:13"}
+{"dg-publish":true,"permalink":"/B/Béka/","title":"Béka","tags":["containscallouts"],"created":"2024-04-21T14:29","updated":"2026-12-28T23:07"}
 ---
 
 
@@ -68,7 +68,7 @@ A Szimbólumtár adatai:
 > • Az antikvitásban időjós szerepében Apollónhoz kapcsolták. A felfuvalkodottság megtestesítője (például az Aiszóposz-, ill. Phaedrus-mesében). A karikatúrává torzított politikai harc jelképe Homérosz Békaegérharc c. vígeposzában.  
 > • Ókeresztény felfogásban az egyiptomi termékenységi és születési-újjászületési jelentéssel összefüggésben a feltámadás szimbólumaként is szerepel. Erről tanúskodik egy VII. sz.-i kopt kultikus békamécses, amelyen egy béka hátán látható kereszten görögül a következő felirat olvasható: "Egó eimi anaszteszisz" (Én vagyok a feltámadás). A hieroglifákat elemző reneszánsz kori emblémaszerzők hasonlóan szerepeltetik a békát műveikben: "Vissza az új tavaszon tél-sírjából jön a béka: / Új, más emberré így születik meg a holt" (N. Reusner, V. Solis, J. Amman, T. Stimmer: Emblemata).  
 > • Gyakran visszatetszést keltő alakban jelenik meg, bűnöket (fösvénység, kevélység, paráznaság, eretnekség, irigység, igazságtalanság) testesít meg. A lőcsei templom hét főbűnt ábrázoló falképén például a fukarságot megjelenítő figurák békán lovagolnak.  
-> • Ördögi jelentése az Ótestamentumból veszi eredetét. Az Úr Mózesen keresztül fenyegeti meg Egyiptomot: "Ha nem engeded, hogy kivonuljanak, akkor Egyiptom földjét békával sújtom" (Kiv 7,27). A Jelenések könyvében a tisztátalan lelkek jelképe (16,13). Bosch Poklot megjelenítő képeinek gyakori motívuma, például a Szent Antal megkísértése c. triptichonján látható békafigura az ördögi fajtalanság megtestesítője (1505-1506, Lisszabon, Museu Nacional de Arte Antigua).  
+> • Ördögi jelentése az Ótestamentumból veszi eredetét. Az Úr Mózesen keresztül fenyegeti meg Egyiptomot: "Ha nem engeded, hogy kivonuljanak, akkor Egyiptom földjét békával sújtom" (Kiv 7,27). A Jelenések könyvében a tisztátalan lelkek jelképe (16,13). Bosch Poklot megjelenítő képeinek gyakori motívuma, például a Szent Antal megkísértése c. triptichonján látható békafigura az ördögi fajtalanság megtestesítője (1505–1506, Lisszabon, Museu Nacional de Arte Antigua).  
 > • Jellegzetes állata volt a középkori mágiának és boszorkányságnak. Ha két kis szarvval festették meg, magát az ördögöt jelentette (ördögök/démonok). Leonardo Medusza c. képén (1475, Firenze, Uffizi) a "megszállott" alak szájából kirepülő békák a gonosz szellemek kiáramlására utalnak.  
 > • Az alkimista ikonográfiában a természet sötét oldalát, alsó, de termékeny rétegét, az üledéket, a földi anyagot jelképezte.  
 > • A magyar folklórban a szerelmi varázslat (a **szoknya alsó szegélyébe varrt béka** a szoknya viselőjének a szeretett férfi hűségét biztosította), a gyógyítás, valamint a rontás megelőzésének és megszüntetésének eszköze volt.
@@ -102,4 +102,4 @@ Gyárfás Ágnes az Ősi Gyökér 2013/3. sz. megjelent cikkében békameséket 
 
 [^1]: Lábjegyzet:  
 A Szimbólumtár adatsora:  
-H. Bosch Poklot megjelenítő képeinek gyakori motívuma, például a Szent Antal megkísértése című triptichonján látható békafigura az ördögi fajtalanság megtestesítője (1505-1506, Lisszabon, Museu Nacional de Arte Antigua).  
+H. Bosch Poklot megjelenítő képeinek gyakori motívuma, például a Szent Antal megkísértése című triptichonján látható békafigura az ördögi fajtalanság megtestesítője (1505–1506, Lisszabon, Museu Nacional de Arte Antigua).  
