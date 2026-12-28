@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/I/Indogermán nyelvészet/","title":"Indogermán nyelvészet","tags":["nyelvészet","Götz","containstransclusions","Englishtexttranslated"],"created":"2025-06-12T01:33","updated":"2026-12-19T23:50"}
+{"dg-publish":true,"permalink":"/I/Indogermán nyelvészet/","title":"Indogermán nyelvészet","tags":["nyelvészet","Götz","containstransclusions","Englishtexttranslated"],"created":"2025-06-12T01:33","updated":"2026-12-28T22:56"}
 ---
 
 
@@ -237,7 +237,7 @@ Ezek is:
 > Hogyan tudnánk azonban olyan **párhuzamos szavak valóságos korát felismerni**, amelyeket ismeretlen időközök választanak el egymástól, s amelyek mélyen az írás és történelemelőtti időbe nyúlnak vissza?  
 
 Ami másutt még nem szerepelt tőle:  
-> Végezetül még egy nagyon fontos megállapítást idézünk Altheimtől, amely a modern nemzetközi nyelvkutatás egyik alappillérének tekinthető, s amelyet a magyar-finnugor nyelvtörténeti vizsgálatoknál különösen is meg kellene szívlelni, állandóan szem előtt tartani, mivel a finnugrisztika az indogermanisztikához viszonyítva tudvalevőleg csak igen kevés nyelvemlékkel rendelkezik, s ezek is jó 1500-2000 évvel későbbi időkből származnak, mint a különböző indogermán nyelvek legrégibb emlékei.  
+> Végezetül még egy nagyon fontos megállapítást idézünk Altheimtől, amely a modern nemzetközi nyelvkutatás egyik alappillérének tekinthető, s amelyet a magyar-finnugor nyelvtörténeti vizsgálatoknál különösen is meg kellene szívlelni, állandóan szem előtt tartani, mivel a finnugrisztika az indogermanisztikához viszonyítva tudvalevőleg csak igen kevés nyelvemlékkel rendelkezik, s ezek is jó 1500–2000 évvel későbbi időkből származnak, mint a különböző indogermán nyelvek legrégibb emlékei.  
 > "A nyelvfejlődés eszerint, mint minden a történelemben, korszakokra oszlik. A nyelvtörténet kutatásának elsődleges feladata e korszakok egymástól való elkülönítése. Ez azt jelenti, hogy a nyelvi jelenségeket és azok változásait időbelileg a lehető legnagyobb pontossággal meg kell határoznunk. *Fel kell számolnunk azt az ejárást, hogy időbelileg meghatározatlan nyelvi jelenségekkel dolgozunk* (kiemelés tőlünk). Különben ismét az eddig szokásos módszernél kötünk ki, amely szerint mindazon két vagy több indogermán nyelv közötti egyezéseket, amelyeket nem lehetett időhöz kötni, gondolkozás nélkül a nyelvi őskorba utalták."  
 
 ## Az indogermán nyelvi/fajelméleti doktrínákhoz való magyar ragaszkodás
