@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/B/Buda/","title":"Buda","tags":["Englishtexttranslated"],"created":"2023-12-03T10:25","updated":"2026-12-20T00:22"}
+{"dg-publish":true,"permalink":"/B/Buda/","title":"Buda","tags":["Englishtexttranslated"],"created":"2023-12-03T10:25","updated":"2026-12-28T23:11"}
 ---
 
 
@@ -29,7 +29,7 @@ Szokás még a méd [[B/Budinosz\|budin]] törzs nevével is hasonlítani, ahogy
 Az [alábbi](https://youtu.be/s_gRbDnUPsA) A mindenséggel mérd magad 16/1. című Szántai Lajos előadásban 1:25:43-nál hangzik el Szulejmán szultán naplójából: "Azt mondják, hogy Buda építése óta és az egyenes ágon leszármazó magyar királyok uralkodása óta Lajos király idejéig 4700 esztendő múlt el."  
 Más előadásában kifejti, hogy Buda, dacára annak, hogy Atilla testvére a névadó, nem Atilla idejében épül, hanem abban az időben újjáépítik. [[S/Szikambria\|Szikambria]] címnél erről és másról lesz még szó.  
 
-Eördögh Árpád blogger [ezen](http://nuclearmorphology.hu/tortenelem/hol-lehet-az-eredeti-buda/) blogposztjáról [[P/Portus Moger\|Portus Moger]] címnél is tettem említést.  
+Eördögh Árpád blogger [ezen](https://nuclearmorphology.hu/hol-lehet-az-eredeti-buda/) blogposztjáról [[P/Portus Moger\|Portus Moger]] címnél is tettem említést.  
 
 Lásd még [[B/Buddha\|Buddha]] és [[B/Budapest\|Budapest]] neveknél, de Fáy Elek A magyarok őshona című könyvének 27. és 114. oldalán is előjön egy Buda nevű város az egykori ([[A/Adita\|áditá]]k birodalmába tartozó[^1]) Szába vagy Ofir országból. A 76. oldalon (nyilván erre a területre vonatkozó) Buda (és Béla) törzsről szól.  
 
