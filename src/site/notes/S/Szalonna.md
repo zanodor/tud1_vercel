@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szalonna/","title":"Szalonna","created":"2024-05-15T20:00","updated":"2024-10-26T00:26"}
+{"dg-publish":true,"permalink":"/S/Szalonna/","title":"Szalonna","created":"2024-05-15T20:00","updated":"2026-12-28T23:17"}
 ---
 
 
@@ -11,7 +11,7 @@ Amikor magánbeszélgetésben a lengyel Dorothea írja, hogy az elavult lengyel 
 
 #### Varga Szilvia Ősi értékünk a szalonnai Napnak szentelt templom...  
 
-...című Ősi Gyökér 2004/3. számában megjelent cikkében említi Szalonna községet:  
+...című, az Ősi Gyökér 2004/3. számában megjelent cikkében említi Szalonna községet:  
 > Borsod-Abaúj-Zemplén megyében, Szendrőtől északra a Szár- hegy déli nyúlványánál, a Bódva patak partján fekszik Szalonna község. A település központjában egy kis dombra épült körtemploma ([[C/Church\|church]] címnél is említve), ami ősműveltségünket bizonyító hatalmas építészeti, régészeti, művészettörténeti érték.  
 
 A Századok 1940. január-márciusi kiadványban helyet kapó Macartney Carlile Aylmer Pascua Romanurum című írásában közölt Konstantinos Porphyrogenetos "De administrando imperio" c. munkája 29. és 30. fejezetében Dalmácia fővárosának, **Salona**-nak avarok általi elfoglalásáról esik szó.  
