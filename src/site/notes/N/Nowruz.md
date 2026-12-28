@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/N/Nowruz/","title":"Nowruz","created":"2023-11-09T05:04","updated":"2026-03-05T01:52"}
+{"dg-publish":true,"permalink":"/N/Nowruz/","title":"Nowruz","created":"2023-11-09T05:04","updated":"2026-12-28T23:17"}
 ---
 
 
@@ -7,7 +7,7 @@
 
 A perzsa [[U/Újév\|újév]] napja, mely a tavaszi napéjegyenlőség napjával egyezik (északi féltekén). Now tagja nyilvánvalóan Nap szavunk (ahogy [[N/New\|new]] szó is), ahogy a Ruz (lásd [[R/Rusz\|rusz]]) is Napot jelent.  
 
-A [[T/Tavasz\|tavasz]] az újjászületés időszaka. Iránban és másutt is az év kezdete, Nowruz március 20./21.-ére esik. (Ha már Irán, a perzsa `tavalod` = születés is a távolodás és tavasz ideáját hordozhatja magában.)
+A [[T/Tavasz\|tavasz]] az újjászületés időszaka. Iránban és másutt is az év kezdete, Nowruz március 20./21-ére esik. (Ha már Irán, a perzsa `tavalod` = születés is a távolodás és tavasz ideáját hordozhatja magában.)
 
 #### Oláh Imre Ősi jelképiség...
 
