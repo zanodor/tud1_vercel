@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Anya/","title":"Anya","created":"2024-11-08T00:20","updated":"2025-09-13T00:10"}
+{"dg-publish":true,"permalink":"/A/Anya/","title":"Anya","created":"2024-11-08T00:20","updated":"2026-12-28T23:12"}
 ---
 
 
@@ -91,7 +91,7 @@ Valójában [[H/Három istennő\|három istennő]] címnél írottak szerint há
 
 #### Nagyné dr. Fülöp Krisztina Mária élete édesanyák lelke...  
 
-...című Ősi Gyökér 2006/1. sz. megjelent cikkében foglaltakkal való első találkozásomkor először nem tudtam hová tenni (bevezetést lásd [[B/Bába\|bába]]). Mert az tiszta, hogy létezik [[N/Nagyboldogasszony\|Nagyboldogasszony]] – [[B/Boldogasszony\|Boldogasszony]] és Boldogasszony – [[K/Kisasszony\|Kisasszony]] párosítás, de hova tartozik a Szűz és a Szűzanyaság (na és persze a [[S/Szajha\|szajha]])? Arra is emlékezzünk, hogy [[E/Edda\|Edda]], [[A/Anna\|Anna]] és más címnél láttuk hogy az anya, nagyanya és ősanya fogalmak utódnyelvekben keverednek. Nyilván a Nagyboldogasszony-Boldogasszony kultuszok idegenbe átkerülése még zavarosabb helyzetet szült, mint amilyen ma nekünk ezen fogalmakat magyarként értelmezni.  
+...című, az Ősi Gyökér 2006/1. sz. megjelent cikkében foglaltakkal való első találkozásomkor először nem tudtam hová tenni (bevezetést lásd [[B/Bába\|bába]]). Mert az tiszta, hogy létezik [[N/Nagyboldogasszony\|Nagyboldogasszony]] – [[B/Boldogasszony\|Boldogasszony]] és Boldogasszony – [[K/Kisasszony\|Kisasszony]] párosítás, de hova tartozik a Szűz és a Szűzanyaság (na és persze a [[S/Szajha\|szajha]])? Arra is emlékezzünk, hogy [[E/Edda\|Edda]], [[A/Anna\|Anna]] és más címnél láttuk hogy az anya, nagyanya és ősanya fogalmak utódnyelvekben keverednek. Nyilván a Nagyboldogasszony-Boldogasszony kultuszok idegenbe átkerülése még zavarosabb helyzetet szült, mint amilyen ma nekünk ezen fogalmakat magyarként értelmezni.  
 [[S/Szűz\|Szűz]] címnél is szerepeltek az alábbiak:  
 > A pólyából szabadult, a növekvő gyermek, ha lánynak született, 4-7 esztendős korában szívesen rajzolja a királylányt, azt a fényes nőalakot, amelyben, akiben a kettős-anyaság testesül-lelkesül. A királylány gyakran földig érő haja-sátra az anyaméhben öntudatlanul átélt kerek szeretetről vall, s az anya áldozatos gondoskodásáról, amellyel körbe fogja, öleli a cseperedő gyermeket; mindez a gyermeklánnyal születő, benne javarészt tudat mögött munkálkodó anyaságvágy táplálója, életben tartója, s növelő-nevelője egyben. A királylány alak szoknya-sátra-háza a rajzoló gyermeklány anyaság-óhajtásáról, a "szűz anyaság"ról beszél, a [[K/Korona\|korona]] e kettős anyaság szentséges voltára utal. A kettő, illetve három együtt adja, adhatja az emberélet folyamatosságát, nemzedékről nemzedékre megújuló szakadatlan láncolatát. A királylány alakban föllelhető kettős anyaság jelen van őshitünk Boldogasszony képében... A hajsátor a Nagyasszony megfelelője, a szoknyasátra-háza annak szűz lányát, a Kisasszonyt varázsolja, idézi meg.  
 > A kettős Boldogasszony-kép okán, népünk kezdetben, néhány hagyományőrző vidéken ma is Mária anyját, Annát tisztelte, tiszteli Nagyasszonyként, s Mária fölmagasztosult Kisasszonyként élt, él tovább a népi hitvilágban.
