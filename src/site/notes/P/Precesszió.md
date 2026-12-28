@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/P/Precesszió/","title":"Precesszió","tags":["containstransclusions","Englishtexttranslated","containscallouts"],"created":"2023-11-11T04:49:00","updated":"2026-12-19T23:47"}
+{"dg-publish":true,"permalink":"/P/Precesszió/","title":"Precesszió","tags":["containstransclusions","Englishtexttranslated","containscallouts"],"created":"2023-11-11T04:49:00","updated":"2026-12-28T22:54"}
 ---
 
 
@@ -422,7 +422,7 @@ Ami az egy fokos elmozdulás évekre vonatkozó adatát illeti, fentebb Péterfa
 > • al-Sufi, called Azophi (c. 965)  
 > • Al Biruni (973-1048), al Canon al Masud  
 > • Arabic fixed star catalogue of 1st Oct. 1112 CE (ed. Paul Kunitzsch)  
-> • Libros del Saber von Alfons von Kastillen (1252-1284)  
+> • Libros del Saber von Alfons von Kastillen (1252–1284)  
 > • Judah ben Verga of Lisbon (c. 1470)
 >
 > There exists a strong indication that in India the value of 1800y/27⁰ (Bennedik, 2007) was used even before medieval times (Pingree, 1976, p. 112), which equals 2000y/30⁰. A transfer of knowledge from India to the occident occured at the end of antiquity, as ascertained by the ninth century patriarch Photius of Constantinople, as well as by Cedrenus in the eleventh century. During the reign of Constantine in the fourth century, Metrodorus, who created a 532-yearly Easter cycle, visited India to study philosophy with the Brahmins (Mosshammer 2009, p. 199). An eighth century illustration of Germanicus' "On the Phainomena of Aratos" in the Codex Basiliensis (Haffner, 1997) impressively confirms the mediaeval identification of the feared apocalyptical beast (Figure 4) with the upcoming age of Aquarius and shows the horned beast just between Pisces and Capricorn, where one usually expects to find Aquarius.  
@@ -440,7 +440,7 @@ Ami az egy fokos elmozdulás évekre vonatkozó adatát illeti, fentebb Péterfa
 > – al-Sufi, Azophi néven (965 körül)
 > – al-Biruni (973-1048), al-Kánon al-Maszúd
 > – arab állócsillag-katalógus, Kr. u. 1112. okt. 1. (szerk. Paul Kunitzsch)
-> – Libros del Saber von Alfons von Kastillen (1252-1284)
+> – Libros del Saber von Alfons von Kastillen (1252–1284)
 > – Júda ben Verga Lisszabonból (1470 körül)
 >
 > Erős jelek utalnak arra, hogy Indiában már a középkor előtt is az 1800y/27⁰ (Bennedik, 2007) értéket használták (Pingree, 1976, 112. o.), ami 2000y/30⁰-nak felel meg. A tudás átadása Indiából a nyugati világba az ókor végén történt, amint azt a IX. századi konstantinápolyi pátriárka, Photius, valamint Cedrenus a XI. században megállapította. A negyedik században, Konstantin uralkodása idején Metrodórusz, aki 532 éves húsvéti ciklust hozott létre, Indiába látogatott, hogy filozófiát tanuljon a bráhmanáknál (Mosshammer 2009, 199. o.). A Codex Basiliensisben (Haffner, 1997) található Germanicus "Az Aratos-fajzatokról" című művének nyolcadik századi illusztrációja (Haffner, 1997) lenyűgözően megerősíti a félelmetes apokaliptikus fenevad (4. ábra) középkori azonosítását a Vízöntő közelgő korszakával, és a szarvas állatot éppen a Halak és a Bak között mutatja, ahol általában a Vízöntőt várjuk.  
@@ -464,7 +464,7 @@ A [[N/Nyárpont\|nyárpont]] jelenleg az Ikrekben van (a precessziós [[T/Télpo
 
 #### Pálfi Ágnes József Attila költészete és a nagy Nap-év...
 
-...című Ősi Gyökér 2006/2. sz. megjelent cikkében Pap Gábor Csak tiszta forrásból (adalékok Bartók Cantata profanájának értelmezéséhez című munkája alapján (is) írja (több helyen, [[T/Tejút\|Tejút]] és más címnél is megvolt):  
+...című, az Ősi Gyökér 2006/2. sz. megjelent cikkében Pap Gábor Csak tiszta forrásból (adalékok Bartók Cantata profanájának értelmezéséhez című munkája alapján (is) írja (több helyen, [[T/Tejút\|Tejút]] és más címnél is megvolt):  
 > A Tejúttal azonosítható [[E/Életfa\|életfa]], amely Krisztus születésekor a Bak nullpontján metszette az ekliptikát, ma, kétezer év elteltével a **csillagképek precessziós "elcsúszása"** folytán egyre inkább a Vízöntőhöz közeledve "ér földet". Így Jézus testet öltése a kis-évkörben a téli napfordulóról fokozatosan a Bak havának Bika, illetve Szűz [[D/Dekanátus\|dekanátus]]ába tolódik át, mígnem, elérve a Vízöntőt, a Megváltó kis-évköri újjászületése drámai fordulópontjához érkezik: erre utal a Jelenések könyve, amely a Vízöntő Mérlegében Krisztus második eljövetelét ígéri. Ezzel a kozmikus konstellációval magyarázható az emberiség elmúlt évezredeinek korszakváltóira – a nagy Nap-év fix keresztjére – való spirituális ráhangolódás.  
 
 [Ezen](https://youtu.be/w4bzeCO5qCM) Ne Legyen Áldozatos, Karácsonyi ünnep 1. rész című műsorban Pap Gábor több ízben hozza szóba a karácsonyi Megváltó születése kapcsán a precessziós Nagy Évkört, és először nem igazán értettem, miért. Előbb azt gondoltam, azért mert a [[B/Betlehemi csillag\|Betlehemi csillag]] Jupiter-Szaturnuszos együttállásához (mely nemrég 2020. dec. 20-21-én is megtörtént) méri ő is a megváltó születését? Aztán kiderült, hogy nem (beszél róla), mert közben a bevezetőben is arról szól, hogy ilyenkor télen, a téli napforduló idején vagyunk a fénynek híján és ilyenkor van szükség a megváltóra, nem a nyári napfordulón. Aztán rájöttem, azért hozta elő, hogy a betlehemi játék [[O/Ökör\|ökör]] állatjelképét is magyarázni tudja (azt veszi precessziós értelműnek és ezzel a Jézus féle születés a mayák kapcsán, [[G/Galactic centre\|Tejútközpont]] címnél is taglaltakhoz hasonlóan is egyedülálló – 25920 évente előfordulóan egyedülálló – esemény legyen – csak a mayák témája nem 2020 évvel ezelőttre, hanem mostanra, a Halakból Vízöntőbe való lépésre vonatkozott ugye).  
@@ -483,12 +483,12 @@ A [[N/Nyárpont\|nyárpont]] jelenleg az Ikrekben van (a precessziós [[T/Télpo
 > ![assets/Precesszió_image17.png|fix_light|840](/img/user/P/assets/Precesszi%C3%B3_image17.png)  
 > Mivel a Tejút két ponton keresztezi az Állatövet és a látóhatárt, a lélekjárásra még egyszer kínálkozik kedvező alkalom, mégpedig karácsonnyal átellenben, a [[N/Nyári napforduló\|nyári napforduló]]t köszöntő Szent Iván-napkor. Megjegyzendő, hogy amiképp a precesszió okán a decemberi ünnepek, de főleg karácsony lettek a november elsejei szokások továbbéltetői, azonmód veszi át Szent Iván-nap [[P/Pünkösd\|Pünkösd]] közvetítésével a régi május elsejék örökét. (Május 1. úgy állt szemben november elsejével a kelta naptárban, mint Szent Iván karácsonnyal a miénkben.) A május 1-jei (pünkösdi) hidasjátékban például a híd a Tejutat jelképezte. A játék értelmében a hídra (Tejútra) lépés csak úgy lehetséges, ha a hidasmester (a Hold) megnyitja az "aranykaput." Ő azonban csak akkor engedi a hídra lépni a kérelmezőket, ha azok az eltört hídlábat (az ég és Föld között megszakadt kapcsolatot) sárarannyal (a Nap fémével: fényével) helyreállítják, azaz létrejön a kívánatos Föld-Hold-Nap-Tejút együttállás.  
 
-Logikusnak tűnik, amit Jankovics Marcell (nyilván Graves anyaga alapján) ír, viszont amit ő a precesszióra fog, az a valóságban nem történt meg (másutt jól írta, hogy a [[S/Samhain\|Samhain]] ünnep félúton van az őszi napéjegyenlőség és téli napforduló között). Ugyanis a kelták novemberi 1.-i évkezdéséhez kötött(?) lélekjárás nem lehet a mostani karácsonyi időpont csúszása. Amiről Jankovics Marcell beszél, az csak 22-24000 éve lehetett volna.  
-A november 1.-i évkezdés nem lehet téli napfordulós kezdés (elcsúszása), hanem őszi napéjegyenlőségi évkezdet ez.  
+Logikusnak tűnik, amit Jankovics Marcell (nyilván Graves anyaga alapján) ír, viszont amit ő a precesszióra fog, az a valóságban nem történt meg (másutt jól írta, hogy a [[S/Samhain\|Samhain]] ünnep félúton van az őszi napéjegyenlőség és téli napforduló között). Ugyanis a kelták novemberi 1-i évkezdéséhez kötött(?) lélekjárás nem lehet a mostani karácsonyi időpont csúszása. Amiről Jankovics Marcell beszél, az csak 22-24000 éve lehetett volna.  
+A november 1-i évkezdés nem lehet téli napfordulós kezdés (elcsúszása), hanem őszi napéjegyenlőségi évkezdet ez.  
 
 #### Michel-Gerald Boutet...
 
-...tehát joggal támadja Graves december 24.-i évkezdését (viszont a keltáknak ugyanúgy lehetett több évkezdése, ahogy a rómaiaknak is):
+...tehát joggal támadja Graves december 24-i évkezdését (viszont a keltáknak ugyanúgy lehetett több évkezdése, ahogy a rómaiaknak is):
 > First the year was divided into two halves: a dark half, with long nights and short days, and a light half, with short nights and long days. This division of time was thus equinoctial. The dates were fixed in respect to the Full Moon following the equinox if this event did not coincide with the Full Moon. Logically, this lunar and solar system would have to include periodical corrections or embolismic (intercalary) months every now and then. Corrections would have had to be made every two and a half years, excepting the thirty years period (Celtic century). This adjustment was made closer to the equinoxes, in change of great season that could include up to six or seven lunations.  
 > The Dark Half was called Giiemorotlio for "sprouting cycle". The year was made to start in fall around November, this was the Celtic month of Samonios. A pun could be made with the name of this lunar month. The Druids, much like the other Vedic Seers were pundit punsters! Samonios being the season for the fall of leaves and seeds, a play on words could be made with Samon and Semon for "seed". New Year's Eve was called Uegilia Samoni, and was an evening celebration commemorating the ancestral spirits and souls of the deceased. It survived in Christian lore as Halloween or All-Saints-Day. Much can be added on this time of preparations for the winter season of sleep and rest, but let us move on to the "Light Season".  
 > —  
