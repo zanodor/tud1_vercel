@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Tánc/","title":"Tánc","tags":["containstransclusions"],"created":"2023-11-12T05:06","updated":"2026-12-20T00:31"}
+{"dg-publish":true,"permalink":"/T/Tánc/","title":"Tánc","tags":["containstransclusions"],"created":"2023-11-12T05:06","updated":"2026-12-28T23:12"}
 ---
 
 
@@ -29,7 +29,7 @@ Tánc, tántorog, teng-leng ([[T/Tango\|tango]]), [[T/Tengely\|tengely]], mind [
 
 #### Tomory Zsuzsa Istenes magyar emlékeink III. rész...
 
-...című Ősi Gyökér 2005/3. sz. megjelent cikkében írja:  
+...című, az Ősi Gyökér 2005/3. sz. megjelent cikkében írja:  
 > Berze Nagy János baranyai gyűjtései között található tarcsapusztai betlehemes háromszázhatvanöt szavas éneke, mely az év minden napját beleveszi ezen ünneplésbe. Néprajzosaink gyakran kitértek a magyar férfitánc [[I/Ima\|ima]] jellegére. A fenti gyűjtésben található sásdi betlehemesben a pásztorok ajándékai között a tánc is szerepel. Itt idézem Berze Nagy Jánost: "...Haraszti Emil értekezése után (Búvár, 1936.623.1. "Tánc a templomban".) feltehető, hogy a tánc ősi kultikus eredetű, a templomi szertartáshoz tartozott, s bábtáncoltatók is a régi szokásnak hódolva táncoltatják meg betlehemes bábjaikat."  
 > Pásztortáncaink ezek szerint tehát ősi táncimáink utolsó maradványai. Tudjuk napjainkban, hogy a mozgás, a tánc milyensége hatalmas befolyással van lelkiállapotunkra. A most divatos csípő-csavargatások hatásköre az alacsonyabb életösztönök erősítésére korlátozódik. \[A Kubínyi Tamás által kommunista kapcsolatai miatt kritizált, Bartók Béláról szóló verséért azért megdicsért\] Illyés Gyula emlékezett meg egy írásában arról, hogy amikor magyar táncot jár, karjai önkénytelenül az ég felé emelkednek, s maga is felismerte, hogy e tánc génjeinkbe épített Isten-tisztelet egy kifejezése. A magyar zene éltető ütemére járt egyenes derekú, emelt kezű tánc az ég és föld tudatos összekapcsolása, s a kettő közötti ember testét-lelkét tartotta egyensúlyban.  
 
