@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/K/Kosár/","title":"Kosár","created":"2025-09-29T02:38","updated":"2026-12-20T00:30"}
+{"dg-publish":true,"permalink":"/K/Kosár/","title":"Kosár","created":"2025-09-29T02:38","updated":"2026-12-28T23:12"}
 ---
 
 
@@ -10,7 +10,7 @@ A Naphős [[M/Mózes\|Mózes]]ról ismert, hogy gyermekkorában kosárban (kosá
 
 #### Tomory Zsuzsa Istenes magyar emlékeink 1. rész...
 
-...című Ősi Gyökér 2005/1. sz. megjelent cikkében is említésre kerül:  
+...című, az Ősi Gyökér 2005/1. sz. megjelent cikkében is említésre kerül:  
 > A csodák éjszakája, szent születések éjszakája a Karácsony népünk életében. A szent anyaság ünnepe, Nagyboldogasszonyunktól indulva Kisasszonyunkon át a ma "boldogasszony ágyában" életet adó anyákig. A Karácsonyt ünneplők emlékeznek ősi Boldogasszonyunkra, akinek kebelében forgó keresztek, égi fények, születendő napok nyugosznak, s aki időtlen idők vajúdásával szülte meg az első fényt, az Életet: "Óh drágalátos Szûz, mennyben tündöklő fényes tûz..." (V.8). Korok Nagyasszonya, Korasszonyunk az új fényt, éltető szép Napunkat szent kerecsenmadara szárnyaira bízva küldte le az ég tengerében úszó földecske sásos szigetére, ahol majd Kisboldogasszonyunkkal elindítja az emberi életet, megismételve újra és újra az első szent teremtés csodáját. Ennek emlékére maradott fenn hazánk nyugati határainál máig dívó karácsonyi kerecsenrepítés.  
 > S ezen első lápos földecske úszó **kosárka az újszülött napocska**, újszülött emberke első bölcsőcskéje, melyre később már csak királyokat, nagy szerepre hivatottakat bíz a tőlünk távolszakadt népek tőlünk átvett, de már meg nem értett hagyománya.  
 > Az elsőszülött Gyermek emléke megtalálható – közvetítésünkkel – a Kalevalában, midőn a Titkok Gyermeke születik, s ott van [[C/Cyrus\|Cyrus]], [[M/Mózes\|Mózes]] születéstörténetében éppen úgy, mint hagyományaink sumír közvetítésű irodalmában, az ószövetségi Példabeszédek könyvében is (Példabeszédek 8:22-33).  
