@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/G/GA/","title":"GA","created":"2025-09-29T01:30","updated":"2026-03-05T01:47"}
+{"dg-publish":true,"permalink":"/G/GA/","title":"GA","created":"2025-09-29T01:30","updated":"2026-12-28T23:14"}
 ---
 
 
@@ -19,7 +19,7 @@ Van két másik [[A/Anyaméh\|anyaméh]] jelentésű görög szó; lásd [[M/Met
 
 Ezen második szó a `hustera`, mely azonos az [[O/Oyster\|osztriga]] címnél taglalt görög szavakkal. Ott is szerepelt Péterfai János adata, miszerint `GA` = hal jelentésű is lehet. (Ahogy fentebb írtuk, [[S/Suhurmasku\|Suhurmasku]] címnél álló adat szerint [[K/KU\|KU]] = hal jelentésű lehet szintén.)  
 
-Dr. Gyárfás Ágnes ![assets/GA_image1.png|fix_dark fix_light right|100](/img/user/G/assets/GA_image1.png)  A kék emlékkő című Ősi Gyökér 2005/2. sz. megjelent cikkében és a Lugal Geme nagy Urasszony ki Mada című írásában, valamint [[M/Milk\|milk]] címnél is megtaláljuk a `GA` = tej jelentését, mely szerepel a [[G/Galaxy\|galaxy]] címnél is taglalt görög `gála` és `galaktosz` = tej szavakban is. De mi van, ha ez egy hozzákapcsolt jelentés (a görög szavakban mindenképp)?  
+Dr. Gyárfás Ágnes ![assets/GA_image1.png|fix_dark fix_light right|100](/img/user/G/assets/GA_image1.png)  A kék emlékkő című, az Ősi Gyökér 2005/2. sz. megjelent cikkében és a Lugal Geme nagy Urasszony ki Mada című írásában, valamint [[M/Milk\|milk]] címnél is megtaláljuk a `GA` = tej jelentését, mely szerepel a [[G/Galaxy\|galaxy]] címnél is taglalt görög `gála` és `galaktosz` = tej szavakban is. De mi van, ha ez egy hozzákapcsolt jelentés (a görög szavakban mindenképp)?  
 
 Mi van ha a [[H/Ház\|ház]]ra, így a Tejútra utaló név, mely [[G/Ganga\|Ganga]] nevében is megvan, sőt, fontosabban azon [[G/Göd\|Göd]] névben, mely címnél legutóbb a ház, tej és fa jelentésű azonos alakú idegen szavakat együtt tárgyaltuk. Igen is, a `GA` = tej jelentése hozzákapcsolt!  
 Egyébként [[M/Milk\|milk]] címnél azt fejtegettem, hogy [[K/KU\|KU]] lehetett édes vagy édestej vagy tej jelentésű is akár. Márpedig fentebb már volt egy GA = KU azonosság megállapítás hal/delfin/emlős kapcsán. És minek van teje? Emlősnek általában. A [[T/Tejútanya állatalakjai\|Tejútanya állatalakjai]]nak.  
@@ -36,7 +36,7 @@ De térjünk vissza még a ház jelentésre. Péterfai János írja másutt, hog
 
 #### Záhonyi András Uralkodhatott-e Naramszin Egyiptomban – Magan nevének előfordulása Naramszin háromnyelvű tábláján...
 
-...című Ősi Gyökér 2004/4. sz. megjelent cikke ezen...  
+...című, az Ősi Gyökér 2004/4. sz. megjelent cikke ezen...  
 > A\[z akkád\] "ga"-t jelölő jelnél (Deimelnél D.319/7) szerepel a német "vom Besitz" értelmezés, amely birtoklásra, valami elfoglalására utal (ott azonban nem a ga, hanem a gur hangérték tartozik hozzá).  
 
 ...adatsorát megláttam, rájöttem, hogy valóban, a birtoklás is teljesen idetartozó fogalom. Ha valami a házban van, az nálam van, birtoklom. [[K/KAP\|Kap]] szóban is meglehet a ház, hozzám tartozik fogalma.  
