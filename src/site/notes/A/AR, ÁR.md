@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/AR, ÁR/","title":"AR, ÁR","tags":["containstransclusions"],"created":"2024-10-31T14:37","updated":"2026-12-20T00:12"}
+{"dg-publish":true,"permalink":"/A/AR, ÁR/","title":"AR, ÁR","tags":["containstransclusions"],"created":"2024-10-31T14:37","updated":"2026-12-28T23:07"}
 ---
 
 
@@ -68,7 +68,7 @@ Borbola János Magor című cikkében a [[M/Magyar\|magyar]] nevet Mag-Ar formá
 > BetakARít, tARol, szÉRű, sARló, mARok, tARló (MAG)-tÁR, hombÁR, csŐR, vERem, udvAR, Áru, csERe, de (ÁR)tÉR, hatÁR, Árnyék, sÁR, mocsÁR, kÁR, kORom stb.  
 > ![assets/ArAr_image1.jpeg|fix_dark fix_light|840](/img/user/A/assets/ArAr_image1.jpeg)
 
-A Tibold Szabina Ágnes Fényben járni, fénnyé válni című Ősi Gyökér 2006/4. sz. megjelenő cikkében talált lakota közmondás is ezt magyarázza: "Minden, amit az Erő tesz, teszi azt körökben." Azaz az Ar/Er/Ör mind erő és kör értelmű egyben.  
+A Tibold Szabina Ágnes Fényben járni, fénnyé válni című, az Ősi Gyökér 2006/4. sz. megjelenő cikkében talált lakota közmondás is ezt magyarázza: "Minden, amit az Erő tesz, teszi azt körökben." Azaz az Ar/Er/Ör mind erő és kör értelmű egyben.  
 
 [[S/Szómegfordítás#-Ra és -Ar/-Er/-Or szóvégi megfordítás\|-Ra és -Ar/-Er/-Or szóvégi megfordítás]] cím/alcímnél volt szó még az Ar, Ár és Ra témáról. Ott (bővebben) szerepelt ...
 
