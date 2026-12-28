@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Mithra és a bika/","title":"Mithra és a bika","tags":["Englishtexttranslated","containstransclusions"],"created":"2023-11-13T02:41","updated":"2026-12-19T23:56"}
+{"dg-publish":true,"permalink":"/M/Mithra és a bika/","title":"Mithra és a bika","tags":["Englishtexttranslated","containstransclusions"],"created":"2023-11-13T02:41","updated":"2026-12-28T23:00"}
 ---
 
 
@@ -43,7 +43,7 @@ Az alábbiak [[K/Kereszt – fix kereszt\|kereszt – fix kereszt]] címnél is 
 
 #### Pálfi Ágnes József Attila költészete és a nagy Nap-év...
 
-...című Ősi Gyökér 2006/2. sz. megjelent cikkében megmagyarázza asztrológiai értelemben mit jelent Mithra esete a Bikával):  
+...című, az Ősi Gyökér 2006/2. sz. megjelent cikkében megmagyarázza asztrológiai értelemben mit jelent Mithra esete a Bikával):  
 > A "világhoroszkóp" Baktay Ervintől idézett ábráján (lásd [[K/Kereszt – fix kereszt\|kereszt – fix kereszt]]) a Bika és a Skorpió, a Vízöntő és az Oroszlán a nagy Nap-év fix keresztjét jelöli ki. Az alábbiakban – tömörítve, a világkorszakok hozzávetőleges időbeli elhelyezésével kiegészítve ugyancsak Baktay interpretációját idézem:  
 > A Nap a "természetének legjobban megfelelő" Oroszlán csillagképben – megközelítőleg 2160 évig – legutóbb az i.e. 11-9. évezredben tartózkodott; a hagyomány szerint ez volt a zenit, az "aranykor". A nagy Nap-év alászálló fél íve az Oroszlán és a Vízöntő közötti szakasz, a felemelkedő fél ív pedig a Vízöntőtől az Oroszlánig terjed.  
 > A "világos" fél ívet a "sötéttől" a [[B/Bika-Skorpió tengely\|Bika-Skorpió tengely]] választja el. A Bika-korszakban (~ i.e. 4320-2160) az anyagias erők "látszólag elnyelik a Napot, amely az éjszakába hanyatlik". A Krisztus fellépésével (a Halakkal egyidejűleg\[?\]) induló [[V/Vízöntő korszak\|Vízöntő korszak]] jelenti a mélypontot; de ugyanakkor ez a felemelkedés, az újjászületés kezdete is: elérve a Skorpiót a Nap "az ég világos felébe szárnyal, mint a sas", hogy újra elfoglalhassa "égi házát" az Oroszlánban.  
