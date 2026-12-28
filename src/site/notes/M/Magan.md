@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Magan/","title":"Magan","tags":["containscallouts"],"created":"2026-02-23T05:35","updated":"2026-12-20T00:47"}
+{"dg-publish":true,"permalink":"/M/Magan/","title":"Magan","tags":["containscallouts"],"created":"2026-02-23T05:35","updated":"2026-12-28T23:15"}
 ---
 
 
@@ -15,7 +15,7 @@ Másutt az áll, hogy Magan a mai Omán és térsége volt.
 
 #### Záhonyi András Uralkodhatott-e Naramszin Egyiptomban – Magan nevének előfordulása Naramszin háromnyelvű tábláján...
 
-...című Ősi Gyökér 2004/4. sz. megjelent cikkében is írja, hogy sokan más és másra gondolnak:  
+...című, az Ősi Gyökér 2004/4. sz. megjelent cikkében is írja, hogy sokan más és másra gondolnak:  
 > - Komoróczy Géza szerint (A sumer irodalmi hagyomány, Magvető, Bp., 1979. 124. o.) Magan a Perzsa-öböl déli (arábiai) partvidékén feküdt.  
 > - Farkasinszky Tibor a Tilmuni kereskedelem himnuszában talált egy utalást a kiváló minőségű Magan-fára. Ő ennek alapján Magant faexportáló országnak véli, így nem tartja valószínűnek, hogy akár a Sínai-félszigeten, akár a Perzsa-öböl déli részén helyezkedett el.   
 > - Más források szerint Magan kereskedelmi központ volt, ahol csak átrakták a máshonnan érkezett aranyat, rezet, dioritot, lapis lazulit, fát – ennek alapján Bahrein közelében lehetett. Sajnos Maspero sem tér ki arra, hogy Apirák melyik országot, földrajzi területet jelöli.  
