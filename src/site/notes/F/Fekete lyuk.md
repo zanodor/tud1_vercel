@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Fekete lyuk/","title":"Fekete lyuk","tags":["Englishtexttranslated"],"created":"2023-11-18T08:58","updated":"2026-03-05T01:40"}
+{"dg-publish":true,"permalink":"/F/Fekete lyuk/","title":"Fekete lyuk","tags":["Englishtexttranslated"],"created":"2023-11-18T08:58","updated":"2026-12-28T23:10"}
 ---
 
 
@@ -7,7 +7,7 @@
 
 #### Győriné Luca Ágnes Az őskutatás értelme és célja...
 
-...című Ősi Gyökér 2006/3. sz. megjelent cikkében írja:  
+...című, az Ősi Gyökér 2006/3. sz. megjelent cikkében írja:  
 > A termodinamika egyik tétele kimondja, hogy a fény, vagyis az energia csökkenésével az anyag is csökken, tehát ahol nincs fény, ott nincs energia, és az anyag eltűnik, Stephen Hawking megfogalmazásában a fény teljes elvesztésével az anyag magába omlik, ez esetben beszélünk "fekete lyukak"-ról.  
 
 Technikális adatok:  
