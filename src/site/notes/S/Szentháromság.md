@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/S/Szentháromság/","title":"Szentháromság","tags":["Englishtexttranslated"],"created":"2023-10-14T07:28","updated":"2026-12-19T23:47"}
+{"dg-publish":true,"permalink":"/S/Szentháromság/","title":"Szentháromság","tags":["Englishtexttranslated"],"created":"2023-10-14T07:28","updated":"2026-12-28T22:54"}
 ---
 
 
@@ -17,7 +17,7 @@ Badiny Jós Ferenc Az Ősi Gyökér 1998/4. számában megjelent cikkében utal 
 
 #### Nagyné dr. Fülöp Krisztina Mária előképei a legősibb kultúrákban...
 
-...című Ősi Gyökér 2005/2. sz. megjelent cikkében meglepő adatot ad (nyilván korai) muszlim felfogásról:  
+...című, az Ősi Gyökér 2005/2. sz. megjelent cikkében meglepő adatot ad (nyilván korai) muszlim felfogásról:  
 > Sokan [[M/Mária\|Máriá]]t a régebbi egyházi írók közül a maguk Isten Asszonyának nevezik, sőt Frater Salazar a Szent Háromság teljességének. Ezen az alapon gondolják a mohamedánok, amint róluk D'Herbelot megjegyzi, **Szűz Máriát a Szent Háromság harmadik személyének**.  
 - Persze ez Európában nyilván magyar erőfeszítéseknek köszönhető, hiszen a zsidó-keresztény nyugat, annak ellenére, hogy ott is éltek régi magyaros, breton, portugál, katalán, stb. népek, akik ragaszkodtak az anya tiszteletéhez, mégis csak alaposabb munkát végzett a szent, tiszta gondolkodás pusztításában.  
 Legutóbb [[N/Nap#Napatya és Napfiú\|Napatya és Napfiú]] cím/alcímnél is kitértünk arra (ha közvetlenül a Szentháromságra, annak modern változatának kialakulására nem is), hogy milyen tényezők alapján orientálta magát a Nyugat.  
@@ -136,12 +136,12 @@ Akkor tehát jegyezzük meg, hogy régen kétféle Szentháromság létezett, ah
 > Régen a Szentháromság Anyából, Lányból és Fiúból (matriarchális társadalmakban) vagy Anyából, Apából és Fiúból ((pre)patriarchális társadalmakban) állt (vö. a zsidó-keresztény Atya, Fiú, Szentlélek szentháromsággal, amely már az Anyákkal sem törődik, nemhogy a magyarok véleményével). Asztro-mitológiai értelemben viszont az Anya csak egy Fiút, magát a Napot szülheti (az égi Anya az Ég/Tejútistennő, Magna Mater).  
 - Persze itt is kifejthettem volna azt az alant is említett tételt, hogy két háromságot vontak egybe.
 
-Takács György Babba Mária – adalékok a magyarság őszintének istenanya-alakjához című Ősi Gyökér 2004/3. sz. megjelent cikkében fontos adatokat oszt meg:  
+Takács György Babba Mária – adalékok a magyarság őszintének istenanya-alakjához című, az Ősi Gyökér 2004/3. sz. megjelent cikkében fontos adatokat oszt meg:  
 > Ismeretes, hogy a Szentlélek helyén egykor a Szentháromságban az Anya szerepelt. A **Nag-Hammadi**ban feltárt János apokrif-ben Jánosnak látomásában megjelenik az Atya az Anya és a Fiú. Hasonlóan mindig női minőség szerepel az Atya és a Fiú mellett a [[M/Manicheizmus\|manicheizmus]] fényfelszabadítási programjának üdvtörténeti szakaszhatárain: a Fény Atyja és az Első Ember mellett az Élet Anyja. A hettitáknál is hasonló a hármasság: Égisten, Nagy Istenanya, Fiatal Napisten. **A magyar Szent Koronán is eredetileg e hármasság szerepelt**: Pantokrátor Krisztus – mint Atya, Jézus Krisztus, és a Boldogságosszűz alakja, amit később eltávolítottak.  
 
 #### Somplákné Karaffa Katalin Közeleg a haza-tér-és-idő?...
 
-...című Ősi Gyökér 2005/3. sz. megjelent cikkében írja az erdélyi [[U/Unitárius\|unitárius]]okról:  
+...című, az Ősi Gyökér 2005/3. sz. megjelent cikkében írja az erdélyi [[U/Unitárius\|unitárius]]okról:  
 > Ez a népi irányzatú vallás ragaszkodott az ősi szittya szentháromsághoz, a szent család hármasságához. Azonkívül nem fogadta el, hogy az Atya és Jézus egy! Hirdették, Jézus nem egylényegű az Atyaistennel, csak hasonló hozzá! Mert csak egy az Isten!  
 
 
@@ -181,7 +181,7 @@ Lásd még [[N/Négy\|négy]], [[H/Három isten\|három isten]] és [[H/Három i
 
 #### Oláh Imre A magyar lélekhit keleti elemei...
 
-...című Ősi Gyökér 2004/3. számában megjelent cikkében (mely Oláh Imre Ősi jelképiség c. az Ősi Gyökér 2011/4. sz. megjelent cikkének első fejezete) írja:  
+...című, az Ősi Gyökér 2004/3. számában megjelent cikkében (mely Oláh Imre Ősi jelképiség c. az Ősi Gyökér 2011/4. sz. megjelent cikkének első fejezete) írja:  
 > S hogy nyelvünk nem egy akármilyen szedett-vedett mozaiknyelv, arról maga a híres angol költő Sir John Bowring tanúskodik legszebben: "...Aki megfejti, az az isteni titkot fogja boncolni, annak is az első tételét: Kezdetben vala az Ige, és az Ige vala az istennél és az Isten vala az Ige." (The Poetry of the Magyars.)  
 > Ennek az "Ige" szónak, (nem nyelvtani fogalmak, hanem belső tartalom szerint) többféle értelme van. Egyfelől a Genezis szerint, például a hangra (a kínai Nagy Hang a Kung megszólalására) indult meg a teremtés a Nagy mélység vizében.  
 > Egy másik jóval ősibb keletű – hindusztáni bölcsészeti rendszer értelmezése alapján: az [[I/Ige\|Ige]] a **Szentháromság** egyike. De vizsgálatunk kiindulópontjaként szolgáljon itt prof. Badiny Ferenc mérvadó észrevétele: A nagy szarv között látható gömb/csillag, (\*) jelentése Áz, amely azonos a hindu bölcselet Barahmá gondolatával. Mármost, ha az istenség eszméjét, a Teremtő-elv: Brahmá lényegének legkezdettebb értelméhez kapcsolódó ősfogalmat elemezzük, akkor a Szentháromság hittitok alapgondolatához jutunk. Ugyanis a Szatapatha Bráhmana ezt írja: "Brahmá, egy szarvas képében (hímnemű princípium), Vakhal a szarvasünővel (női princípium), egybekelvén teremté meg a Kozmoszt." A kommentár szerint: A Nőnemű-logosz, az "Ige", a "verbum"; maga az isteni hang. Tehát az isteni hang, amely rokon értelmű az Igével vagy szóval, a hindu bölcseletben az első indíték ereje, úgy is mondhatni: Brahmán női fele. Eszerint a hindu [[V/Vach\|Vach]] az "ős női" eszme, az Ige fogalma, és a "szférák zenéje" voltaképpen egy és ugyanaz.  
@@ -194,7 +194,7 @@ Lásd még [[N/Négy\|négy]], [[H/Három isten\|három isten]] és [[H/Három i
 > Az alapgondolatot prof. Badiny így summázza: "...az Iz-Ten... név valóban egy olyan együttest mutat, amely semmi esetre sem egy "magányos férfiistenként" képzelhető el, hanem magába hordja az Atya-Anya-Fiú öröklétháromságát.... a tökéletességet." A szimbóluma tehát \[csúcsával felfelé álló háromszög\]. Úgymond: három a magyar igazság. Ez az a Három Tűz: a láthatatlan Egyből kibontakozó, szintén rejtett háromság. Másképpen az a Szentháromság, melyen keresztül nyílvánul meg a látható, és egyebekben is érzékelhető világ: a Fiú, a Nap világa. Így fest tehát a "Szentháromság" eszméjének archaikus képe. A későbbi keletű **szentlélek gondolat, csak idővel, a Tertulliánusz egyházatya által kreált fogalmi rendszer** révén, s a női-princípium rovására, ékelődött bele.  
 > Kulcsár József Tanulmányokjában írja: A Napot mindig fiúnak mondták. Persze a szón "szülöttet" értenek, és csakugyan így helyes. A Fiút a szentháromságban a második helyen szokták emlegetni, de ez csak úgy helyes, ha előtte van az Atya-Anya (az Anya mint Szentlélek), és csak utána jön a gyermekük. Az így felfogott atyai-anyai egység azért válik az Atya-Anya kettősségévé, hogy a belőlük levő harmadik: a Fiúnak nevezett isteni bölcsesség és szeretet/ tudás, valami kifelé táruló formában megnyilatkozhasson.  
 
-Pintye Mihály A kölcsönadott magyar mitológia című Ősi Gyökér 2004/3. sz. megjelent cikkében azt írja, hogy a magyar kettős lélekhit szerint mindenkinek van lehelet lelke, ami a halállal megszűnik. Van vándorlelke, ami örök. Az atya vándorlelke által születik újjá saját fiában. Az atya, a fiú és a lélek ezért egylényegű (szentháromság).  
+Pintye Mihály A kölcsönadott magyar mitológia című, az Ősi Gyökér 2004/3. sz. megjelent cikkében azt írja, hogy a magyar kettős lélekhit szerint mindenkinek van lehelet lelke, ami a halállal megszűnik. Van vándorlelke, ami örök. Az atya vándorlelke által születik újjá saját fiában. Az atya, a fiú és a lélek ezért egylényegű (szentháromság).  
 
 [[E/Egylényegűség\|Egylényegűség]]ről írja Jankovics Marcell másutt:  
 > Az atya és a fiú egylényegűsége a fáraók "istenségében" is kifejeződik. A fáraó, amíg élt, Hóruszt testesítette meg; amikor elhunyt, Ozirisszá vált. Ez a felfogás – mint Hellaszban – kiterjedt az istenek összes generációjára.  
@@ -206,7 +206,7 @@ Bakos Attila A Duna Evangéliuma című könyvének 477. oldalán az "eredeti" S
 ...[[S/SZÁM#Numerológia\|numerológia]] címnél is szereplő adatai:  
 > Ég és föld kozmikus [[N/Nász\|nász]]a, egyesülése (1+2=3) mely létrehozza az embert, a lelki és az anyagi világ gyermekét. Ez az aktus teszi teljessé az anyagi teremtést, mely három energiából tevődik össze. Az Istenség saját belső (szanszkrit *antaranga*) energiájából, a külső anyagi vagy anyai természetből (passzív befogadó *bahiranga* energia), amit manipulálnak az emberi lények akik határenergiát képeznek (szanszkrit *tatasthá* azaz föveny \[lásd finnugor párhuzamát [[F/Fű\|fű]]\], már nem tenger, de még nem szárazföld vagyis származásilag transzcendentális lélek, de anyagi testben azaz emberi lény) szellem és anyag együtteseként. A 3 az Atya (múlt), az Anya (jelen) és a Fiú (jövő) téridő dimenzió kifejezője.  
 
-A 2008. augusztus 17.-i magyarság és kelet őstörténeti konferencia szöveges anyaga Fordulat – Hitvilág, mítoszok, legendák címmel elérhető letöltésre; 53. oldalán Dr. Gyárfás Ágnes Lugal Geme nagy Úrasszony, ki Mada című cikkében egy másik szentháromságról ír:  
+A 2008. augusztus 17-i magyarság és kelet őstörténeti konferencia szöveges anyaga Fordulat – Hitvilág, mítoszok, legendák címmel elérhető letöltésre; 53. oldalán Dr. Gyárfás Ágnes Lugal Geme nagy Úrasszony, ki Mada című cikkében egy másik szentháromságról ír:  
 > A magyar Szentháromság, mint hitbéli fogalom benne élt az őskultúrákban Egyiptomban, Mezopotámia korai időszakának életében, amelyet mi Aranykornak, a mesék korának, Isten idejének nevezünk.  
 > A magyar Szentháromság vagy a Turáni népek Szentháromsága égi eredetű. Az Orion, a Szíriusz és az Ikrek csillagkép jelzi a Szentháromságot.  
 - Folytatást lásd [[S/Szíriusz – Gyárfás Ágnes Szíriuszról\|Szíriusz – Gyárfás Ágnes Szíriuszról]]. Azért az igen furcsa lenne, ha a mítoszalkotó ősmagyar ezekből kihagyta volna a központi csillagot, a Napot, bár mondhatnánk, hogy az Ikrek "viszi."
@@ -279,7 +279,7 @@ Bálint Sándor szerint e napsugaras háromszög szentháromság-jelkép volt, s
 
 #### Berényi László Géza Holisztikus világszemlélet 7000 éve a Kárpát medencében (a KöR-iS-TeN fraktál)...  
 
-...című Ősi Gyökér 2007/1. sz. megjelent cikkében írja:  
+...című, az Ősi Gyökér 2007/1. sz. megjelent cikkében írja:  
 > Azt, hogy a világunk valamely "háromság egysége", ritkán fogalmazzák meg egyértelműen. Talán a "Három a magyar igazság!" (Egy a ráadás!) talányos szólásmondásunk éppen erre vonatkozik! A Mikrokozmosszal azonosítható Test, Szellem és Lélek háromságról talán mindenki hallott már, de ezek egységét nem szokás kihangsúlyozni. Ennek analógiájaként a Makrokozmoszra vonatkoztatható háromságot Anyag, Energia és Információ néven ismertetik magyar kutatók. Más megfogalmazásban ez a felismerés Anyag és/vagy Energia háromságnak hangzik. Az és/vagy kapcsolati elem hordozza az információt, mármint azt, hogy a két "pólus", a részecske jellegű anyag és a hullámtermészetű energia egy és ugyanaz. A vizsgálat módszerétől függően a fényt például anyagnak vagy energiának érzékeljük. Hogy ez a háromság egység is, nem lehet kérdéses, hiszen a világegyetemből egy van és rajta kívül nincs semmi.  
 > \[...\]  
 > Láthatóan a szentháromság fogalom a világegyetem szerkezeti jellemzője, kicsiben és nagyban egyformán jellemző modellje. A zsidókeresztény felfogásban a Föld és az Ég elválasztásra került, a látható (anyagi) világ és a nem látható (transzcendens) szféra elkülönült. A kettő között a kapcsolat már nem magától értetődő, hanem csak alkalmas közvetítők, (például papok) segítségével tartható fenn. A mesterségesen létrehozott Atya, Fiú, Szentlélek modellnek a Természetben nincs analógiája.  
@@ -290,7 +290,7 @@ Bálint Sándor szerint e napsugaras háromszög szentháromság-jelkép volt, s
 
 #### Berényi László Géza Hogyan lett a Köristen tudatból zsidókeresztény hit?...
 
-...című Ősi Gyökér 2012/1. sz. megjelent cikkében is írja ([[A/Ankh\|ankh]] címhez is betéve):  
+...című, az Ősi Gyökér 2012/1. sz. megjelent cikkében is írja ([[A/Ankh\|ankh]] címhez is betéve):  
 > HeRmész TriszMeGiSztosz (A "háromszor magasztos", (MaG-osztós!) Smaragd Tábláján olvasható a kinyilatkoztatás, ami segítségünkre lehet: "Ami fent van Az, mint ami lent van és ami lent van Az mint ami fent van, hogy beteljesítse az egy csodáját!" Más szóval az Ég és a Föld közös [[T/Tengely\|tengely]]re fűzhető ([[V/Világtengely\|Világtengely]], "Axis Mundi"), összetartozik, egymástól el nem választhatóan [[E/Egy\|EGy]]!  
 > A Mikrokozmosz (az emberi léptékű világ) ezek szerint azonosnak vehető a Makrokozmoszszal (a kozmikus léptékű Égi Valósággal). Hasonlóképpen a látható világ a nem látható, transzcendens szférával.  
 > A Mikrokozmosz (az emberi léptékű világ) ezek szerint azonosnak vehető a Makrokozmosszal (a kozmikus léptékű Égi Valósággal). Hasonlóképpen a látható világ a nem látható, transzcendens szférával. A Mikrokozmosz (kétdimenziós) jelképe a kopt kereszt (ankh jel, kisze bábú), a Makrokozmoszé a körbe rajzolt kereszt, ami a világgömb (leggyakrabban használatos), tengely irányú nézete (1. és 2. kép).  
@@ -410,7 +410,7 @@ Igen, ahogy másutt is írtuk, az [[I/Isa\|isa]] lélek azonosnak mondható az i
 
 [Ezen](https://youtu.be/utJDVPYkMXA) Ne Legyen Áldozatos Főbb nemzetgyilkossági kísérletek 1. rész című műsorban 16:20-nál ismét elmondja Pap Gábor, hogy mit kell itt tudni: a teremtő ige meg sem tudna szólalni, hogy ha nem a lélekből (szívtájékra mutat) kapná az indítást; a szellemiség (a szájára mutat) csak modulálja. Ma a szellemiség a szoftver, amit végrehajt a test.  
 
-Visszatérve még az egyházi ikonográfiai ábrázolásokra, a Szimbólumtár adata szerint a nyugati egyházművészetben a piros az Istenatya, a kék Krisztus, a zöld a Szentlélek jelképe; a három szín együttese pedig a Szentháromságot szimbolizálja. E három szín szerepel a genti oltár felső tábláinak főalakjain is: a piros az Isten, a kék Szűz Mária, a zöld Keresztelő Szt. János öltözeteként (1426-1432, Szt. Bavo). Szűz Máriához a kék, a fehér és a piros szín kapcsolódik elsősorban. A katolikus liturgia hét szentségének színszimbolikája a [[S/Szivárvány\|szivárvány]] színeihez kapcsolódik.  
+Visszatérve még az egyházi ikonográfiai ábrázolásokra, a Szimbólumtár adata szerint a nyugati egyházművészetben a piros az Istenatya, a kék Krisztus, a zöld a Szentlélek jelképe; a három szín együttese pedig a Szentháromságot szimbolizálja. E három szín szerepel a genti oltár felső tábláinak főalakjain is: a piros az Isten, a kék Szűz Mária, a zöld Keresztelő Szt. János öltözeteként (1426–1432, Szt. Bavo). Szűz Máriához a kék, a fehér és a piros szín kapcsolódik elsősorban. A katolikus liturgia hét szentségének színszimbolikája a [[S/Szivárvány\|szivárvány]] színeihez kapcsolódik.  
 
 Az [alábbi](https://www.youtube.com/watch?v=zF2LzLdDRII) Atilla akták 2. rész című ÁKA előadásban Kubínyi Tamás 58:23-nál is elmondja, hogy az [[A/Ariánus\|ariánus]]ok hite tovább él az [[U/Unitárius\|unitárius]] egyházban. Az unitárius egyház olyan reformált egyház, mely még a Szentháromságot sem tartja fontosnak, hanem [[E/Egy\|egy]] az isten: az isteni akaratot akarják mindenek fölött valóként felmutatni. Óvakodik attól, amivel az iszlám hívők is támadnak minket: "Ti nem is vagytok egyistenhívők, mert az atya-fiú-szentlélek az mindjárt három. Ti még nem jutottatok el oda, hogy Allah-nak a mindenhatóságát ismerjétek."  
 [[N/Nyelvtani nemek\|Nyelvtani nemek]] címnél is szerepelt...  
@@ -459,7 +459,7 @@ Falvay Károly írja ([[P/Poláris-szoláris átállás\|poláris-szoláris át�
 Az a fordulat, ami a kései bronzkorban, mintegy 4-5000 évvel ezelőtt megbontotta a két emberi nem szerepköri egyensúlyát, mára mélypontját érte el. A figyelem a ciklikusan megszülető és meghaló "fénygyermek" (férfi) felé fordult, míg korábban az "örökkévalóságot" ténylegesen képviselő szülőanya volt a központ.  
 
 [^5]: Lábjegyzet:  
-Nagyné dr. Fülöp Krisztina Mária élete, édesanyák lelke című Ősi Gyökér 2006/1. sz. megjelent cikkében Mattertia néven említi (kassai adatot láttam erről az interneten):  
+Nagyné dr. Fülöp Krisztina Mária élete, édesanyák lelke című, az Ősi Gyökér 2006/1. sz. megjelent cikkében Mattertia néven említi (kassai adatot láttam erről az interneten):  
 A keresztény középkorban, hazánkban terjedt el a legjobban a Mattertia kép, amelyen Anna, Mária és a Kis Jézus látható. A Mattertia a régiségben a vallásosság egyik hitet tartó oszlopa; archaikus imádságunkban [[I/Istenfa\|istenfa]] szerepet kap, az ember lelke-kedvét emeli Isten tenyerébe – létünk barlangjából a csillagokig:  
 "Ég szülte Földet, Föld szülte Fát, Fa szülte ágát, Ága szülte bimbaját, Bimbaja szülte virágját, Virágja szülte Szent Annát, Szent Anna szülte Máriát, Mária szülte Krisztus Urunkat a világ megváltóját."  
 —  
