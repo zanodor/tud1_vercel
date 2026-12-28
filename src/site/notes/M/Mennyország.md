@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/M/Mennyország/","title":"Mennyország","created":"2024-05-11T04:08","updated":"2025-06-08T01:14"}
+{"dg-publish":true,"permalink":"/M/Mennyország/","title":"Mennyország","created":"2024-05-11T04:08","updated":"2026-12-28T23:17"}
 ---
 
 
@@ -19,7 +19,7 @@ Kubínyi Tamás jól mondja: a [[K/Kárpát-medence\|Kárpát-medence]] a földi
 
 #### Gyárfás Ágnes A hídon – az érzelmek misztériuma a gyermekjátékokban...  
 
-...című Ősi Gyökér 2004/3. sz. megjelent cikkében jól írja:  
+...című, az Ősi Gyökér 2004/3. sz. megjelent cikkében jól írja:  
 > Magyarország minden kis településén megvalósították őseink a Mennyország földi képét. Templom, néha a temető, néha egy-egy kápolna vagy erdei tisztás egy régi, istennőnek állított oltártöredékkel.  
 - A folytatást nem lehet mind idevenni, de valóban, minden patak és felette [[H/Híd\|híd]] is ősvallásunkhoz köthető.
 
