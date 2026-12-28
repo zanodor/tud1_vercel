@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/T/Trianon/","title":"Trianon","tags":["Englishtexttranslated"],"created":"2024-10-27T11:54","updated":"2026-12-19T23:52"}
+{"dg-publish":true,"permalink":"/T/Trianon/","title":"Trianon","tags":["Englishtexttranslated"],"created":"2024-10-27T11:54","updated":"2026-12-28T22:58"}
 ---
 
 
@@ -98,7 +98,7 @@ Például az [alábbi](https://youtu.be/IvC8PfK3i98) ÁKTV műsorban, amikor 51:
 
 #### Somplákné Karaffa Katalin Közeleg a haza-tér-és-idő?...
 
-...című Ősi Gyökér 2005/3. sz. megjelent cikkében írja:  
+...című, az Ősi Gyökér 2005/3. sz. megjelent cikkében írja:  
 > Ez történt ősi múltunkkal, történelmünkkel, hagyományainkkal, híres magyar öntudatunkkal, hitéletünkkel, lelkiségünkkel! A hamisítások, a gyökérvágások hosszú évszázadok óta folynak. Maga Trianon is ezekre a hamisításokra épült, de előtte, sokkal-sokkal korábban meg kellett ágyazni a hamis vádaknak! A nyugati történetírást egyébként mindig is az éppen aktuális politikai igény határozta meg. Ami minden esetben azt jelentett, hogy igazolni kellett egy egységes német-frank uralmi jogosultságot Európa felett. Ennek következtében el kellett tüntetni, vagy meg kellett hamisítani az ősbirtokos-őslakos hun-magyar fajú népek történetét. Hogy kik végezték ezt a célzatos, a dolgokat rosszindulatúan, szándékosan elferdítő munkát? Könnyen felismerhetők: ők a világ felkapaszkodott démonikus urai, a káosz imádói, minden rend bomlasztói, a történelem a gazdaság a politika eredendően gonosz szemfényvesztői, az önjelölt kiválasztottak, a trónbitorlók, akik alattomos küzdelmet folytattak, már a kezdetektől, az ősi magyar tudás, az egyetemes állandóságot és fennmaradást biztosító magyar őskultúra ellen, hogy saját vélt "kultúrfölényüket" bebiztosítsák. Igen, ők azok, akik a világban szétszóródva, kevés kivételtől eltekintve, minden nemzetbe beleestek, mint a tetvek.  
 
 Bakos Attila A Duna Evangéliuma című könyvének 250. oldalán a magyar ősfaj pusztulásának bemutatásával ír a [[K/Kali Yuga\|Kali Yugá]]ról (igen jól körülírt kórképet ad az elmúlt évezredek pusztító hatásairól, egészen a trianoni tragédiáig bezárólag). Lásd ott.  
@@ -108,9 +108,9 @@ Megmérgezésének két fő oka volt: ne juthasson el Lhászába a Dalai Lámáh
 
 Az [alábbi](https://youtu.be/6q18nmOojWY) Szent Korona fény nélkül című VNTV adásban Facsar Imre 45:47-nél felteszi a kérdést: miért pont a Szent Korona országát verték szét Trianonnal? Mert a magyarságot és küldetéstudatát le kellett törni és Facsar szerint a vizsolyi biblia is előkészítése ennek az ügynek. (Az első, teljes, magyar nyelvű bibliafordítás Vizsolyban látott napvilágot 1590. júl.20-án.)  
 
-[Ezen](http://www.magtudin.org/Treaty%20of%20Trianon.htm) letöltő oldalon rengeteg Trianonnal kapcsolatos tényfeltáró cikk és könyv van (egy Botos László Út a trianoni békeparancshoz című könyvtől eltekintve egyiket sem töltöttem le).  
+A [Treaty Of Trianon](https://web.archive.org/web/20200130051826/https://www.magtudin.org/Treaty%20of%20Trianon.htm) Magtudin oldalon rengeteg Trianonnal kapcsolatos tényfeltáró cikk és könyv van (egy Botos László Út a trianoni békeparancshoz című könyvtől eltekintve egyiket sem töltöttem le).  
 
-Akkor, amikor a Koronát Amerikából hazahozták, megtörtént az újabb Trianon, mert Antal Józseftől Horn Gyuláig sorban aláírták a trianoni határok megerősítésének alapszerződését, írja GYÁ.  
+Akkor, amikor a Koronát Amerikából hazahozták, megtörtént az újabb Trianon, mert Antal Józseftől Horn Gyuláig sorban aláírták a trianoni határok megerősítésének alapszerződését, írja Gyárfás Ágnes.  
 Valóban, Kubínyi Tamás több műsorában is szó esett arról, hogy például Antal József hogyan utasította vissza Kárpátalját, melyet lett volna lehetőségünk visszaszerezni.  
 
 Szeretetre és együttműködésre ítélve címmel van egy írás az Ősi Gyökér 2017/3-4. számában, melyben Trianonra is kitérnek.  
@@ -182,7 +182,7 @@ Henri Pozzi, francia szakember, aki jelen volt a megbeszéléseken: "Pasic, Masa
 Egy skandináv riporter Apponyi Albert Magyarországot védő beszédéről: "Apponyi olyan retorikai mesterfogásokkal, olyan könnyedén, kidolgozottan és pontosan beszélt kétórás beszédében angolul, franciául és olaszul, amilyeneket még senki sem tett a világon, amit még egyetlen parlament sem hallott. Olyan megható szavakkal védte hazáját, hogy sok küldött nem tudta leplezni érzelmeit...".  
 Winston Churcill, az Egyesült Királyság miniszterelnöke az alsóházban: "Azok, akik nem akarják újragondolni a trianoni előítéleteket, új európai háborút készítenek elő."  
 ——  
-[Ezen](http://www.magtudin.org/Allamferfiak.htm) oldalon államférfiak mondják a trianoni béke-parancsról:  
+[Ezen](https://web.archive.org/web/20200124140345/https://www.magtudin.org/Allamferfiak.htm) oldalon államférfiak mondják a trianoni béke-parancsról:  
 ANDREJ HLINKA PÁTER, a legnagyobb szlovák párt, a Szlovák Néppárt vezetője 1925. június 4-én a következőket mondta:  
 "Mindannyiunk lelkében lobogjon a magyar haza emléke, mert ezer esztendős magyar uralom alatt nem szenvedtünk annyit, mint a cseh uralom hat éve alatt."  
 VLADIMIR ILJICS LENIN:  
