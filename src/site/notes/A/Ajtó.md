@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Ajtó/","title":"Ajtó","created":"2023-10-21T03:07","updated":"2026-12-20T00:33"}
+{"dg-publish":true,"permalink":"/A/Ajtó/","title":"Ajtó","created":"2023-10-21T03:07","updated":"2026-12-28T23:13"}
 ---
 
 
@@ -11,7 +11,7 @@ A **Szimbólumtár** adataival kezdjük:
 > • Női szimbólumként a fal mint férfiszimbólum ellentéte, kinyitása a szüzesség elvesztésére is utalhat.  
 > • Rómában a misztériumokba való beavatásnak és az átkelésnek egyaránt a kétarcú [[J/Janus\|Janus]] volt az istene. A Janus-ajtó vagy -kapu is kettős: átvezet az emberiből az isteni világba; az óévből az új esztendőbe: "Én a világmindenség rendjét egymagam őrzöm, / és a jog – ajtókat tárni, bezárni – enyém" (Ovid. Fasti, I. 119-120).  
 > • Apotropaikus szerepe az Ószövetségben is megjelenik: a zsidók az ajtófélfára kent áldozati bárány vérével tartották távol az elsőszülötteket pusztító halált Egyiptomban (Kiv 12,7).  
-> • A keresztény szimbolikában a nyitott ajtó a legfőbb keresztény erényeket szimbolizálhatja: a Hit esetében a krisztusi tanokra való nyitottságra utal, Reményként az új életbe történő belépés lehetőségét fejezi ki; a Szeretet jelképeként a híveket befogadó, oltalmazó isteni jóság kifejezője. A zárt ajtó Szűz Mária csodás, szűzi foganására utal (Angyali üdvözlet). A példabeszéd szerint az okos szüzek bevonulhattak az égi menyegzőre, az elkéső balga szüzek előtt viszont bezárult az ajtó (Mt 25,10). A gótikus kapuk ajtófélfáinak gyakori díszítése ez a téma (Párizs, Notre-Dame, nyugati kapu, főportál, 1163-1260 között).  
+> • A keresztény szimbolikában a nyitott ajtó a legfőbb keresztény erényeket szimbolizálhatja: a Hit esetében a krisztusi tanokra való nyitottságra utal, Reményként az új életbe történő belépés lehetőségét fejezi ki; a Szeretet jelképeként a híveket befogadó, oltalmazó isteni jóság kifejezője. A zárt ajtó Szűz Mária csodás, szűzi foganására utal (Angyali üdvözlet). A példabeszéd szerint az okos szüzek bevonulhattak az égi menyegzőre, az elkéső balga szüzek előtt viszont bezárult az ajtó (Mt 25,10). A gótikus kapuk ajtófélfáinak gyakori díszítése ez a téma (Párizs, Notre-Dame, nyugati kapu, főportál, 1163–1260 között).  
 > • A hermetikus hagyományban a zárt ajtó a megszerzendő tudást, a nyitott ajtó a megfejtett titkot jelképezi. Az alkimisták számára az ajtó a titkos kapcsolatok eszköze.  
 > • A szabadkőművesek a templom ajtaját két oszlop közé helyezték, s az ajtó feletti háromszögű oromzat csúcsán egy iránytű állt, amely az ég felé mutatott (háromszög). Az ajtó alacsony szemöldökgerendája meghajlásra késztetett, s ez a profán világból a szent helyre való belépés misztériumát fejezte ki.  
 > • Népmesék gyakori motívumaként több ajtó között a tiltott, zárt ajtó a titok, a veszély jelképe. A csukott ajtó az emberi lélek belső titkaira utal, s a megismerést az ajtók feltárásának mint a kitárulkozásnak a folyamata jelképezi.  
