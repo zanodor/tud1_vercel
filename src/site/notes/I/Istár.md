@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/I/Istár/","title":"Istár","tags":["Englishtexttranslated"],"created":"2024-12-18T11:25","updated":"2026-12-20T00:01"}
+{"dg-publish":true,"permalink":"/I/Istár/","title":"Istár","tags":["Englishtexttranslated"],"created":"2024-12-18T11:25","updated":"2026-12-28T23:03"}
 ---
 
 
@@ -82,7 +82,7 @@ Ha már a görög `hustera` = anyaméh szóba került, ezzel azonos az ógörög
 
 Még egy gondolat a görög szó kapcsán. A Magyar tájszótár 112. oldalának és Cserey Elek adata szerint a székely `ester` = magtalan jelentésű. Aczél József is említette; lásd [[E/Eszter\|Eszter]] és [[S/Sterile\|sterile]]. ([[H/Hágár\|Hágár]] címnél írottak szerint [[S/Sára\|Sára]] is meddő volt: azaz a meddő = szűz összefüggést tárhatjuk fel, ahol szűz = [[S/Szűzanya\|Szűzanya]].)  
 
-A hal női nemi szerv jelképe is lehet. De a hal lehet a [[T/Tejútanya állatalakjai\|Tejútanya állatalakja]] is (Tomory Zsuzsa Istenes magyar emlékeink II. rész című Ősi Gyökér 2005/2. sz. megjelent cikkében is azt írja, hogy a jászok alant taglalt jizétere: a Tejút).  
+A hal női nemi szerv jelképe is lehet. De a hal lehet a [[T/Tejútanya állatalakjai\|Tejútanya állatalakja]] is (Tomory Zsuzsa Istenes magyar emlékeink II. rész című, az Ősi Gyökér 2005/2. sz. megjelent cikkében is azt írja, hogy a jászok alant taglalt jizétere: a Tejút).  
 
 #### Magyar Adorján Ősműveltség...  
 
@@ -113,7 +113,7 @@ Péterfai János írja:
 Osztrava folyó- és városnév etimológiai vizsgálata Kiss-től:  
 Város Morvaországban...Az Ostrava név eredetileg folyót jelölt \[Oderába torkolló folyó\]... a folyónév az ősszl. \*ostro 'éles' származéka, s a víz gyors folyásával kapcsolatos. (KISS 1980)  
 Hogy az "ősszláv" megállapított osztro hogyan lett éles jelentéssel megfeleltetve, ez kérdés.  
-Czeglédi Katalin Földrajzi nevek és a magyar őstörténet – a Kárpát-medence földrajzi neveinek keleti kapcsolatai című Ősi Gyökér 2005/2. sz. megjelent cikkében (ahonnan az adatot is gyűjtöttem) nagyon jól látja, hogy Ostrava neve "genetikailag összefügg a Duna [[I/Iszter\|Iszter]] nevével."  
+Czeglédi Katalin Földrajzi nevek és a magyar őstörténet – a Kárpát-medence földrajzi neveinek keleti kapcsolatai című, az Ősi Gyökér 2005/2. sz. megjelent cikkében (ahonnan az adatot is gyűjtöttem) nagyon jól látja, hogy Ostrava neve "genetikailag összefügg a Duna [[I/Iszter\|Iszter]] nevével."  
 Czeglédi K. szerint az [[O/Osztrák\|osztrák]] név magyarázatát is az Osztrava folyónévben kereshetjük. Dehogy.  
 [[I/Iszter\|Iszter]] címnél álló Czeglédi K. adat szerint az orosz `osztrov` = sziget értelmű.  
 Amennyiben azon morfondíroznánk, hogyan kapcsolódik Istár nevéhez a kelet és dél fogalma is (de nem észak és nyugat), nos talán arról van szó, hogy a télhez (a szüléshez) közeledve egyre délebbre van a Nap keletpontja. De ez a dél/tél fogalom lehet meg a delfin nevében is, nemde?  
