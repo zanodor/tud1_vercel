@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/O/Ördög/","title":"Ördög","tags":["Englishtexttranslated","containstransclusions"],"created":"2024-05-03T12:19","updated":"2026-12-19T23:51"}
+{"dg-publish":true,"permalink":"/O/Ördög/","title":"Ördög","tags":["Englishtexttranslated","containstransclusions"],"created":"2024-05-03T12:19","updated":"2026-12-28T22:57"}
 ---
 
 
@@ -280,7 +280,7 @@ Ez az összefüggés illetve igazsága univerzális. Mindenki így tudja, hogy a
 #### Antal István Tündéres, derengő...
 
 <!--section: 15.1-->
-...című Ősi Gyökér 2005/4. sz. megjelent cikkében írja:  
+...című, az Ősi Gyökér 2005/4. sz. megjelent cikkében írja:  
 > Baráthosi Balogh Benedektől (Turáni regék és turáni mondák a világ teremtéséről) úgy tudom, az ördög nőnemű. De a mesékben is gyakran olvasni koponya-kunyhóban ücsörgő vén boszorkányról.  
 - Valóban, a [[B/Boszorkány\|boszorkány]] is idetartozik, de a fentiek és alább szereplő adatok alapján azt mondani, hogy az ördög nőnemű, így nem lehet. Nem pontos.  
 
@@ -377,9 +377,9 @@ Menet közben kiderül, hogy ördög szavunkból ered a szláv [[D/Drug\|drug]] 
 
 Rostás László A Sínai Szent Katalin kolostor Krisztus ikonja című az Ősi Gyökér 2015/1-2. sz. megjelent cikkében Csontváry Kosztka Tivadar Az Öreg Halász című képén mutatja be, hogy a két arcfél közül az egyik istené, a másik az ördögé.  
 ![assets/Ördög_image5.jpeg|fix_light|840](/img/user/O/assets/%C3%96rd%C3%B6g_image5.jpeg)  
-Nagy Attila az Ősi Gyökér 2007/4. sz. megjelent A Tükör trükkje című cikkében ír angyal és ördögről helyenként erőltetett szójátékokkal fűszerezve. Ha lenne időm rá, elolvasnám. Alkalomadtán.  
+Nagy Attila az Ősi Gyökér 2007/4. sz. megjelent A Tükör trükkje című cikkében ír angyal és ördögről helyenként erőltetett szójátékokkal fűszerezve.   
 
-[[S/Sátán\|Sátán]] címnél láttuk már, hogy megjelenhet személynévként. Ördög Nóra neve mellett említhető [ezen](http://nuclearmorphology.hu/tortenelem/hol-lehet-az-eredeti-buda/) blogposztjáról [[P/Portus Moger\|Portus Moger]] címnél említett Eördögh Árpád blogger neve. Esélyes, hogy a spanyol Ortega családnév sem latin (`urtica`) eredetű.  
+[[S/Sátán\|Sátán]] címnél láttuk már, hogy megjelenhet személynévként. Ördög Nóra neve mellett említhető [ezen](https://nuclearmorphology.hu/hol-lehet-az-eredeti-buda/) blogposztjáról [[P/Portus Moger\|Portus Moger]] címnél említett Eördögh Árpád blogger neve. Esélyes, hogy a spanyol Ortega családnév sem latin (`urtica`) eredetű.  
 Lásd még [[K/Kovács és az ördög\|kovács és az ördög]].  
 Lásd még [[D/DOG\|DOG]]/[[D/DOG#Dog 2)\|dog]] és [[B/Boldog\|boldog]].  
 
