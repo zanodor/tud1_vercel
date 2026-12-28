@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/O/ON/","title":"ON","tags":["titleandheadingonedontmatch","multipleentries","stitched","Englishtexttranslated"],"created":"2024-04-20T14:05","updated":"2026-12-20T00:18"}
+{"dg-publish":true,"permalink":"/O/ON/","title":"ON","tags":["titleandheadingonedontmatch","multipleentries","stitched","Englishtexttranslated"],"created":"2024-04-20T14:05","updated":"2026-12-28T23:09"}
 ---
 
 
@@ -94,7 +94,7 @@ Borbola János A magyarok istene című 2005/1. sz. megjelent tanulmányában í
 Vagy Jeremiásnál (43,10).olvassuk: "Íme, elhozom szolgámat, Nebukadnezárt, Babilon királyát... De összetöri még On városában a Nap templomának oszlopait és felgyújtja Egyiptom isteneinek szentélyeit."  
 Tehát On városban a Biblia szerint papi rend működött, és Naptemplom állt.  
 ——  
-Borbola János A Nílus-völgyi hitvilág című Ősi Gyökér 2005/4. sz. megjelent cikkében amit ír még róla:  
+Borbola János A Nílus-völgyi hitvilág című, az Ősi Gyökér 2005/4. sz. megjelent cikkében amit ír még róla:  
 A Nílus-delta bejáratánál, a folyam keleti oldalán épült a Bibliából is ismert Un/On, görög néven Heliopolis vagy Nap-városa, ahonnan a nádi népek atyáikat a túlpartra vitték eltemetni.  
 ——  
 [[A/AN, ÁN\|AN, ÁN]] címnél is szerepelt:  
