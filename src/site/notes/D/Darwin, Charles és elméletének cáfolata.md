@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/D/Darwin, Charles és elméletének cáfolata/","title":"Darwin, Charles és elméletének cáfolata","tags":["titleandheadingonedontmatch"],"created":"2026-02-13T16:30","updated":"2026-12-20T00:19"}
+{"dg-publish":true,"permalink":"/D/Darwin, Charles és elméletének cáfolata/","title":"Darwin, Charles és elméletének cáfolata","tags":["titleandheadingonedontmatch"],"created":"2026-02-13T16:30","updated":"2026-12-28T23:10"}
 ---
 
 
@@ -12,7 +12,7 @@ Kubínyi Tamás [ezen](https://rumble.com/v75o5vg-260212cn-fenyegets-kubnyi-tams
 
 #### Győriné Luca Ágnes Ősiség tudatfosztás és a darwini származáselmélet...  
 
-...című Ősi Gyökér 2004/3. sz. megjelent cikkében nagyon tanulságos dolgokról ír.  
+...című, az Ősi Gyökér 2004/3. sz. megjelent cikkében nagyon tanulságos dolgokról ír.  
 Kezdjük ott hogy Darwin "survival of the fittest"-jével a predátori magatartású, felsőbbrendű népcsoportok (zsidó, angolszász) földet kolonizáló és kifosztó felfogásának tulajdonképpen megágyazott:  
 > **Darwin nyomdokain elfogadott elméletté tették, hogy az erőszakosabb az életképesebb, s valóban, ami a civilizált embert illeti, könnyebb erőszakkal, fegyverrel, hazugsággal, összeesküvéssel elérni valamit, mint becsületes, kemény munkával**.  
 > A darwini vadelmélet az ősi kultúrák megcsúfolása, az ősiségtudat, a tudás kiirtásának egyik tudományos eszköze. A vadaktól való származástan az állati és növényi világ alsóbbrendűségét jelenti, az ember és ember közti különbségtételre feljogosító kasztrendszer, a fizikai erőfölény, az erőszak létjogosultságát hirdeti.  
