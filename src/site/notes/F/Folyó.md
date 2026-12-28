@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/F/Folyó/","title":"Folyó","tags":["Englishtexttranslated","titleandheadingonedontmatch"],"created":"2024-05-09T01:21","updated":"2026-12-20T00:10"}
+{"dg-publish":true,"permalink":"/F/Folyó/","title":"Folyó","tags":["Englishtexttranslated","titleandheadingonedontmatch"],"created":"2024-05-09T01:21","updated":"2026-12-28T23:06"}
 ---
 
 
@@ -57,7 +57,7 @@ Jó szavunk (de a kanta is értelmes) látszik meg a kelet-virginai powhatan nye
 
 Itt még nem végeztünk, ugyanis az égi Folyó egyúttal, [[F/Fehérlófia\|Fehérlófia]] anyjaként Fő-Ló (extra) értelmet is vihet, sőt, Fu-Lu értelemben Forgó Fény is kiolvasható belőle, hiszen, mint tudjuk, a Tejút – a Földről nézve – forog.  
 
-Czeglédi Katalin Földrajzi nevek és a magyar őstörténet – a Kárpát-medence földrajzi neveinek keleti kapcsolatai című Ősi Gyökér 2005/1. sz. megjelent cikkében bőven szerepelnek ilyen-olyan infók, jellemzők folyókról. [[I/Iszter\|Iszter]] címnél folyóneveket közöl.  
+Czeglédi Katalin Földrajzi nevek és a magyar őstörténet – a Kárpát-medence földrajzi neveinek keleti kapcsolatai című, az Ősi Gyökér 2005/1. sz. megjelent cikkében bőven szerepelnek ilyen-olyan infók, jellemzők folyókról. [[I/Iszter\|Iszter]] címnél folyóneveket közöl.  
 
 [[V/Víz#Álló- és mozgásban levő víz (folyó, eső, örökítőanyag)\|Álló- és mozgásban levő víz (folyó, eső, örökítőanyag)]] cím/alcímnél írottakat is lásd. Amit onnan ide is beteszek:  
 
