@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A/Ad/","title":"Ad","tags":["containscallouts","containstransclusions"],"created":"2024-11-23T04:59","updated":"2026-12-20T00:22"}
+{"dg-publish":true,"permalink":"/A/Ad/","title":"Ad","tags":["containscallouts","containstransclusions"],"created":"2024-11-23T04:59","updated":"2026-12-28T23:11"}
 ---
 
 
@@ -130,7 +130,7 @@ Ugyebár biológiai és mítoszi értelemben is a férfi az adó. Ugyanakkor...
 #### Gyárfás Ágnes Három óriás és az öreg király – a nyári égbolt híres férfi-csillagképei...  
 
 <!--section: 8.1-->
-...című Ősi Gyökér 2006/2. sz. megjelent cikkének májusfaállításról szóló adata (lásd [[P/Pünkösd\|Pünkösd]]) is tartalmaz olyan adatot melyet már Hervay Tamás egyik cikkében is láttunk. Virágot nő adott férfinak a régi felfogás szerint. Gyárfás írja:  
+...című, az Ősi Gyökér 2006/2. sz. megjelent cikkének májusfaállításról szóló adata (lásd [[P/Pünkösd\|Pünkösd]]) is tartalmaz olyan adatot melyet már Hervay Tamás egyik cikkében is láttunk. Virágot nő adott férfinak a régi felfogás szerint. Gyárfás írja:  
 > Molnár V. József is pontosan tudja, hogy a virágot, ősi szellemben a lány adja a fiúnak és nem fordítva. Ez a szokás, amely szerint a férfi viszi a virágot a hölgynek, a Dámának, a Sárkány a Dáma legyőzetésétől számított sötét idők terméke. Gesztus a legyőzöttnek.  
 
 Nem ez az egyetlen dolog, amit nő ad a férfinak. Ő adja az [[A/Alma\|almá]]t (szüzességét) is a választottjának.  
