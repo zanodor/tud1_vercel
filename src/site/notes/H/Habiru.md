@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/H/Habiru/","title":"Habiru","tags":["Englishtexttranslated"],"created":"2023-10-04T02:14","updated":"2026-12-20T00:03"}
+{"dg-publish":true,"permalink":"/H/Habiru/","title":"Habiru","tags":["Englishtexttranslated"],"created":"2023-10-04T02:14","updated":"2026-12-28T23:04"}
 ---
 
 
@@ -114,7 +114,7 @@ Gore könyvében az eredeti szöveg így áll:
 A Hargita Csaba Ferenc közreműködésével készült A magyarok őstörténete – a magyar-héber kapcsolat című dolgozatban értesítenek, hogy a \[Habur-ral azonosnak vehető\] **Habor** név a Bibliában is szerepel:  
 > ʺHóséa uralkodásának kilencedik évében elfoglalta Asszíria királya Samáriát, Izráelt pedig fogságba hurcolta Asszíriába, és letelepítette őket Halahban és a Hábórnál, Gózán folyójánál, meg a médek városaibanʺ (2.Királyok 17:6.).  
 
-Hargita Csaba ([[A/Avar\|avar]] címnél) az **apiru** nevet is említi, az avarral azonosan ([[H/Hykszosz\|hykszosz]]okra is utalva). Záhonyi András Uralkodhatott-e Naramszin Egyiptomban – Magan nevének előfordulása Naramszin háromnyelvű tábláján című Ősi Gyökér 2004/4. sz. megjelent cikkében nem ismerte fel, miről lehet szó, amikor arról szól, hogy a Az Ókori Egyiptom története írója, G. Maspero sem tér ki arra, hogy Apirák melyik országot, földrajzi területet jelöli. Nyilvánvaló, hogy ez mind az avar és héber nevek változata.  
+Hargita Csaba ([[A/Avar\|avar]] címnél) az **apiru** nevet is említi, az avarral azonosan ([[H/Hykszosz\|hykszosz]]okra is utalva). Záhonyi András Uralkodhatott-e Naramszin Egyiptomban – Magan nevének előfordulása Naramszin háromnyelvű tábláján című, az Ősi Gyökér 2004/4. sz. megjelent cikkében nem ismerte fel, miről lehet szó, amikor arról szól, hogy a Az Ókori Egyiptom története írója, G. Maspero sem tér ki arra, hogy Apirák melyik országot, földrajzi területet jelöli. Nyilvánvaló, hogy ez mind az avar és héber nevek változata.  
 
 Közben [[H/Héber\|héber]], [[E/Éber\|éber]] és [[I/Ibér\|ibér]] címnél írottak alapján inkább az derül ki, hogy a Szíriusz Eb-Úr, Éb-Er neve a kiinduló/döntő. Az már csak a magyar nyelv találékonysága, hogy egy hasonló és magyarul még mindig értelmes Hab-Ur vagy Ha-Biru név jön ki a Szíriusz által átkelendő\[?\] Tejútfolyam neveként. Ezen a ponton még azon is el lehetne gondolkodni, hogy [[N/Nibiru\|Nibiru]] neve nem-e elírás, vagy hasonlóan kap egy előhangot?  
 
